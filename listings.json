@@ -23587,6 +23587,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "471d8d49-5e98-5ebd-b243-bf0bbfccc08e",
+        "address": "1907 Kemp Rd",
+        "beds": 4,
+        "baths": 3,
+        "sqft": 2683,
+        "listed_at": "2026-11-28T23:20:05.000Z",
+        "days_on_market": "32",
+        "current_price": 526000,
+        "price_label": "$526K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.498495,
+          34.065806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "473b5f54-dcfe-5928-9ce2-07f9d9132c65",
         "address": "286-River-Cliff-Gate-Se-Marietta-GA-30067",
         "beds": 5,
