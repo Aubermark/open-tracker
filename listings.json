@@ -64243,6 +64243,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "c3ab4fe8-307d-5641-b115-7098206ae89e",
+        "address": "2750-Holly-Hall-St-Apt-1409-Houston-TX-77054",
+        "beds": 2,
+        "baths": 2,
+        "sqft": 952,
+        "listed_at": "2026-11-29T15:40:05.000Z",
+        "days_on_market": "124",
+        "current_price": 100000,
+        "price_label": "$100K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.385211,
+          29.684716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "c3ad0302-9e6b-5363-a204-46e396a9a91d",
         "address": "2077-Coolidge-Way-Nw-Acworth-GA-30101",
         "beds": 6,
