@@ -59476,6 +59476,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "b4e03cda-f4e4-576b-90fc-a6b7224b8ad2",
+        "address": "115 10th St",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1850,
+        "listed_at": "2026-11-30T20:20:03.000Z",
+        "days_on_market": "0",
+        "current_price": 220000,
+        "price_label": "$220K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.116712,
+          30.000119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "b507fe07-bdae-5032-99a1-d3ea50fcc906",
         "address": "2970 Jordan Dr",
         "beds": 4,
