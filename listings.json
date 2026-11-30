@@ -8215,27 +8215,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "18f9db34-00e1-5936-8b5a-03c8738199a1",
-        "address": "4211 Hargrove Marable Rd",
-        "beds": 6,
-        "baths": 4,
-        "sqft": 5548,
-        "listed_at": "2026-11-12T07:10:30.000Z",
-        "days_on_market": "31",
-        "current_price": 688000,
-        "price_label": "$688K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.559021,
-          36.423603
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "1904d4e7-8783-5cfa-8e42-1db5595caa48",
         "address": "5810-Sailboat-Pointe-Nw-Acworth-GA-30101",
         "beds": 3,
@@ -10666,27 +10645,6 @@
         "coordinates": [
           -122.966651,
           45.533032
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "22141f3d-d578-5869-989c-5ad64c2ba472",
-        "address": "9873 5th Street Ln N",
-        "beds": 3,
-        "baths": 2.5,
-        "sqft": 1625,
-        "listed_at": "2026-11-05T07:09:48.000Z",
-        "days_on_market": "46",
-        "current_price": 330000,
-        "price_label": "$330K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -92.906223,
-          44.952923
         ]
       }
     },
@@ -55024,27 +54982,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "a76a1ef4-140d-4517-9956-7ac2320dd78a",
-        "address": "2414 Caneridge Pt SW",
-        "beds": 4,
-        "baths": 2,
-        "sqft": 1884,
-        "listed_at": "2026-11-05T07:09:50.000Z",
-        "days_on_market": "49",
-        "current_price": 386000,
-        "price_label": "$386K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.618242,
-          33.901863
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "a772c57b-1be2-5efa-9d27-5355370a97e9",
         "address": "1224 Rose Dr",
         "beds": 4,
@@ -58735,6 +58672,27 @@
         "coordinates": [
           -117.73921,
           33.966103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "b248ab33-6ba3-5510-b290-b6846417d43c",
+        "address": "109 Cabrillo Dr",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 3060,
+        "listed_at": "2026-11-30T20:10:04.000Z",
+        "days_on_market": "0",
+        "current_price": 385000,
+        "price_label": "$385K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.813978,
+          28.58052
         ]
       }
     },
