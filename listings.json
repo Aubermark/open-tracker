@@ -43516,6 +43516,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "85cacece-6fb0-4d86-b6e4-be11a8b66a59",
+        "address": "6 Benedict Ln",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1452,
+        "listed_at": "2026-11-30T15:50:03.000Z",
+        "days_on_market": "0",
+        "current_price": 325000,
+        "price_label": "$325K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.580717,
+          35.704348
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "85d15af4-6907-4b18-a333-02451c4e21b0",
         "address": "4258 Southern Vista Loop",
         "beds": 3,
@@ -81520,6 +81541,27 @@
         "coordinates": [
           -82.393116,
           28.160675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "f5914363-cd63-576c-9887-09b2230cf6cc",
+        "address": "817 21st Ave NE",
+        "beds": 2,
+        "baths": 1.5,
+        "sqft": 1255,
+        "listed_at": "2026-11-30T15:50:03.000Z",
+        "days_on_market": "0",
+        "current_price": 183000,
+        "price_label": "$183K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.319102,
+          35.758394
         ]
       }
     },
