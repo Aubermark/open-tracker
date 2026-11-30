@@ -30160,6 +30160,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "5a23c765-2040-56f5-9d06-af1b4c7cf65e",
+        "address": "10098 E Hawaii Pl",
+        "beds": 3,
+        "baths": 3,
+        "sqft": 1569,
+        "listed_at": "2026-11-30T22:50:06.000Z",
+        "days_on_market": "0",
+        "current_price": 410000,
+        "price_label": "$410K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.870914,
+          39.686631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "5a272188-32a1-5257-920c-3255d5b726d3",
         "address": "351 Cactus Sands Ave",
         "beds": 3,
@@ -33535,27 +33556,6 @@
         "coordinates": [
           -80.680146,
           35.117842
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "64137236-41d9-5b97-8d5d-7eac5adbea51",
-        "address": "9122 Neil Dr",
-        "beds": 5,
-        "baths": 2,
-        "sqft": 1782,
-        "listed_at": "2026-11-20T17:30:05.000Z",
-        "days_on_market": "45",
-        "current_price": 225000,
-        "price_label": "$225K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.570296,
-          39.236317
         ]
       }
     },
@@ -50965,6 +50965,27 @@
         "coordinates": [
           -122.031686,
           38.258898
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "9bd8f10f-e5d4-5cfc-9a8b-cc1a0ee5e62f",
+        "address": "855 E Hackamore St",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1120,
+        "listed_at": "2026-11-30T22:50:06.000Z",
+        "days_on_market": "0",
+        "current_price": 415000,
+        "price_label": "$415K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.812097,
+          33.439728
         ]
       }
     },
@@ -74590,27 +74611,6 @@
         "coordinates": [
           -95.46503,
           29.040156
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "dd05748f-ad79-55dc-9549-18d6a76046b5",
-        "address": "6003-N-Cosby-Ct-Kansas-City-MO-64151",
-        "beds": 4,
-        "baths": 4.5,
-        "sqft": 4936,
-        "listed_at": "2026-11-19T07:20:52.000Z",
-        "days_on_market": "119",
-        "current_price": 675000,
-        "price_label": "$675K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -94.648885,
-          39.202493
         ]
       }
     },
