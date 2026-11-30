@@ -51097,6 +51097,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "9de8622e-fd2d-5c71-962d-baff055b17dc",
+        "address": "4154 Berkeley Mill Close",
+        "beds": 5,
+        "baths": 3,
+        "sqft": 2242,
+        "listed_at": "2026-11-30T09:20:03.000Z",
+        "days_on_market": "0",
+        "current_price": 413000,
+        "price_label": "$413K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.152574,
+          33.955332
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "9df38ea5-69c2-5821-9912-77a37340221c",
         "address": "65 Hilltop Ter",
         "beds": 4,
