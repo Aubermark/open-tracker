@@ -10945,6 +10945,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "22bbdf6e-b1c7-5faa-a282-4cca4227b777",
+        "address": "42785-W-Camino-De-Janos-Maricopa-AZ-85138",
+        "beds": 5,
+        "baths": 3,
+        "sqft": 2221,
+        "listed_at": "2026-11-30T17:40:06.000Z",
+        "days_on_market": "132",
+        "current_price": 300000,
+        "price_label": "$300K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.02733,
+          33.049883
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "22bbee17-9c82-54c7-824f-befbbb8963db",
         "address": "3054-Grady-Tolbert-Rd-Navarre-FL-32566",
         "beds": 4,
@@ -83095,27 +83116,6 @@
         "coordinates": [
           -84.116769,
           33.563112
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "f8ef8e1b-f13a-5b03-9e04-e3ec1fe31450",
-        "address": "22-Gillen-Ter-Gloversville-NY-12078",
-        "beds": 2,
-        "baths": 1,
-        "sqft": 1314,
-        "listed_at": "2026-08-18T21:00:04.000Z",
-        "days_on_market": "104",
-        "current_price": 155000,
-        "price_label": "$155K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.335638,
-          43.068676
         ]
       }
     },
