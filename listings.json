@@ -1705,27 +1705,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "0417c669-b187-5cb9-ba3d-28d3da0ab6ed",
-        "address": "619-Piedmont-Ln-Ladson-SC-29456",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1646,
-        "listed_at": "2026-10-22T06:26:04.000Z",
-        "days_on_market": "147",
-        "current_price": 294000,
-        "price_label": "$294K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -80.092535,
-          33.0263
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "0423c5f2-dc97-5dbb-b076-6c0e7e3e4610",
         "address": "302 Saddletree Ln",
         "beds": 4,
@@ -6298,6 +6277,27 @@
         "coordinates": [
           -82.693123,
           28.310418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "130b76f0-55f9-54bd-a8f7-ccf853e48f08",
+        "address": "673 Keuka Ct",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 2426,
+        "listed_at": "2026-11-30T19:20:03.000Z",
+        "days_on_market": "0",
+        "current_price": 625000,
+        "price_label": "$625K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.227493,
+          28.671704
         ]
       }
     },
@@ -84544,6 +84544,27 @@
         "coordinates": [
           -86.753928,
           35.994098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "fde2ea15-69f6-5c6e-af2c-d1af43147d68",
+        "address": "6785 Virlyn B Smith Rd",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1261,
+        "listed_at": "2026-11-30T19:20:03.000Z",
+        "days_on_market": "0",
+        "current_price": 266000,
+        "price_label": "$266K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.615766,
+          33.572392
         ]
       }
     },
