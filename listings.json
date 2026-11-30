@@ -64201,6 +64201,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "c34a43d7-410e-5d6a-9be9-aa26d65114b0",
+        "address": "3716 Hartford St",
+        "beds": 5,
+        "baths": 2.5,
+        "sqft": 2793,
+        "listed_at": "2026-11-30T11:20:03.000Z",
+        "days_on_market": "0",
+        "current_price": 550000,
+        "price_label": "$550K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.245427,
+          38.601873
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "c367ade7-69ed-5de7-837d-3cf4ec1fc874",
         "address": "7701 Caddo Cv",
         "beds": 5,
