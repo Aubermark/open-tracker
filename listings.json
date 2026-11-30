@@ -26485,6 +26485,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "50567ba7-05d9-58b2-a3de-52f46396c116",
+        "address": "9575 Bent Oak Ct",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1881,
+        "listed_at": "2026-11-30T17:10:03.000Z",
+        "days_on_market": "0",
+        "current_price": 366000,
+        "price_label": "$366K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.607799,
+          30.204092
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "50596f54-5672-50c0-bfca-c316d1cb4f23",
         "address": "33406-Buck-Rd-Magnolia-TX-77355",
         "beds": 3,
@@ -53428,6 +53449,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "a2fbbd65-17d5-591b-858b-53f475a042a2",
+        "address": "8508 Springtree Rd",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1456,
+        "listed_at": "2026-11-30T17:10:03.000Z",
+        "days_on_market": "0",
+        "current_price": 255000,
+        "price_label": "$255K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.791229,
+          30.265058
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "a32900b1-bbe6-571b-b8bf-35f678da9554",
         "address": "8542-Oxford-Dr-Knoxville-TN-37922",
         "beds": 3,
@@ -75703,6 +75745,27 @@
         "coordinates": [
           -84.582547,
           33.943962
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "e2c4ad32-693c-5fcc-b35c-954941d1c2a4",
+        "address": "17123-E-Calaveras-Ave-Fountain-Hills-AZ-85268",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 1701,
+        "listed_at": "2026-11-30T17:10:06.000Z",
+        "days_on_market": "102",
+        "current_price": 500000,
+        "price_label": "$500K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.710498,
+          33.618187
         ]
       }
     },
