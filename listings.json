@@ -5989,6 +5989,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "11de9a41-36c6-556f-b283-6da3a418d612",
+        "address": "148 Sawgrass Ct",
+        "beds": 2,
+        "baths": 2.5,
+        "sqft": 1749,
+        "listed_at": "2026-11-30T07:09:00.000Z",
+        "days_on_market": "0",
+        "current_price": 231000,
+        "price_label": "$231K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.10234,
+          33.897691
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "11ec216a-e732-5b19-a2cb-691057b82fda",
         "address": "15626-Dove-Meadow-Street-San-Antonio-TX-78248",
         "beds": 4,
@@ -6088,6 +6109,27 @@
         "coordinates": [
           -96.696144,
           32.782655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "1256352c-2c18-59a5-b576-2e1f37af9518",
+        "address": "2730 Veltre Ter SW",
+        "beds": 6,
+        "baths": 4.5,
+        "sqft": 4905,
+        "listed_at": "2026-11-30T07:09:00.000Z",
+        "days_on_market": "0",
+        "current_price": 730000,
+        "price_label": "$730K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.477836,
+          33.723163
         ]
       }
     },
@@ -39988,27 +40030,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "7babe1d9-81ef-5cfb-9e2a-ba0da3bc9a97",
-        "address": "11382-Brewer-Dr-Beaumont-CA-92223",
-        "beds": 4,
-        "baths": 3.5,
-        "sqft": 2709,
-        "listed_at": "2026-11-19T07:20:52.000Z",
-        "days_on_market": "62",
-        "current_price": 582000,
-        "price_label": "$582K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.049052,
-          33.957043
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "7bd399a4-4671-5698-b49d-5fca664efb0d",
         "address": "10228-Donde-Ave-Las-Vegas-NV-89135-18329922",
         "beds": 3,
@@ -55333,27 +55354,6 @@
         "coordinates": [
           -92.525139,
           44.559831
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "aa8628dc-4ca1-522c-b6ea-e866555ea7f1",
-        "address": "929-Carol-St-Fort-Morgan-CO-80701",
-        "beds": 4,
-        "baths": 2,
-        "sqft": 2572,
-        "listed_at": "2026-10-29T06:42:19.000Z",
-        "days_on_market": "159",
-        "current_price": 350000,
-        "price_label": "$350K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -103.7899,
-          40.258679
         ]
       }
     },
@@ -74401,27 +74401,6 @@
         "coordinates": [
           -81.750443,
           30.246788
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "e0375e64-54f2-5cf6-a44f-829b889dea88",
-        "address": "9004-Parlor-Dr-Ladson-SC-29456",
-        "beds": 3,
-        "baths": 3.5,
-        "sqft": 1894,
-        "listed_at": "2026-09-17T06:29:10.000Z",
-        "days_on_market": "74",
-        "current_price": 285000,
-        "price_label": "$285K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -80.149079,
-          32.958766
         ]
       }
     },
