@@ -34591,6 +34591,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "67a95867-f477-5d67-b442-4513f10c5a44",
+        "address": "96487 Blackrock Rd",
+        "beds": 4,
+        "baths": 3,
+        "sqft": 1792,
+        "listed_at": "2026-11-30T20:00:04.000Z",
+        "days_on_market": "0",
+        "current_price": 380000,
+        "price_label": "$380K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.527678,
+          30.657125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "67b38f93-42fb-5406-8e0e-4a9ebd2a8443",
         "address": "3924-Grandon-Ave-San-Marcos-CA-92078",
         "beds": 3,
@@ -42040,6 +42061,27 @@
         "coordinates": [
           -84.142076,
           39.690167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "80afe048-c73f-5604-b5c9-359ad223513d",
+        "address": "4334 Fleming St",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1252,
+        "listed_at": "2026-11-30T20:00:04.000Z",
+        "days_on_market": "0",
+        "current_price": 290000,
+        "price_label": "$290K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.21939,
+          40.028042
         ]
       }
     },
@@ -76585,6 +76627,27 @@
         "coordinates": [
           -76.998508,
           40.251894
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "e4dde834-0774-5f48-bf64-6129857b39da",
+        "address": "3542 Willow Meadow Ln",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 3126,
+        "listed_at": "2026-11-30T20:00:04.000Z",
+        "days_on_market": "0",
+        "current_price": 361000,
+        "price_label": "$361K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.692077,
+          33.742572
         ]
       }
     },
