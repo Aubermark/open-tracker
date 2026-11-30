@@ -29530,27 +29530,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "58448e68-4349-55a6-961a-41ca94c8c38a",
-        "address": "908-Hackberry-St-Copperas-Cove-TX-76522",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1212,
-        "listed_at": "2026-11-05T07:09:49.000Z",
-        "days_on_market": "263",
-        "current_price": 152000,
-        "price_label": "$152K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.897374,
-          31.130882
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "585c9461-3548-5f0c-90c9-50b6cc7d7c9c",
         "address": "28825-N-45th-St-Cave-Creek-AZ-85331",
         "beds": 4,
@@ -39940,27 +39919,6 @@
         "coordinates": [
           -122.870756,
           45.507368
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "79fd890d-3909-50f3-88cb-2e7fd71da964",
-        "address": "8152-Black-Sumac-Dr-Fort-Worth-TX-76131",
-        "beds": 3,
-        "baths": 2.5,
-        "sqft": 2740,
-        "listed_at": "2026-11-29T15:30:05.000Z",
-        "days_on_market": "76",
-        "current_price": 350000,
-        "price_label": "$350K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.358466,
-          32.888673
         ]
       }
     },
@@ -63334,6 +63292,27 @@
         "coordinates": [
           -111.585774,
           33.239167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "bed386a2-b25e-511f-8745-c9e3ca6090f5",
+        "address": "7845 Bridget Cir",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 1595,
+        "listed_at": "2026-11-30T21:50:04.000Z",
+        "days_on_market": "0",
+        "current_price": 223000,
+        "price_label": "$223K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.563095,
+          33.733526
         ]
       }
     },
