@@ -22159,6 +22159,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "4294c3cc-f439-5d4d-958c-2e4ac4868208",
+        "address": "6323 Citracado Cir",
+        "beds": 2,
+        "baths": 2.5,
+        "sqft": 1322,
+        "listed_at": "2026-11-30T18:50:03.000Z",
+        "days_on_market": "0",
+        "current_price": 775000,
+        "price_label": "$775K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.243674,
+          33.126298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "42ac4158-15d2-4a78-96be-383b8e1fffc0",
         "address": "3229 W Silverdale Rd",
         "beds": 4,
@@ -32086,6 +32107,27 @@
         "coordinates": [
           -96.897963,
           33.103803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "5fefcccb-6fba-5a95-bc3e-b5de26996ab2",
+        "address": "75 W Santa Gertrudis Trl",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 1460,
+        "listed_at": "2026-11-30T18:50:03.000Z",
+        "days_on_market": "0",
+        "current_price": 332000,
+        "price_label": "$332K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.566135,
+          33.199159
         ]
       }
     },
@@ -44125,6 +44167,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "868ff0d3-edd7-5fe1-87a9-12985334bdbc",
+        "address": "8797 E Crow Rd",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 2472,
+        "listed_at": "2026-11-30T18:50:03.000Z",
+        "days_on_market": "0",
+        "current_price": 815000,
+        "price_label": "$815K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.676886,
+          41.401863
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "8690cde7-ea3f-5232-a15e-169caf894425",
         "address": "10133 Cumberland Pointe Blvd",
         "beds": 3,
@@ -51427,27 +51490,6 @@
         "coordinates": [
           -116.941934,
           33.738688
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "9dbd90f5-e379-579e-9b2a-f56192e5af43",
-        "address": "2819 Avenue S NW",
-        "beds": 3,
-        "baths": 1.5,
-        "sqft": 2098,
-        "listed_at": "2026-11-23T07:07:07.000Z",
-        "days_on_market": "8",
-        "current_price": 243000,
-        "price_label": "$243K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.763158,
-          28.043464
         ]
       }
     },
@@ -67471,27 +67513,6 @@
         "coordinates": [
           -112.420736,
           33.443662
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "cb130892-3ad1-43f9-9f95-fbe9968dd3c2",
-        "address": "2172-Rider-Rain-Ln-Apopka-FL-32703",
-        "beds": 3,
-        "baths": 2.5,
-        "sqft": 1755,
-        "listed_at": "2026-11-05T07:09:50.000Z",
-        "days_on_market": "106",
-        "current_price": 336000,
-        "price_label": "$336K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.54363,
-          28.661154
         ]
       }
     },
