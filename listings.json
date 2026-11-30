@@ -22327,6 +22327,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "43444891-4a88-5bcf-b9ef-a9e45813d915",
+        "address": "436 E Maddison St",
+        "beds": 4,
+        "baths": 3,
+        "sqft": 2069,
+        "listed_at": "2026-11-30T18:00:03.000Z",
+        "days_on_market": "0",
+        "current_price": 366000,
+        "price_label": "$366K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.561104,
+          33.238978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "434ac153-df0b-5148-8386-9a7e4995b3de",
         "address": "1020-Pisgah-Church-Rd-Lexington-SC-29072",
         "beds": 3,
@@ -82087,6 +82108,27 @@
         "coordinates": [
           -86.817075,
           36.067356
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "f59e7895-c6d8-5735-9857-d62d16e70bdd",
+        "address": "4777 S Fulton Ranch Blvd",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1756,
+        "listed_at": "2026-11-30T18:00:03.000Z",
+        "days_on_market": "0",
+        "current_price": 525000,
+        "price_label": "$525K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.855826,
+          33.236622
         ]
       }
     },
