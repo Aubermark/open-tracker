@@ -35473,6 +35473,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "6b561557-5782-5e28-b73d-88d64a86a8bc",
+        "address": "1465 Laleiah Dr",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 2665,
+        "listed_at": "2026-11-30T09:10:03.000Z",
+        "days_on_market": "0",
+        "current_price": 660000,
+        "price_label": "$660K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.161631,
+          34.126591
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "6b62411c-8a07-5cc8-9b27-8ad60762dc38",
         "address": "6670 Stagecoach Ave",
         "beds": 4,
@@ -44413,6 +44434,27 @@
         "coordinates": [
           -83.790489,
           35.999051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "89649149-f4b0-5464-84c8-4c612ec46051",
+        "address": "1705 Millside Ter",
+        "beds": 6,
+        "baths": 5,
+        "sqft": 4818,
+        "listed_at": "2026-11-30T09:10:03.000Z",
+        "days_on_market": "0",
+        "current_price": 780000,
+        "price_label": "$780K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.912515,
+          34.055534
         ]
       }
     },
