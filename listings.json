@@ -6661,6 +6661,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "140f1a15-3301-573c-9724-93505e162ad1",
+        "address": "101 Mayan Dr",
+        "beds": 4,
+        "baths": 3,
+        "sqft": 2062,
+        "listed_at": "2026-11-30T15:10:04.000Z",
+        "days_on_market": "0",
+        "current_price": 365000,
+        "price_label": "$365K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.193876,
+          35.966584
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "144193f6-04c9-4e13-90d5-cd499172ed5f",
         "address": "618-Paul-Cyn-San-Antonio-TX-78253",
         "beds": 4,
@@ -72937,27 +72958,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "da590909-ae02-577a-94f8-30e0fa1f7be0",
-        "address": "3662-Sweet-Briar-Ln-Se-Conyers-GA-30094",
-        "beds": 4,
-        "baths": 2.5,
-        "sqft": 2099,
-        "listed_at": "2026-09-15T05:45:24.000Z",
-        "days_on_market": "77",
-        "current_price": 293000,
-        "price_label": "$293K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.016018,
-          33.593136
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "da5f2985-f01a-5451-95b0-9908dfd3fbe4",
         "address": "120-White-St-Hopkinsville-KY-42240",
         "beds": 3,
@@ -79420,27 +79420,6 @@
         "coordinates": [
           -94.599537,
           38.94575
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "ef11e1b6-4d88-5a2d-8c69-5d9ebfbb0b44",
-        "address": "3067 Hillsong Cir",
-        "beds": 3,
-        "baths": 3,
-        "sqft": 2443,
-        "listed_at": "2026-11-19T07:20:54.000Z",
-        "days_on_market": "47",
-        "current_price": 420000,
-        "price_label": "$420K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.912696,
-          34.044762
         ]
       }
     },
