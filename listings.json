@@ -23797,6 +23797,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "4754c5fa-a091-564d-b98a-054519f9ef18",
+        "address": "1639 E Desert Rose Trl",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1266,
+        "listed_at": "2026-11-30T22:20:04.000Z",
+        "days_on_market": "0",
+        "current_price": 286000,
+        "price_label": "$286K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.54947,
+          33.157729
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "477b394a-d1d4-5e85-a5a5-2281071f152d",
         "address": "3930 SW Jarmer Rd",
         "beds": 4,
@@ -41263,27 +41284,6 @@
         "coordinates": [
           -84.294261,
           33.812517
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "7dfc5798-1a8f-58b1-80d4-0eaa0c57a495",
-        "address": "82 Preston Ln",
-        "beds": 3,
-        "baths": 3,
-        "sqft": 1632,
-        "listed_at": "2026-10-21T06:05:42.000Z",
-        "days_on_market": "41",
-        "current_price": 821000,
-        "price_label": "$821K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.987069,
-          33.87385
         ]
       }
     },
