@@ -14473,27 +14473,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "2ceae0b6-460f-5be3-9daa-3e912da46933",
-        "address": "6837 Lowesville Ln",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1746,
-        "listed_at": "2026-11-23T17:00:05.000Z",
-        "days_on_market": "35",
-        "current_price": 393000,
-        "price_label": "$393K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.002455,
-          35.417524
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "2cebada8-8745-5973-9603-5689bcca7ff5",
         "address": "1817-Twin-Caves-Dr-Lewisburg-TN-37091",
         "beds": 3,
@@ -81772,6 +81751,27 @@
         "coordinates": [
           -86.461634,
           36.592438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "f68ed9d7-884d-5ce7-a6f4-40829335da3e",
+        "address": "8109 Calistoga Ln",
+        "beds": 5,
+        "baths": 3,
+        "sqft": 3242,
+        "listed_at": "2026-11-30T16:00:04.000Z",
+        "days_on_market": "0",
+        "current_price": 670000,
+        "price_label": "$670K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.76479,
+          34.970998
         ]
       }
     },
