@@ -31441,6 +31441,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "5ef1093b-a3f0-5280-82a9-2058a4be17d1",
+        "address": "6775 Yellowstone Cir",
+        "beds": 4,
+        "baths": 3.5,
+        "sqft": 3269,
+        "listed_at": "2026-11-30T13:00:03.000Z",
+        "days_on_market": "0",
+        "current_price": 675000,
+        "price_label": "$675K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.616979,
+          37.92347
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "5efd524c-00da-51c9-9255-82fd6aee2967",
         "address": "1633-San-Francisco-St-Carrollton-TX-75007",
         "beds": 3,
