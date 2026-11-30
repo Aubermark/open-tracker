@@ -82513,6 +82513,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "f608db97-9148-5992-bab5-6b176bb4a8a8",
+        "address": "1105 Sandstone View Way",
+        "beds": 4,
+        "baths": 3,
+        "sqft": 2172,
+        "listed_at": "2026-11-30T21:10:03.000Z",
+        "days_on_market": "0",
+        "current_price": 455000,
+        "price_label": "$455K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.157945,
+          36.283006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "f62535bc-f834-5243-9017-fa2c6a284011",
         "address": "6401-Forest-Grove-Dr-Fredericksburg-VA-22407",
         "beds": 4,
