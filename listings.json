@@ -7081,6 +7081,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "156cb0a0-f094-53c4-a85c-1ca09c914bfd",
+        "address": "37353 Rutledge Dr",
+        "beds": 3,
+        "baths": 1.5,
+        "sqft": 1260,
+        "listed_at": "2026-11-30T07:30:03.000Z",
+        "days_on_market": "0",
+        "current_price": 273000,
+        "price_label": "$273K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.197879,
+          28.260551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "157c1bf4-08b4-4332-8300-c1eb3d23954e",
         "address": "649-Cassia-Ct-Crystal-Lake-IL-60012",
         "beds": 3,
