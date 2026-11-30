@@ -32134,6 +32134,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "6133c3e9-5552-5031-866f-41b86cd3a89d",
+        "address": "7140 Bedrock Cir",
+        "beds": 5,
+        "baths": 4.5,
+        "sqft": 3896,
+        "listed_at": "2026-11-30T09:00:03.000Z",
+        "days_on_market": "0",
+        "current_price": 420000,
+        "price_label": "$420K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.097477,
+          33.674029
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "613f15ef-d272-54af-be4a-4044fe756961",
         "address": "3011-Kansas-City-Dr-Monroe-NC-28110",
         "beds": 3,
@@ -63607,6 +63628,27 @@
         "coordinates": [
           -96.625798,
           33.280873
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "c1c6460b-8326-579f-91f8-af6a8b8dd08c",
+        "address": "371 Crestbrook Ln",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 2207,
+        "listed_at": "2026-11-30T09:00:03.000Z",
+        "days_on_market": "0",
+        "current_price": 420000,
+        "price_label": "$420K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.752632,
+          33.961112
         ]
       }
     },
