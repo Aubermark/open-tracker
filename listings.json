@@ -23881,6 +23881,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "47eca059-393f-4c85-8747-73fba3e9e8e4",
+        "address": "224 Grove St",
+        "beds": 4,
+        "baths": 3,
+        "sqft": 1950,
+        "listed_at": "2026-11-30T08:40:03.000Z",
+        "days_on_market": "0",
+        "current_price": 425000,
+        "price_label": "$425K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.354415,
+          33.944254
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "480ad4cf-4b12-4389-9c56-b0032d8c67ca",
         "address": "424 Sambar Bay Dr",
         "beds": 3,
