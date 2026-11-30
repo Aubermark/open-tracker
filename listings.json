@@ -15523,6 +15523,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "302ce490-f96b-53fc-84da-38a737cac687",
+        "address": "1572 Deerfield Ave",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1817,
+        "listed_at": "2026-11-30T15:20:06.000Z",
+        "days_on_market": "40",
+        "current_price": 306000,
+        "price_label": "$306K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.228825,
+          28.907207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "30550a2a-c3da-530b-8e2f-b5650fefc04b",
         "address": "4610-Devon-Ave-Lakeland-FL-33813",
         "beds": 3,
@@ -26689,27 +26710,6 @@
         "coordinates": [
           -80.154093,
           32.989326
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "5197cf5b-5d79-573a-9efe-3f84157415e0",
-        "address": "6036-N-72nd-Dr-Glendale-AZ-85303-15945752",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1168,
-        "listed_at": "2026-10-31T18:20:06.000Z",
-        "days_on_market": "110",
-        "current_price": 310000,
-        "price_label": "$310K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -112.214694,
-          33.525023
         ]
       }
     },
