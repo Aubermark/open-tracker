@@ -27094,27 +27094,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "520c6f08-faa8-5cb6-a71d-871ef0421b22",
-        "address": "102-Bowdoin-St-San-Antonio-TX-78237",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1238,
-        "listed_at": "2026-11-19T07:20:53.000Z",
-        "days_on_market": "84",
-        "current_price": 200000,
-        "price_label": "$200K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -98.544357,
-          29.437004
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "520fe447-13e3-525c-88b1-f6418cbdf8d5",
         "address": "5272 Pebble Glen Dr",
         "beds": 3,
@@ -57076,6 +57055,27 @@
         "coordinates": [
           -77.542034,
           38.237274
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "ae1b3f0b-c099-56c1-b875-486fdeff3a05",
+        "address": "219 Marianne Pl",
+        "beds": 5,
+        "baths": 3,
+        "sqft": 3127,
+        "listed_at": "2026-11-30T18:30:04.000Z",
+        "days_on_market": "0",
+        "current_price": 760000,
+        "price_label": "$760K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.469621,
+          38.458096
         ]
       }
     },
