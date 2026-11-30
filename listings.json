@@ -16762,6 +16762,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "33efebca-f900-5f67-a7c5-cfd7b2f927f5",
+        "address": "808 Turtle Creek Rd",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1158,
+        "listed_at": "2026-11-30T16:20:04.000Z",
+        "days_on_market": "0",
+        "current_price": 281000,
+        "price_label": "$281K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.216394,
+          36.5364
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "33f6233f-5c0e-561a-9aa3-5193505eb34d",
         "address": "6208 Branchwood Trl",
         "beds": 5,
@@ -48382,6 +48403,27 @@
         "coordinates": [
           -96.547968,
           33.016698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "958c39ec-bd80-55ad-b1e8-eb7e0af13c42",
+        "address": "16130 SE Bridge Creek Ct",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 3308,
+        "listed_at": "2026-11-30T16:20:03.000Z",
+        "days_on_market": "0",
+        "current_price": 840000,
+        "price_label": "$840K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.498167,
+          45.417694
         ]
       }
     },
