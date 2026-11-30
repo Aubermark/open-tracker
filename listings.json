@@ -19807,6 +19807,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "3cc805b8-d641-4b86-a758-e801fe0cf4fb",
+        "address": "8921 Cedar Grove Rd",
+        "beds": 3,
+        "baths": 3,
+        "sqft": 2531,
+        "listed_at": "2026-11-30T18:20:04.000Z",
+        "days_on_market": "0",
+        "current_price": 672000,
+        "price_label": "$672K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.625232,
+          36.555524
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "3cd788a7-a829-5c89-94bb-095bec803af5",
         "address": "7660 Arches Ln",
         "beds": 5,
