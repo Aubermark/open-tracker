@@ -32911,6 +32911,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "62b82dfc-65d6-50c4-ad24-7c4846bc0de0",
+        "address": "1293 Jandras Cir SE",
+        "beds": 3,
+        "baths": 3.5,
+        "sqft": 1050,
+        "listed_at": "2026-11-30T20:40:03.000Z",
+        "days_on_market": "0",
+        "current_price": 275000,
+        "price_label": "$275K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.344249,
+          33.717643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "62be9da0-bd9f-5c3c-abf3-eebe6bdabddd",
         "address": "3472 S Murlo Way",
         "beds": 3,
