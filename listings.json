@@ -81778,6 +81778,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "f6ecd871-de72-586d-b301-184658e3ec35",
+        "address": "58 Randy Way",
+        "beds": 4,
+        "baths": 3,
+        "sqft": 3118,
+        "listed_at": "2026-11-30T09:30:03.000Z",
+        "days_on_market": "0",
+        "current_price": 375000,
+        "price_label": "$375K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.787744,
+          33.980496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "f6f27dfa-c264-52d3-8fe3-a16a8775c986",
         "address": "19414-Winding-Branch-Dr-Katy-TX-77449",
         "beds": 3,
