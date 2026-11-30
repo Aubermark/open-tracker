@@ -36439,6 +36439,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "6eee5d92-ed07-5769-b922-ba7f5ee9e1a4",
+        "address": "181 Oak Green Dr",
+        "beds": 2,
+        "baths": 2.5,
+        "sqft": 1417,
+        "listed_at": "2026-11-30T08:30:03.000Z",
+        "days_on_market": "0",
+        "current_price": 257000,
+        "price_label": "$257K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.056752,
+          33.921219
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "6ef41a98-65cd-5795-864a-4866254562f1",
         "address": "26029 Luzon Ct",
         "beds": 3,
