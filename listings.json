@@ -79783,6 +79783,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "f09195c0-428a-5fc1-a5db-0522cf0a117c",
+        "address": "6510 Grey Fox Way",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 1856,
+        "listed_at": "2026-11-30T08:50:03.000Z",
+        "days_on_market": "0",
+        "current_price": 237000,
+        "price_label": "$237K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.465333,
+          33.581737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "f099091c-c6b2-56f6-959c-3163e4e2b66c",
         "address": "3293 Sand Ct",
         "beds": 2,
