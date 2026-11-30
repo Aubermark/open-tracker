@@ -81379,6 +81379,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "f20836d4-e5d8-5b89-8739-976a2e8ca671",
+        "address": "2214 E 39th St",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1655,
+        "listed_at": "2026-11-30T21:40:04.000Z",
+        "days_on_market": "0",
+        "current_price": 210000,
+        "price_label": "$210K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.658557,
+          41.49784
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "f208c3a6-957f-5805-92e5-b249584508f7",
         "address": "3441-Bridgeton-Cv-Antioch-TN-37013",
         "beds": 3,
