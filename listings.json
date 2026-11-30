@@ -12499,27 +12499,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "280f3d8d-e2f9-511f-bf38-52285bec04bf",
-        "address": "409 Iona Way",
-        "beds": 2,
-        "baths": 2.5,
-        "sqft": 1716,
-        "listed_at": "2026-11-17T20:10:04.000Z",
-        "days_on_market": "13",
-        "current_price": 380000,
-        "price_label": "$380K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.679266,
-          35.988962
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "2813f8b3-d672-5581-9af6-88febfa8f713",
         "address": "12904-E-54th-St-Kansas-City-MO-64133",
         "beds": 3,
@@ -36271,27 +36250,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "6d169325-87ca-5a58-b52c-9e475d9709d0",
-        "address": "6167-E-Livingston-Loop-Prescott-Valley-AZ-86314",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1561,
-        "listed_at": "2026-10-29T06:42:18.000Z",
-        "days_on_market": "66",
-        "current_price": 436000,
-        "price_label": "$436K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -112.356636,
-          34.624655
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "6d1c0603-b790-5533-97ac-9fb8e3db6c2e",
         "address": "274-Oradell-Ave-Paramus-NJ-07652",
         "beds": 5,
@@ -37336,6 +37294,27 @@
         "coordinates": [
           -119.719093,
           39.623121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "714f02c2-d902-58c7-b7e6-55c13e300d2d",
+        "address": "1390 Amsterdam Ct",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1600,
+        "listed_at": "2026-11-30T17:30:03.000Z",
+        "days_on_market": "0",
+        "current_price": 435000,
+        "price_label": "$435K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.848112,
+          38.887582
         ]
       }
     },
