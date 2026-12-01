@@ -37909,6 +37909,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "72405aa2-b38f-5691-ad7e-d12a3e7a098d",
+        "address": "4731 Redbud Place Ln",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1200,
+        "listed_at": "2026-12-01T12:10:03.000Z",
+        "days_on_market": "0",
+        "current_price": 210000,
+        "price_label": "$210K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.769869,
+          29.496393
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "725f8cda-70ac-5e23-be8c-b8359000641f",
         "address": "220-Haywood-Ln-Nashville-TN-37211",
         "beds": 4,
