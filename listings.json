@@ -1579,6 +1579,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "03d224cd-2136-5576-b26c-3b7ec921d5e6",
+        "address": "9805 Strike the Gold Ln",
+        "beds": 5,
+        "baths": 5.5,
+        "sqft": 5436,
+        "listed_at": "2026-12-01T18:40:04.000Z",
+        "days_on_market": "0",
+        "current_price": 1725000,
+        "price_label": "$1.725M"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.810491,
+          34.982314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "03d330d2-d259-4a94-9148-241e24d77dec",
         "address": "782-High-Summit-Dr-Talking-Rock-GA-30175",
         "beds": 2,
@@ -6886,6 +6907,27 @@
         "coordinates": [
           -85.183686,
           34.243166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "14c83560-f09e-567b-8534-53e3f17d8f1c",
+        "address": "5667 Hammermill Dr",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 3608,
+        "listed_at": "2026-12-01T18:40:04.000Z",
+        "days_on_market": "0",
+        "current_price": 400000,
+        "price_label": "$400K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.63801,
+          35.338774
         ]
       }
     },
@@ -21481,6 +21523,27 @@
         "coordinates": [
           -95.839041,
           46.829444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "40cb6e43-3c35-55ce-b5c2-828fd1995e86",
+        "address": "877 Huntington Hills Dr",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 2094,
+        "listed_at": "2026-12-01T18:40:04.000Z",
+        "days_on_market": "0",
+        "current_price": 390000,
+        "price_label": "$390K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.258339,
+          35.504011
         ]
       }
     },
@@ -39142,6 +39205,27 @@
         "coordinates": [
           -82.013219,
           26.630717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "764bbd01-9381-5aec-b4a4-b56617e2d889",
+        "address": "4017 Persimmon Rd",
+        "beds": 3,
+        "baths": 3,
+        "sqft": 2526,
+        "listed_at": "2026-12-01T18:40:04.000Z",
+        "days_on_market": "0",
+        "current_price": 710000,
+        "price_label": "$710K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.873685,
+          34.812768
         ]
       }
     },
