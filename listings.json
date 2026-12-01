@@ -54415,27 +54415,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "a3a3f779-36bb-5fbe-8b0a-da100b5fc6a5",
-        "address": "1208-Hillcrest-Dr-Euless-TX-76039",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1805,
-        "listed_at": "2026-09-24T01:30:03.000Z",
-        "days_on_market": "84",
-        "current_price": 372000,
-        "price_label": "$372K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.075328,
-          32.854515
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "a3a56586-3400-58db-86fa-f737cc5902eb",
         "address": "213-Joseph-E-Lowery-Blvd-Nw-Atlanta-GA-30314",
         "beds": 4,
@@ -58546,6 +58525,27 @@
         "coordinates": [
           -97.888624,
           36.382523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "b00b7e85-48fe-438c-8b59-6204d7dc7e84",
+        "address": "1916 Kirby Landing Dr",
+        "beds": 2,
+        "baths": 3.5,
+        "sqft": 1868,
+        "listed_at": "2026-12-01T20:30:03.000Z",
+        "days_on_market": "0",
+        "current_price": 300000,
+        "price_label": "$300K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.399559,
+          29.641019
         ]
       }
     },
@@ -64552,6 +64552,27 @@
         "coordinates": [
           -84.854451,
           33.95615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "c04d71e6-ae9a-5a40-8c9b-55e3d99461ff",
+        "address": "107 N Pointe Pkwy",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 2051,
+        "listed_at": "2026-12-01T20:30:03.000Z",
+        "days_on_market": "0",
+        "current_price": 326000,
+        "price_label": "$326K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.998112,
+          33.081715
         ]
       }
     },
