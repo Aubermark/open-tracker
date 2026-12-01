@@ -65734,6 +65734,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "c379a31c-154a-5c33-a4d1-7a617ab5aef4",
+        "address": "6034 Willowbend Blvd",
+        "beds": 3,
+        "baths": 3,
+        "sqft": 3448,
+        "listed_at": "2026-12-01T21:50:03.000Z",
+        "days_on_market": "0",
+        "current_price": 520000,
+        "price_label": "$520K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.497061,
+          29.666633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "c37ad2fa-8b9e-5f72-bdd5-98772283cfcd",
         "address": "303-Currie-Ave-Killeen-TX-76541",
         "beds": 4,
