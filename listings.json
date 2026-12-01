@@ -34507,6 +34507,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "66f963ab-f430-5089-a516-e425cd9eb15b",
+        "address": "412 N Donar Dr",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 1648,
+        "listed_at": "2026-12-01T15:40:04.000Z",
+        "days_on_market": "0",
+        "current_price": 235000,
+        "price_label": "$235K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.85008,
+          34.106395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "6746c187-9960-535c-bcee-0c947b6f6a3c",
         "address": "4982-Follansbee-Rd-Winston-Salem-NC-27127",
         "beds": 3,
@@ -63544,6 +63565,27 @@
         "coordinates": [
           -86.563095,
           33.733526
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "bee19141-f99b-5a17-84de-901806c0532d",
+        "address": "5205 Light St",
+        "beds": 3,
+        "baths": 1.5,
+        "sqft": 1247,
+        "listed_at": "2026-12-01T15:40:04.000Z",
+        "days_on_market": "0",
+        "current_price": 660000,
+        "price_label": "$660K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.211136,
+          38.809795
         ]
       }
     },
