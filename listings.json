@@ -41962,27 +41962,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "7fc64fce-0ff1-5f4e-93df-83fc144f0961",
-        "address": "4135-Eastway-Rd-Cleveland-OH-44121",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1654,
-        "listed_at": "2026-11-25T21:10:06.000Z",
-        "days_on_market": "204",
-        "current_price": 181000,
-        "price_label": "$181K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.531094,
-          41.504641
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "7fd9a680-4252-5e10-957c-7b725da2c7f6",
         "address": "2136-Mountainview-Dr-Hurst-TX-76054",
         "beds": 3,
@@ -61450,27 +61429,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "b8e0b0fe-af60-52b3-b805-422feb5652fa",
-        "address": "700-Leeds-Garden-Ter-Alpharetta-GA-30022",
-        "beds": 5,
-        "baths": 5.5,
-        "sqft": 5058,
-        "listed_at": "2026-10-29T06:42:21.000Z",
-        "days_on_market": "118",
-        "current_price": 912000,
-        "price_label": "$912K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.271324,
-          34.017624
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "b8efc96c-09fa-5364-bf1d-1de11c6fca92",
         "address": "414 Loyd Rd",
         "beds": 5,
@@ -75388,6 +75346,27 @@
         "coordinates": [
           -97.68028,
           30.709246
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "df524979-0a23-5f1e-86de-0a4398b164e0",
+        "address": "7520-Altus-Dr-S-Jacksonville-FL-32277",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1367,
+        "listed_at": "2026-12-01T14:40:05.000Z",
+        "days_on_market": "201",
+        "current_price": 240000,
+        "price_label": "$240K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.571641,
+          30.356346
         ]
       }
     },
