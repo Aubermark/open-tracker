@@ -35095,6 +35095,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "6889a978-27dc-52f4-888d-7cc943461754",
+        "address": "5209 Isabel Way S",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1779,
+        "listed_at": "2026-12-01T21:00:04.000Z",
+        "days_on_market": "0",
+        "current_price": 160000,
+        "price_label": "$160K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.166387,
+          30.608891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "6896b958-f431-5ddd-92dc-ef11fac514d8",
         "address": "4704 Benridge Ln",
         "beds": 4,
