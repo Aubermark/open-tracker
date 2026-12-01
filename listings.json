@@ -8593,6 +8593,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "1a34ee44-6037-517c-a01b-355580f992d8",
+        "address": "9517 Indian Trl",
+        "beds": 4,
+        "baths": 3.5,
+        "sqft": 3148,
+        "listed_at": "2026-12-01T19:10:04.000Z",
+        "days_on_market": "0",
+        "current_price": 700000,
+        "price_label": "$700K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.263271,
+          33.336392
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "1a85d41b-2a25-56fd-961c-835ce67358a8",
         "address": "10320 W Serene Ave",
         "beds": 5,
@@ -9343,6 +9364,27 @@
         "coordinates": [
           -96.964677,
           33.239223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "1e2120c7-4c6d-5823-90a7-b45de92b9065",
+        "address": "17711 Trinity St",
+        "beds": 3,
+        "baths": 1,
+        "sqft": 1254,
+        "listed_at": "2026-12-01T19:10:04.000Z",
+        "days_on_market": "0",
+        "current_price": 110000,
+        "price_label": "$110K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.24966,
+          42.421916
         ]
       }
     },
@@ -25996,27 +26038,6 @@
         "coordinates": [
           -121.301769,
           38.749399
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "4e3d1131-f5cd-59cc-8af2-b0c18de3a3d4",
-        "address": "14442 N Saguaro Blvd",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 2013,
-        "listed_at": "2026-12-01T08:10:04.000Z",
-        "days_on_market": "1",
-        "current_price": 530000,
-        "price_label": "$530K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -111.717705,
-          33.617645
         ]
       }
     },
@@ -46555,6 +46576,27 @@
         "coordinates": [
           -94.654729,
           39.213572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "8d10298b-62ee-56d2-89cd-f63a62511e1e",
+        "address": "5310-Firewood-Dr-Arlington-TX-76016",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 2252,
+        "listed_at": "2026-12-01T19:10:06.000Z",
+        "days_on_market": "272",
+        "current_price": 329000,
+        "price_label": "$329K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.189279,
+          32.704659
         ]
       }
     },
