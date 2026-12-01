@@ -37048,27 +37048,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "6f8485f1-1586-5a1b-abdc-d42c496afe75",
-        "address": "3803 Split Oak Dr",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1240,
-        "listed_at": "2026-10-16T21:00:02.000Z",
-        "days_on_market": "46",
-        "current_price": 210000,
-        "price_label": "$210K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.712205,
-          31.064859
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "6f86bb8b-5302-5a77-a934-f2660636f4bb",
         "address": "10838-S-Southridge-Dr-Portland-OR-97219",
         "beds": 4,
@@ -74128,6 +74107,27 @@
         "coordinates": [
           -76.995295,
           38.637165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "db402e24-d015-547b-a067-c61064c1518c",
+        "address": "2500 NW 109th St",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1741,
+        "listed_at": "2026-12-01T15:30:05.000Z",
+        "days_on_market": "43",
+        "current_price": 215000,
+        "price_label": "$215K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.559002,
+          35.580967
         ]
       }
     },
