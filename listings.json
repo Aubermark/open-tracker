@@ -62122,6 +62122,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "ba8f59a5-23b6-5fcb-809b-3340d676f4b2",
+        "address": "12706-Grovehurst-Ave-Winter-Garden-FL-34787",
+        "beds": 5,
+        "baths": 3,
+        "sqft": 3382,
+        "listed_at": "2026-12-01T16:00:06.000Z",
+        "days_on_market": "145",
+        "current_price": 575000,
+        "price_label": "$575K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.57986,
+          28.525944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "ba97ce88-503e-5bfc-8f56-ebc82ba0c124",
         "address": "984-Forest-Pond-Ct-Marietta-GA-30068",
         "beds": 6,
