@@ -16006,6 +16006,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "31131ebb-2368-52ee-a4eb-b5491c899a1a",
+        "address": "17246 Deering St",
+        "beds": 3,
+        "baths": 4,
+        "sqft": 2381,
+        "listed_at": "2026-12-01T20:20:04.000Z",
+        "days_on_market": "0",
+        "current_price": 375000,
+        "price_label": "$375K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.320235,
+          42.414269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "3126afd2-a995-5f62-aa05-2916c4945197",
         "address": "5417-W-Parsons-Rd-Phoenix-AZ-85083",
         "beds": 3,
@@ -37573,6 +37594,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "70ed2b43-5ab0-5433-bfda-0fdca637bdb1",
+        "address": "2545-W-Mount-Vernon-Rd-Bethpage-TN-37022",
+        "beds": 3,
+        "baths": 1,
+        "sqft": 1160,
+        "listed_at": "2026-12-01T20:20:05.000Z",
+        "days_on_market": "71",
+        "current_price": 271000,
+        "price_label": "$271K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.347936,
+          36.548436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "70fb2d8b-9604-5136-914d-98d5547ad852",
         "address": "5609-Camilla-Dr-Charlotte-NC-28226",
         "beds": 5,
@@ -52918,6 +52960,27 @@
         "coordinates": [
           -122.970073,
           45.540579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "9ffd1941-25a5-5abc-8dab-f6fec0f5c734",
+        "address": "1347 Trafalgar Dr",
+        "beds": 5,
+        "baths": 3.5,
+        "sqft": 3135,
+        "listed_at": "2026-12-01T20:20:04.000Z",
+        "days_on_market": "0",
+        "current_price": 488000,
+        "price_label": "$488K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.04693,
+          35.970545
         ]
       }
     },
