@@ -19009,6 +19009,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "3a5da826-7b56-4f5e-a5b5-50b8505ecd59",
+        "address": "305 Natchez St",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 1509,
+        "listed_at": "2026-12-01T15:00:03.000Z",
+        "days_on_market": "0",
+        "current_price": 250000,
+        "price_label": "$250K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.868669,
+          32.529659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "3a6a2590-dda2-5247-86a0-ddcbf2a03c5b",
         "address": "3016-Wyntree-Ct-Matthews-NC-28104",
         "beds": 3,
@@ -41221,6 +41242,27 @@
         "coordinates": [
           -96.692279,
           33.154116
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "7d869282-c4d1-5449-94af-0e692b8ca686",
+        "address": "3525 Open Range Ct",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 2348,
+        "listed_at": "2026-12-01T15:00:03.000Z",
+        "days_on_market": "0",
+        "current_price": 380000,
+        "price_label": "$380K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.364526,
+          30.726438
         ]
       }
     },
@@ -66883,27 +66925,6 @@
         "coordinates": [
           -121.90603,
           37.670971
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "c8152d42-b787-51cf-aa11-4fe62d10010a",
-        "address": "295-Best-St-Berea-OH-44017",
-        "beds": 5,
-        "baths": 1,
-        "sqft": 1584,
-        "listed_at": "2026-11-05T07:09:50.000Z",
-        "days_on_market": "68",
-        "current_price": 245000,
-        "price_label": "$245K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.870478,
-          41.355339
         ]
       }
     },
