@@ -51874,6 +51874,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "9dbd90f5-e379-579e-9b2a-f56192e5af43",
+        "address": "2819 Avenue S NW",
+        "beds": 3,
+        "baths": 1.5,
+        "sqft": 2098,
+        "listed_at": "2026-12-01T18:30:05.000Z",
+        "days_on_market": "9",
+        "current_price": 243000,
+        "price_label": "$243K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.763158,
+          28.043464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "9dbf609e-adea-5716-8e83-61bc7b292358",
         "address": "7557 Brody Meadows St",
         "beds": 2,
