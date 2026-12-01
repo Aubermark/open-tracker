@@ -38035,6 +38035,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "7256c1eb-c8ed-55fc-9198-decd7854c1b3",
+        "address": "1115-Long-Prairie-Dr-Katy-TX-77450",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 2643,
+        "listed_at": "2026-12-01T22:10:06.000Z",
+        "days_on_market": "78",
+        "current_price": 334000,
+        "price_label": "$334K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.769188,
+          29.765765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "725f8cda-70ac-5e23-be8c-b8359000641f",
         "address": "220-Haywood-Ln-Nashville-TN-37211",
         "beds": 4,
@@ -54856,6 +54877,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "a4b17c5a-f6bf-50af-a418-8ae6c789f2c3",
+        "address": "15604 S Kenwood St",
+        "beds": 4,
+        "baths": 3,
+        "sqft": 2192,
+        "listed_at": "2026-12-01T22:10:04.000Z",
+        "days_on_market": "0",
+        "current_price": 400000,
+        "price_label": "$400K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.783967,
+          38.844987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "a4c03f8c-76ed-58d5-9514-c5def69f4a9b",
         "address": "1330 Quentin St",
         "beds": 3,
@@ -56950,27 +56992,6 @@
         "coordinates": [
           -80.8479,
           36.256284
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "ababc45e-ac05-5136-b1c0-5e5e85cd912c",
-        "address": "4246-E-Tyson-St-Gilbert-AZ-85295",
-        "beds": 4,
-        "baths": 2.5,
-        "sqft": 1601,
-        "listed_at": "2026-11-12T07:10:29.000Z",
-        "days_on_market": "217",
-        "current_price": 394000,
-        "price_label": "$394K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -111.6985,
-          33.311437
         ]
       }
     },
