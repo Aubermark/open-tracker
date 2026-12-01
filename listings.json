@@ -35515,6 +35515,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "6a6f5afe-a7d4-5090-9b81-d82d394a249e",
+        "address": "3375 Bristlecone Dr",
+        "beds": 6,
+        "baths": 3.5,
+        "sqft": 4270,
+        "listed_at": "2026-12-01T08:50:04.000Z",
+        "days_on_market": "0",
+        "current_price": 430000,
+        "price_label": "$430K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.181584,
+          30.620545
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "6a7674ac-4016-5ac1-ae76-55c4f714a99d",
         "address": "852 Carter Rd",
         "beds": 5,
