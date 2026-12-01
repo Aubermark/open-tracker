@@ -4225,6 +4225,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "0c30afa3-8410-5f3e-953a-b5a802d32ddc",
+        "address": "10001 Peace Way",
+        "beds": 1,
+        "baths": 1,
+        "sqft": 876,
+        "listed_at": "2026-12-01T19:20:04.000Z",
+        "days_on_market": "0",
+        "current_price": 215000,
+        "price_label": "$215K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.310811,
+          36.107318
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "0c318fa0-d43e-558f-bfc2-cbfed065a2c9",
         "address": "6005-La-Castana-Way-Sacramento-CA-95823",
         "beds": 4,
@@ -31477,27 +31498,6 @@
         "coordinates": [
           -116.522576,
           32.823527
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "5d9e924a-3994-5aff-879d-fa282cc62d11",
-        "address": "120 Smith St",
-        "beds": 4,
-        "baths": 3,
-        "sqft": 2731,
-        "listed_at": "2026-10-17T10:30:03.000Z",
-        "days_on_market": "45",
-        "current_price": 367000,
-        "price_label": "$367K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -80.437199,
-          34.991144
         ]
       }
     },
@@ -63670,6 +63670,27 @@
         "coordinates": [
           -82.130093,
           27.998089
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "beb9cf3b-fb3d-5fbd-a18e-b732e19d49e2",
+        "address": "4136 Kennison Village Dr",
+        "beds": 2,
+        "baths": 1,
+        "sqft": 971,
+        "listed_at": "2026-12-01T19:20:05.000Z",
+        "days_on_market": "0",
+        "current_price": 193000,
+        "price_label": "$193K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.28611,
+          36.028848
         ]
       }
     },
