@@ -7795,6 +7795,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "17f60cf2-f76a-5534-9f21-09f3d1ebcfd3",
+        "address": "10702 Idlebrook Dr",
+        "beds": 4,
+        "baths": 3,
+        "sqft": 2808,
+        "listed_at": "2026-12-01T13:00:03.000Z",
+        "days_on_market": "0",
+        "current_price": 320000,
+        "price_label": "$320K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.581135,
+          29.978013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "17fab463-910c-5a0c-981d-45f7829d1e69",
         "address": "2695-E-Vermont-Ct-Gilbert-AZ-85295-18320450",
         "beds": 3,
