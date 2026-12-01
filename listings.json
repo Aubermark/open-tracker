@@ -81022,6 +81022,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "f0290514-92c6-512f-a024-e844cf2a2afa",
+        "address": "162-Trotters-Creek-Ln-Wright-City-MO-63390",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 2437,
+        "listed_at": "2026-12-01T13:40:06.000Z",
+        "days_on_market": "60",
+        "current_price": 315000,
+        "price_label": "$315K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.040144,
+          38.818743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "f031a620-bd32-52c6-9de6-659414145630",
         "address": "614-Lafayette-Dr-Hillsborough-NC-27278",
         "beds": 4,
