@@ -25960,6 +25960,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "4e3d1131-f5cd-59cc-8af2-b0c18de3a3d4",
+        "address": "14442 N Saguaro Blvd",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 2013,
+        "listed_at": "2026-12-01T08:10:04.000Z",
+        "days_on_market": "0",
+        "current_price": 530000,
+        "price_label": "$530K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.717705,
+          33.617645
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "4e7e2e24-ec27-586d-937b-e219c67e977d",
         "address": "5651 Carpenter Rd",
         "beds": 2,
