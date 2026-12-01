@@ -4813,6 +4813,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "0dfe7ef0-0cba-5406-84b8-74d8a5a78137",
+        "address": "16966 Rosedown Gln",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1811,
+        "listed_at": "2026-12-01T23:30:03.000Z",
+        "days_on_market": "0",
+        "current_price": 400000,
+        "price_label": "$400K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.367434,
+          27.517301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "0e25a0e3-4d3f-46f0-bde3-ea2edbe15dc1",
         "address": "241 Payton Pl",
         "beds": 3,
@@ -25519,6 +25540,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "4c0f73e9-2a50-577f-b480-ce0ba7d30385",
+        "address": "12258 Hollybush Ter",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1357,
+        "listed_at": "2026-12-01T23:30:03.000Z",
+        "days_on_market": "0",
+        "current_price": 420000,
+        "price_label": "$420K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.420455,
+          27.428051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "4c32862d-9a3f-538a-9234-d00368013a45",
         "address": "632 NE Garswood Ln",
         "beds": 2,
@@ -25996,27 +26038,6 @@
         "coordinates": [
           -86.610298,
           33.762154
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "4dc8471e-2419-5ed8-bfb9-ae5f7c854702",
-        "address": "429-Old-Speedway-Dr-Nw-Concord-NC-28027",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1643,
-        "listed_at": "2026-11-05T07:09:51.000Z",
-        "days_on_market": "280",
-        "current_price": 365000,
-        "price_label": "$365K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -80.644577,
-          35.410376
         ]
       }
     },
@@ -80155,6 +80176,27 @@
         "coordinates": [
           -81.738708,
           28.588104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "ecf03ba0-85d4-51e8-9b18-1ab37852399c",
+        "address": "10636 Carloway Hills Dr",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1252,
+        "listed_at": "2026-12-01T23:30:03.000Z",
+        "days_on_market": "0",
+        "current_price": 279000,
+        "price_label": "$279K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.330676,
+          27.759802
         ]
       }
     },
