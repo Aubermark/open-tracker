@@ -33478,27 +33478,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "638eb256-43b7-5296-8872-9ad53c0e102e",
-        "address": "7927 High Knoll Ln",
-        "beds": 4,
-        "baths": 3.5,
-        "sqft": 2821,
-        "listed_at": "2026-11-19T07:20:52.000Z",
-        "days_on_market": "36",
-        "current_price": 430000,
-        "price_label": "$430K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -95.683003,
-          29.894361
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "638f3355-bb44-5096-a4c6-4426bcc85a9a",
         "address": "1825 N Miro St",
         "beds": 3,
@@ -66988,6 +66967,27 @@
         "coordinates": [
           -81.985027,
           29.753967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "c738886a-90c4-590e-88a1-6a97fc2d59ff",
+        "address": "225 Cranes Nest Dr",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 2595,
+        "listed_at": "2026-12-01T22:00:03.000Z",
+        "days_on_market": "0",
+        "current_price": 340000,
+        "price_label": "$340K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.437381,
+          36.073247
         ]
       }
     },
