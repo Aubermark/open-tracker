@@ -14557,6 +14557,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "2ce84ac1-6862-5946-94dc-95b3eb808128",
+        "address": "1652 Harris Ave",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1246,
+        "listed_at": "2026-12-01T22:20:06.000Z",
+        "days_on_market": "14",
+        "current_price": 358000,
+        "price_label": "$358K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.031233,
+          45.00236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "2cebada8-8745-5973-9603-5689bcca7ff5",
         "address": "1817-Twin-Caves-Dr-Lewisburg-TN-37091",
         "beds": 3,
@@ -37168,6 +37189,27 @@
         "coordinates": [
           -104.854293,
           39.375381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "6f7a13b0-c638-5f11-bbc8-f5539c759d8e",
+        "address": "16245 Fayette St",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 1845,
+        "listed_at": "2026-12-01T22:20:04.000Z",
+        "days_on_market": "0",
+        "current_price": 385000,
+        "price_label": "$385K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.304086,
+          30.378265
         ]
       }
     },
