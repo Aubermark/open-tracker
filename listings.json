@@ -10441,27 +10441,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "219f7086-38b0-53dd-91a1-efd63949a964",
-        "address": "10103-Meredith-Ave-Silver-Spring-MD-20910",
-        "beds": 3,
-        "baths": 2.5,
-        "sqft": 1983,
-        "listed_at": "2026-11-19T07:20:55.000Z",
-        "days_on_market": "239",
-        "current_price": 600000,
-        "price_label": "$600K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -77.063877,
-          39.020989
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "21aa97eb-1fbe-5e9e-a36b-343a37f00ef3",
         "address": "716-Braidwood-Rdg-Nw-Acworth-GA-30101",
         "beds": 5,
@@ -61135,27 +61114,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "b7bd3b06-426f-5b65-9e0a-e211e9ea427d",
-        "address": "1065-Wixtown-Rd-Westmoreland-TN-37186",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1572,
-        "listed_at": "2026-10-29T06:42:19.000Z",
-        "days_on_market": "62",
-        "current_price": 336000,
-        "price_label": "$336K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.145316,
-          36.545026
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "b7d88bce-22e6-5197-964e-5c140722a065",
         "address": "106-Southwind-Cir-Newnan-GA-30265",
         "beds": 3,
@@ -66001,6 +65959,27 @@
         "coordinates": [
           -81.490299,
           28.181421
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "c540e0fb-5afa-5281-bb9d-e673d4c625ec",
+        "address": "6741 Pine Crest Trl S",
+        "beds": 2,
+        "baths": 2,
+        "sqft": 1396,
+        "listed_at": "2026-12-01T17:40:04.000Z",
+        "days_on_market": "0",
+        "current_price": 230000,
+        "price_label": "$230K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.954944,
+          44.850659
         ]
       }
     },
