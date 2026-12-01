@@ -18463,6 +18463,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "38d957e4-6733-55ad-895d-1d843bad3f2b",
+        "address": "112 Rivercamp St",
+        "beds": 4,
+        "baths": 3,
+        "sqft": 2346,
+        "listed_at": "2026-12-01T20:00:03.000Z",
+        "days_on_market": "0",
+        "current_price": 350000,
+        "price_label": "$350K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.351088,
+          35.587907
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "38e450c7-f742-5f81-97d6-22b8fd614f18",
         "address": "1618-Saddlebrook-Dr-Heath-OH-43056",
         "beds": 4,
@@ -36433,6 +36454,27 @@
         "coordinates": [
           -117.167836,
           34.112098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "6cac76df-c684-5348-b45a-5b388eb3a9ab",
+        "address": "4516 W Lake Mead Blvd",
+        "beds": 2,
+        "baths": 2,
+        "sqft": 1081,
+        "listed_at": "2026-12-01T20:00:05.000Z",
+        "days_on_market": "41",
+        "current_price": 160000,
+        "price_label": "$160K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.202878,
+          36.197155
         ]
       }
     },
@@ -55087,6 +55129,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "a6763874-f442-5af0-a84f-61cc8d3d44f1",
+        "address": "30 Kingston Ct",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 2369,
+        "listed_at": "2026-12-01T20:00:03.000Z",
+        "days_on_market": "0",
+        "current_price": 395000,
+        "price_label": "$395K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.531427,
+          36.092987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "a68c5b16-b027-5258-8cfa-e1775e57d261",
         "address": "936-Grove-Ave-South-Amboy-NJ-08879",
         "beds": 2,
@@ -67324,27 +67387,6 @@
         "coordinates": [
           -82.311684,
           27.797806
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "c86a03c4-8d25-5e30-b569-816b9c066fc7",
-        "address": "5935-Buena-Suerte-Rd-Yucca-Valley-CA-92284",
-        "beds": 3,
-        "baths": 2.5,
-        "sqft": 2107,
-        "listed_at": "2026-11-19T07:20:53.000Z",
-        "days_on_market": "95",
-        "current_price": 575000,
-        "price_label": "$575K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.41815,
-          34.145428
         ]
       }
     },
