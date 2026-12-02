@@ -25141,6 +25141,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "4a699dc0-ecc3-5664-be09-6832e982f7d7",
+        "address": "5025-Hillsboro-Pike-Apt-7-A-Nashville-TN-37215",
+        "beds": 2,
+        "baths": 1.5,
+        "sqft": 1194,
+        "listed_at": "2026-12-02T14:00:06.000Z",
+        "days_on_market": "85",
+        "current_price": 287000,
+        "price_label": "$287K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.823481,
+          36.097988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "4a72c54b-67b1-5a0d-9a4c-6ff637e2e458",
         "address": "807-Mountain-Meadows-Dr-Katy-TX-77450",
         "beds": 4,
