@@ -53386,6 +53386,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "a06604c8-4bfd-509d-aa70-79ed944f0446",
+        "address": "614 Golden Eagle Ct",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 2086,
+        "listed_at": "2026-12-02T18:10:04.000Z",
+        "days_on_market": "0",
+        "current_price": 465000,
+        "price_label": "$465K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.639676,
+          35.735659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "a078ee44-a3b9-5175-8e54-b1f50db14d1e",
         "address": "27-Glenna-Dr-Saint-Peters-MO-63376",
         "beds": 3,
@@ -68758,27 +68779,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "cb893676-cc9d-5628-a10f-f7d2d36b4681",
-        "address": "4917 Hill Dr",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1672,
-        "listed_at": "2026-11-04T15:00:05.000Z",
-        "days_on_market": "56",
-        "current_price": 178000,
-        "price_label": "$178K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.224005,
-          38.932801
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "cb964c83-2d89-5254-b719-1947a7b427a3",
         "address": "11874 Sea Oats St",
         "beds": 2,
@@ -81946,6 +81946,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "f1209c42-c899-556c-963a-9b11857fe616",
+        "address": "1764 Copperfield Ct",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1652,
+        "listed_at": "2026-12-02T18:10:04.000Z",
+        "days_on_market": "0",
+        "current_price": 265000,
+        "price_label": "$265K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.352405,
+          36.618954
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "f1271d8e-c43e-5567-b6b3-3318c4449cab",
         "address": "578-Garden-Ave-Woodbridge-NJ-07095",
         "beds": 3,
@@ -84187,6 +84208,27 @@
         "coordinates": [
           -81.534593,
           28.794589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "f7e215e5-8e20-507e-8da9-194ae63ccdd0",
+        "address": "4003 Old Settlement Ct",
+        "beds": 4,
+        "baths": 3.5,
+        "sqft": 3424,
+        "listed_at": "2026-12-02T18:10:06.000Z",
+        "days_on_market": "32",
+        "current_price": 435000,
+        "price_label": "$435K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.567639,
+          29.575682
         ]
       }
     },
