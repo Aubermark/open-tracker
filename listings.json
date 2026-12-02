@@ -23650,6 +23650,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "45a812f8-bb9a-5ad8-a1f7-a941f663175d",
+        "address": "664 Treeside Dr",
+        "beds": 5,
+        "baths": 2.5,
+        "sqft": 2526,
+        "listed_at": "2026-12-02T20:50:04.000Z",
+        "days_on_market": "0",
+        "current_price": 270000,
+        "price_label": "$270K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.56814,
+          41.127499
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "45abe540-aa12-5efa-9e8d-ca3750014112",
         "address": "2804-Churchill-St-Roseville-MN-55113",
         "beds": 3,
@@ -45742,27 +45763,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "89cd7622-adda-55c5-a3cc-cda38c68eefa",
-        "address": "3810-N-Wintergreen-Way-Avondale-AZ-85392-17782695",
-        "beds": 4,
-        "baths": 3,
-        "sqft": 2773,
-        "listed_at": "2026-11-25T21:30:06.000Z",
-        "days_on_market": "166",
-        "current_price": 499000,
-        "price_label": "$499K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -112.301148,
-          33.49055
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "89d4eda0-42f0-54e6-aebb-fdfbcaeb8036",
         "address": "18817-Kenwood-Trl-Lakeville-MN-55044",
         "beds": 4,
@@ -48991,6 +48991,27 @@
         "coordinates": [
           -86.524153,
           35.912691
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "946cc3ea-ae62-593b-8daf-4ddc8fa7f76c",
+        "address": "675 Courtland Blvd",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1351,
+        "listed_at": "2026-12-02T20:50:04.000Z",
+        "days_on_market": "0",
+        "current_price": 300000,
+        "price_label": "$300K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.178927,
+          28.88178
         ]
       }
     },
