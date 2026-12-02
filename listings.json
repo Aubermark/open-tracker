@@ -34843,6 +34843,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "675c825f-9edf-5c77-b8eb-c14a46e2c647",
+        "address": "381 Saint Julian Ln",
+        "beds": 4,
+        "baths": 4,
+        "sqft": 3188,
+        "listed_at": "2026-12-02T14:20:04.000Z",
+        "days_on_market": "0",
+        "current_price": 1310000,
+        "price_label": "$1.310M"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.842838,
+          33.753475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "6778312e-eb2b-5728-b1e3-ac404f4cd059",
         "address": "11544 Elmwood Ave N",
         "beds": 2,
