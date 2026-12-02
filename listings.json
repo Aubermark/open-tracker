@@ -32260,6 +32260,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "5f8fb1f6-f87f-5c55-8db6-19599de8d99d",
+        "address": "91 Camden Woods Pl",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1860,
+        "listed_at": "2026-12-02T08:20:03.000Z",
+        "days_on_market": "0",
+        "current_price": 319000,
+        "price_label": "$319K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.83299,
+          33.850299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "5f97b36c-68bf-58c0-bbbe-bf68a4accb64",
         "address": "6234-Simien-Rd-Indianapolis-IN-46237",
         "beds": 4,
