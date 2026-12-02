@@ -1579,27 +1579,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "03d224cd-2136-5576-b26c-3b7ec921d5e6",
-        "address": "9805 Strike the Gold Ln",
-        "beds": 5,
-        "baths": 5.5,
-        "sqft": 5436,
-        "listed_at": "2026-12-01T18:40:04.000Z",
-        "days_on_market": "1",
-        "current_price": 1725000,
-        "price_label": "$1.725M"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -80.810491,
-          34.982314
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "03d330d2-d259-4a94-9148-241e24d77dec",
         "address": "782-High-Summit-Dr-Talking-Rock-GA-30175",
         "beds": 2,
@@ -8272,6 +8251,27 @@
         "coordinates": [
           -96.558502,
           33.348673
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "19011c14-1a04-545f-b514-8a1bf88704fa",
+        "address": "679-Trinity-Mdw-San-Antonio-TX-78260",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 2726,
+        "listed_at": "2026-12-02T20:20:06.000Z",
+        "days_on_market": "132",
+        "current_price": 319000,
+        "price_label": "$319K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.482857,
+          29.703092
         ]
       }
     },
