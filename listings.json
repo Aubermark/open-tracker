@@ -34528,6 +34528,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "666016f9-13e7-5eba-aee9-6a7eee5eaabf",
+        "address": "7110 La Boiteaux Ave",
+        "beds": 2,
+        "baths": 1,
+        "sqft": 1119,
+        "listed_at": "2026-12-02T22:00:04.000Z",
+        "days_on_market": "0",
+        "current_price": 175000,
+        "price_label": "$175K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.555126,
+          39.223435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "667a282b-afef-5884-969c-4a7d6be78606",
         "address": "5752-Sunset-Trl-Ypsilanti-MI-48197",
         "beds": 3,
