@@ -52252,27 +52252,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "9dbf609e-adea-5716-8e83-61bc7b292358",
-        "address": "7557 Brody Meadows St",
-        "beds": 2,
-        "baths": 2,
-        "sqft": 1290,
-        "listed_at": "2026-11-12T07:10:28.000Z",
-        "days_on_market": "55",
-        "current_price": 300000,
-        "price_label": "$300K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -115.199072,
-          36.298092
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "9dd10347-1109-5e81-a2b7-4b05b42298c9",
         "address": "103-Turning-Leaf-Way-Hendersonville-TN-37075",
         "beds": 4,
@@ -83536,6 +83515,27 @@
         "coordinates": [
           -86.461634,
           36.592438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "f688c11d-d838-588b-b717-e2042728acca",
+        "address": "713 Ute Rd",
+        "beds": 2,
+        "baths": 2,
+        "sqft": 1169,
+        "listed_at": "2026-12-02T19:50:03.000Z",
+        "days_on_market": "0",
+        "current_price": 421000,
+        "price_label": "$421K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.480381,
+          34.530993
         ]
       }
     },
