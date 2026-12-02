@@ -15649,6 +15649,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "300ba368-3838-5194-8679-e2ad1762a549",
+        "address": "43307 N Terrace View Ave",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 1976,
+        "listed_at": "2026-12-02T09:40:03.000Z",
+        "days_on_market": "0",
+        "current_price": 610000,
+        "price_label": "$610K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.555439,
+          33.272396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "302ce490-f96b-53fc-84da-38a737cac687",
         "address": "1572 Deerfield Ave",
         "beds": 3,
