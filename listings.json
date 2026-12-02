@@ -8320,6 +8320,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "191bb7e8-c76a-5584-b15b-951ae3aff8d7",
+        "address": "12846-W-Rosewood-Dr-El-Mirage-AZ-85335",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1901,
+        "listed_at": "2026-12-02T16:50:05.000Z",
+        "days_on_market": "100",
+        "current_price": 345000,
+        "price_label": "$345K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.337311,
+          33.598218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "1920cc85-11d9-51c9-9967-65fbc5e7504d",
         "address": "1319 Briarmead Dr",
         "beds": 3,
@@ -41185,6 +41206,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "7ba04fc8-9492-556c-97d0-830a4eac3e14",
+        "address": "14156 Redland Rd",
+        "beds": 5,
+        "baths": 3,
+        "sqft": 3880,
+        "listed_at": "2026-12-02T16:50:03.000Z",
+        "days_on_market": "0",
+        "current_price": 1035000,
+        "price_label": "$1.035M"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.57567,
+          45.359741
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "7bd399a4-4671-5698-b49d-5fca664efb0d",
         "address": "10228-Donde-Ave-Las-Vegas-NV-89135-18329922",
         "beds": 3,
@@ -53401,6 +53443,27 @@
         "coordinates": [
           -90.618574,
           38.777307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "a08091c5-9a95-5bc1-bde8-6ef3bfd3d7a5",
+        "address": "787 Myhr Dr",
+        "beds": 3,
+        "baths": 3,
+        "sqft": 1982,
+        "listed_at": "2026-12-02T16:50:03.000Z",
+        "days_on_market": "0",
+        "current_price": 525000,
+        "price_label": "$525K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.938893,
+          36.057266
         ]
       }
     },
