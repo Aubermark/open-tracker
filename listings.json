@@ -78922,6 +78922,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "e8487657-eb33-547f-ab56-05e767e40d78",
+        "address": "102 Little Heath Ct",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1544,
+        "listed_at": "2026-12-02T14:10:03.000Z",
+        "days_on_market": "0",
+        "current_price": 310000,
+        "price_label": "$310K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.487163,
+          35.78316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "e850903f-329d-5436-b8e0-9a8fee5eba05",
         "address": "6412-Pleasant-Creek-Ct-Raleigh-NC-27613",
         "beds": 3,
