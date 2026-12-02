@@ -10777,6 +10777,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "22358a5b-8301-5ea9-a35b-ad542164ce46",
+        "address": "3410 E Appleby Dr",
+        "beds": 5,
+        "baths": 3,
+        "sqft": 2177,
+        "listed_at": "2026-12-02T11:30:03.000Z",
+        "days_on_market": "0",
+        "current_price": 570000,
+        "price_label": "$570K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.716057,
+          33.255832
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "223f7d8d-8c23-55c1-acd1-31fc1c17dd75",
         "address": "276-Circle-Way-Jarrell-TX-76537",
         "beds": 3,
