@@ -49312,6 +49312,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "94e860ac-8c85-56a8-8e64-adb4079e8b77",
+        "address": "14411 Briarstone St",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1509,
+        "listed_at": "2026-12-02T14:40:04.000Z",
+        "days_on_market": "0",
+        "current_price": 265000,
+        "price_label": "$265K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.410025,
+          29.57601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "94ecb915-6b38-507f-aa5e-4ab124e5a199",
         "address": "661-Main-St-Millis-MA-02054",
         "beds": 3,
