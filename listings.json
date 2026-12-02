@@ -466,6 +466,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "0132a4de-8d3a-54a3-83ea-12118f118834",
+        "address": "103 Garland Crest Ct S",
+        "beds": 4,
+        "baths": 3.5,
+        "sqft": 3475,
+        "listed_at": "2026-12-02T20:30:04.000Z",
+        "days_on_market": "0",
+        "current_price": 542000,
+        "price_label": "$542K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.265687,
+          35.390384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "014e28bb-172f-55ca-bdc1-c0faeefdd313",
         "address": "17249-W-Cocopah-St-Goodyear-AZ-85338",
         "beds": 3,
@@ -32170,6 +32191,27 @@
         "coordinates": [
           -98.784017,
           29.42899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "5f6390df-c95c-5200-a3bd-7539204eaeef",
+        "address": "22470 Harlan Ln",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1268,
+        "listed_at": "2026-12-02T20:30:04.000Z",
+        "days_on_market": "0",
+        "current_price": 205000,
+        "price_label": "$205K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.132179,
+          37.833138
         ]
       }
     },
