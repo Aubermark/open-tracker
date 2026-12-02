@@ -4309,6 +4309,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "0cc96a26-b0f9-5975-8baf-591ef6af57d2",
+        "address": "7013 Glacier Ln",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1928,
+        "listed_at": "2026-12-02T23:30:04.000Z",
+        "days_on_market": "0",
+        "current_price": 312000,
+        "price_label": "$312K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.115838,
+          35.123649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "0cc9ac7b-d12a-56db-8a31-e12376396688",
         "address": "5810 NW Landing Dr",
         "beds": 4,
