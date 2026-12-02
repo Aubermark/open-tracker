@@ -2356,27 +2356,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "06e21861-5d38-59d2-82a0-a7abe5f9e4f8",
-        "address": "3807-Greenhill-Dr-Atlanta-GA-30341",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1430,
-        "listed_at": "2026-11-05T07:09:51.000Z",
-        "days_on_market": "204",
-        "current_price": 485000,
-        "price_label": "$485K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.305471,
-          33.90395
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "06e30653-2592-5131-be9e-5b4d3a501329",
         "address": "1910-Basinger-Ave-Sw-Palm-Bay-FL-32908",
         "beds": 3,
@@ -14404,6 +14383,27 @@
         "coordinates": [
           -81.361567,
           28.431512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "2c54b627-d67c-5e21-b975-b86701446056",
+        "address": "5117 Papaya Dr",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1553,
+        "listed_at": "2026-12-02T16:40:03.000Z",
+        "days_on_market": "0",
+        "current_price": 540000,
+        "price_label": "$540K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.302444,
+          38.659868
         ]
       }
     },
@@ -58441,6 +58441,27 @@
         "coordinates": [
           -75.517307,
           39.059073
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "af7ef4d7-5bcc-5d94-b378-d905c4ac3cbc",
+        "address": "49 Phillips St",
+        "beds": 2,
+        "baths": 1,
+        "sqft": 1053,
+        "listed_at": "2026-12-02T16:40:04.000Z",
+        "days_on_market": "0",
+        "current_price": 500000,
+        "price_label": "$500K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.962255,
+          42.218576
         ]
       }
     },
