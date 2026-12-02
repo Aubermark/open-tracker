@@ -2608,6 +2608,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "0772628f-c3ad-5428-bd09-23de6a0c2c2e",
+        "address": "1825 Britt Dr",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1421,
+        "listed_at": "2026-12-02T16:10:04.000Z",
+        "days_on_market": "0",
+        "current_price": 336000,
+        "price_label": "$336K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.053556,
+          33.858054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "07825cf8-4124-592c-9063-da778315e6b1",
         "address": "2878 Oak Springs Dr",
         "beds": 4,
@@ -36964,27 +36985,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "6da89316-0e27-5ad6-a2e1-74b0c336b101",
-        "address": "23691-Redfern-Rd-Columbia-Station-OH-44028",
-        "beds": 5,
-        "baths": 2,
-        "sqft": 2954,
-        "listed_at": "2026-10-15T07:20:34.000Z",
-        "days_on_market": "197",
-        "current_price": 458000,
-        "price_label": "$458K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.890759,
-          41.343094
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "6db41bf4-a211-4621-84c1-2df8650f3a44",
         "address": "3219 Shirecrest Ln",
         "beds": 5,
@@ -64474,27 +64474,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "bf7be326-0ad6-5d01-98b8-3087f2961dbd",
-        "address": "1120 Emerald Dr",
-        "beds": 3,
-        "baths": 2.5,
-        "sqft": 1754,
-        "listed_at": "2026-10-07T06:08:26.000Z",
-        "days_on_market": "57",
-        "current_price": 371000,
-        "price_label": "$371K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -80.506996,
-          35.432463
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "bf81f9e7-6afa-4439-97af-50988e5dae52",
         "address": "237 N Glen Rd",
         "beds": 2,
@@ -85825,6 +85804,27 @@
         "coordinates": [
           -112.516992,
           33.476356
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "fd624e3f-d962-5d6a-8da0-c13cbc3297cb",
+        "address": "16657 E Gunsight Dr",
+        "beds": 1,
+        "baths": 1,
+        "sqft": 696,
+        "listed_at": "2026-12-02T16:10:03.000Z",
+        "days_on_market": "0",
+        "current_price": 210000,
+        "price_label": "$210K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.720297,
+          33.59863
         ]
       }
     },
