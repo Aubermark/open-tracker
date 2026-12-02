@@ -51769,6 +51769,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "9c56d3d5-edba-56f4-a7d6-de007d6d2494",
+        "address": "1005 Ileagnes Rd",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1665,
+        "listed_at": "2026-12-02T09:50:04.000Z",
+        "days_on_market": "0",
+        "current_price": 310000,
+        "price_label": "$310K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.654836,
+          35.739649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "9c66dfe1-cb70-58e0-b0d5-e22ef237310a",
         "address": "10132-Middlebrooks-Ter-Nokesville-VA-20181",
         "beds": 5,
