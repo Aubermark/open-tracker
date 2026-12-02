@@ -42214,6 +42214,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "7ee73d8f-231c-5ee8-b1e9-16e8b4cd44b4",
+        "address": "3933-Grizzly-Hills-Cir-Fort-Worth-TX-76244",
+        "beds": 4,
+        "baths": 3,
+        "sqft": 2654,
+        "listed_at": "2026-12-02T19:00:06.000Z",
+        "days_on_market": "105",
+        "current_price": 370000,
+        "price_label": "$370K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.275861,
+          32.936295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "7ef4dad6-a5b2-5c2b-b3ca-81e4caa62e3b",
         "address": "8100 Denbur Dr",
         "beds": 3,
@@ -82675,27 +82696,6 @@
         "coordinates": [
           -96.68554,
           33.17165
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "f2f7296e-2d60-5eaf-a680-e11641ca3d3b",
-        "address": "4233-Sierra-Way-Gardendale-AL-35071",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1840,
-        "listed_at": "2026-11-12T07:10:30.000Z",
-        "days_on_market": "64",
-        "current_price": 268000,
-        "price_label": "$268K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.861158,
-          33.634245
         ]
       }
     },
