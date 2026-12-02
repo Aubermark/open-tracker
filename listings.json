@@ -7984,6 +7984,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "183742d0-e56a-550e-9b92-fcdbc3b8dd56",
+        "address": "6403-83rd-Ct-N-Brooklyn-Park-MN-55445",
+        "beds": 2,
+        "baths": 1.5,
+        "sqft": 1187,
+        "listed_at": "2026-12-02T17:30:05.000Z",
+        "days_on_market": "71",
+        "current_price": 150000,
+        "price_label": "$150K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.363408,
+          45.105565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "186204da-c3f7-5ffe-b087-959d5ae70209",
         "address": "40-Chapel-Hill-Cir-San-Antonio-TX-78240",
         "beds": 2,
@@ -19345,27 +19366,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "3ace2861-41d1-5b7f-8fe1-925c5bb6f127",
-        "address": "2560 N Village Dr",
-        "beds": 3,
-        "baths": 2.5,
-        "sqft": 1337,
-        "listed_at": "2026-11-12T07:10:29.000Z",
-        "days_on_market": "58",
-        "current_price": 535000,
-        "price_label": "$535K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.768633,
-          38.479151
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "3b045e20-1364-504a-b125-9102206757bc",
         "address": "6212-Warm-River-Rd-Las-Vegas-NV-89108",
         "beds": 3,
@@ -23728,27 +23728,6 @@
         "coordinates": [
           -112.326256,
           34.658557
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "45d8b538-12d8-5968-a523-2a8ca5996c88",
-        "address": "4508 Mesa Dr",
-        "beds": 4,
-        "baths": 2,
-        "sqft": 1348,
-        "listed_at": "2026-11-25T20:40:05.000Z",
-        "days_on_market": "58",
-        "current_price": 180000,
-        "price_label": "$180K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.70155,
-          31.07235
         ]
       }
     },
@@ -59722,27 +59701,6 @@
         "coordinates": [
           -119.774999,
           36.767998
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "b2b1cc65-13bc-5356-8ded-6eda462c4446",
-        "address": "3-Elsworth-Ct-Mc-Leansville-NC-27301",
-        "beds": 4,
-        "baths": 2.5,
-        "sqft": 2445,
-        "listed_at": "2026-11-20T07:30:23.000Z",
-        "days_on_market": "107",
-        "current_price": 280000,
-        "price_label": "$280K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -79.682157,
-          36.066972
         ]
       }
     },
