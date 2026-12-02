@@ -13213,6 +13213,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "29b24456-bcee-543d-aece-64523e34e7d3",
+        "address": "2321 Elizabeth Ave",
+        "beds": 3,
+        "baths": 3,
+        "sqft": 2639,
+        "listed_at": "2026-12-02T15:00:03.000Z",
+        "days_on_market": "0",
+        "current_price": 445000,
+        "price_label": "$445K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.277124,
+          36.086114
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "29bea9d5-8391-5a89-9c51-a310286bd1c2",
         "address": "191-Mount-Pleasant-Church-Rd-Gordon-GA-31031",
         "beds": 3,
@@ -66925,27 +66946,6 @@
         "coordinates": [
           -76.059779,
           38.841012
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "c60b26e5-cc17-58d7-a54b-6ad86b52d63f",
-        "address": "6936 Red Bone Way",
-        "beds": 3,
-        "baths": 2.5,
-        "sqft": 1973,
-        "listed_at": "2026-11-15T23:00:05.000Z",
-        "days_on_market": "55",
-        "current_price": 240000,
-        "price_label": "$240K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.116287,
-          33.634331
         ]
       }
     },
