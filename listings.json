@@ -11638,6 +11638,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "24339752-edf1-5de7-9924-a3b4a6db8c0c",
+        "address": "1013 Kittywood Ct",
+        "beds": 5,
+        "baths": 4,
+        "sqft": 3237,
+        "listed_at": "2026-12-02T18:30:03.000Z",
+        "days_on_market": "0",
+        "current_price": 675000,
+        "price_label": "$675K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.562077,
+          35.876273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "243dedf3-095b-58db-92cc-c2df2de71081",
         "address": "11211 Carstairs Dr",
         "beds": 4,
