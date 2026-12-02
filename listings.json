@@ -46834,6 +46834,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "8cf48aa1-6026-573a-967f-b1e8dde4f365",
+        "address": "17525 Julees Walk Ln",
+        "beds": 5,
+        "baths": 4.5,
+        "sqft": 3489,
+        "listed_at": "2026-12-02T17:20:03.000Z",
+        "days_on_market": "0",
+        "current_price": 765000,
+        "price_label": "$765K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.788244,
+          35.452886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "8d000e7a-652b-5de3-8587-3439c2b6ef67",
         "address": "4477 Sabrina Ter",
         "beds": 3,
@@ -58483,27 +58504,6 @@
         "coordinates": [
           -75.517307,
           39.059073
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "af7ef4d7-5bcc-5d94-b378-d905c4ac3cbc",
-        "address": "49 Phillips St",
-        "beds": 2,
-        "baths": 1,
-        "sqft": 1053,
-        "listed_at": "2026-12-02T16:40:04.000Z",
-        "days_on_market": "0",
-        "current_price": 500000,
-        "price_label": "$500K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -70.962255,
-          42.218576
         ]
       }
     },
