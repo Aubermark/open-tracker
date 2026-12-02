@@ -15418,6 +15418,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "2f5c06a9-cc5c-5fb1-a685-e804af4b3665",
+        "address": "894 W Ayrshire Trl",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1773,
+        "listed_at": "2026-12-02T09:00:03.000Z",
+        "days_on_market": "0",
+        "current_price": 342000,
+        "price_label": "$342K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.576526,
+          33.197533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "2f781093-702f-54a4-9eb8-bae18d34544d",
         "address": "729-Cress-School-Rd-Salisbury-NC-28147",
         "beds": 3,
