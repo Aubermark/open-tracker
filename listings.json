@@ -31735,6 +31735,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "5d9e924a-3994-5aff-879d-fa282cc62d11",
+        "address": "120 Smith St",
+        "beds": 4,
+        "baths": 3,
+        "sqft": 2731,
+        "listed_at": "2026-12-02T18:00:06.000Z",
+        "days_on_market": "46",
+        "current_price": 367000,
+        "price_label": "$367K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.437199,
+          34.991144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "5da2cb35-829a-51e4-a6ee-0eff9ea51c17",
         "address": "5909-Chipmunk-Dr-Greensboro-NC-27407-18228889",
         "beds": 3,
@@ -63943,27 +63964,6 @@
         "coordinates": [
           -79.896985,
           36.04737
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "bea71614-0bd5-5f33-9376-005154fc532f",
-        "address": "612-Victor-Dr-Knoxville-TN-37912",
-        "beds": 2,
-        "baths": 1,
-        "sqft": 1090,
-        "listed_at": "2026-12-02T07:29:52.000Z",
-        "days_on_market": "116",
-        "current_price": 240000,
-        "price_label": "$240K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.985848,
-          36.009308
         ]
       }
     },
