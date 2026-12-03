@@ -25666,6 +25666,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "4c3a13ef-24c8-54a4-b2d9-d9f57ee4941b",
+        "address": "3740-Ballejo-Ct-W-Jacksonville-FL-32210",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1416,
+        "listed_at": "2026-12-03T17:50:06.000Z",
+        "days_on_market": "135",
+        "current_price": 190000,
+        "price_label": "$190K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.749418,
+          30.267244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "4c44168f-538e-5335-8ac3-c3e1a1aa0801",
         "address": "104-Kings-Ct-Garner-NC-27529",
         "beds": 4,
@@ -68086,27 +68107,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "ca43b7b7-26db-59d9-8b60-6cb4048ef6fa",
-        "address": "6611-Branches-Dr-Brownsburg-IN-46112",
-        "beds": 4,
-        "baths": 2.5,
-        "sqft": 1997,
-        "listed_at": "2026-11-12T07:10:30.000Z",
-        "days_on_market": "63",
-        "current_price": 311000,
-        "price_label": "$311K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.348206,
-          39.860652
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "ca5caac3-c5cb-5425-a1b2-0d077d00121a",
         "address": "466 Conyers Rd",
         "beds": 3,
@@ -73246,27 +73246,6 @@
         "coordinates": [
           -84.208543,
           34.092334
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "d7db56c7-e0bd-5754-82b5-c6c22b0c1aa7",
-        "address": "3124-Boston-Rd-Brunswick-OH-44212",
-        "beds": 2,
-        "baths": 1,
-        "sqft": 1036,
-        "listed_at": "2026-12-03T07:29:16.000Z",
-        "days_on_market": "66",
-        "current_price": 217000,
-        "price_label": "$217K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.798448,
-          41.275943
         ]
       }
     },
@@ -81037,27 +81016,6 @@
         "coordinates": [
           -78.904287,
           33.907419
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "ef96785e-4829-51ff-899b-d2d04efe493d",
-        "address": "1706-N-Lazy-Branch-Rd-Independence-MO-64058",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1480,
-        "listed_at": "2026-12-03T07:29:15.000Z",
-        "days_on_market": "142",
-        "current_price": 254000,
-        "price_label": "$254K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -94.357966,
-          39.134329
         ]
       }
     },
