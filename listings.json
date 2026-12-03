@@ -34192,27 +34192,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "658870d6-62c6-5ec2-a2e8-2f05363d7412",
-        "address": "2813-Wood-Dr-Ne-Center-Point-AL-35215",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1899,
-        "listed_at": "2026-12-03T07:29:16.000Z",
-        "days_on_market": "234",
-        "current_price": 183000,
-        "price_label": "$183K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.67751,
-          33.659407
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "658cb81e-add5-5429-86bd-9d2243a68d8d",
         "address": "4415 W Paseo Way",
         "beds": 5,
@@ -60232,6 +60211,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "b574f460-88a6-56c2-b4fd-7adac221fa1c",
+        "address": "3113 Sweet Briar St",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1915,
+        "listed_at": "2026-12-03T18:00:03.000Z",
+        "days_on_market": "0",
+        "current_price": 605000,
+        "price_label": "$605K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.115928,
+          32.965745
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "b587bf2f-ff43-5a1e-b6aa-cb4fb003f47f",
         "address": "402 Eileen Cir",
         "beds": 5,
@@ -80512,27 +80512,6 @@
         "coordinates": [
           -80.364952,
           36.086558
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "ee87c6de-eeef-5f16-a76e-2f0d7a97d628",
-        "address": "8022-Timber-Lake-Ln-Sarasota-FL-34243",
-        "beds": 2,
-        "baths": 2,
-        "sqft": 1769,
-        "listed_at": "2026-09-17T19:40:03.000Z",
-        "days_on_market": "77",
-        "current_price": 380000,
-        "price_label": "$380K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.488031,
-          27.397011
         ]
       }
     },
