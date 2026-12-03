@@ -9034,27 +9034,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "1c7b454f-6d95-5589-82ef-3fddd49b91c8",
-        "address": "2836-S-Lakeview-Dr-Cedar-Hill-TX-75104",
-        "beds": 4,
-        "baths": 3.5,
-        "sqft": 2674,
-        "listed_at": "2026-11-12T07:10:29.000Z",
-        "days_on_market": "63",
-        "current_price": 440000,
-        "price_label": "$440K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.008297,
-          32.571028
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "1c849e29-94c6-5929-860e-860c450f3634",
         "address": "9603-Orion-Dr-Temple-TX-76502",
         "beds": 3,
@@ -21145,6 +21124,27 @@
         "coordinates": [
           -81.177243,
           34.093673
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "4027e35e-b334-5671-9145-18c7a39c1490",
+        "address": "2666-Arbor-Ave-Se-Atlanta-GA-30317",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 1733,
+        "listed_at": "2026-12-03T20:00:05.000Z",
+        "days_on_market": "149",
+        "current_price": 600000,
+        "price_label": "$600K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.299676,
+          33.750431
         ]
       }
     },
@@ -57670,27 +57670,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "aeafbc71-4e86-5662-908a-d5623c6f80d2",
-        "address": "4028-Catalpa-Ave-Knoxville-TN-37914",
-        "beds": 3,
-        "baths": 1.5,
-        "sqft": 1530,
-        "listed_at": "2026-11-14T00:55:36.000Z",
-        "days_on_market": ">284",
-        "current_price": 194000,
-        "price_label": "$194K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.86776,
-          35.99909
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "aeb2177a-d40c-510a-9ba8-15879b7c4eec",
         "address": "4204 Camden Woods Ct",
         "beds": 3,
@@ -73414,27 +73393,6 @@
         "coordinates": [
           -119.120476,
           35.338959
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "d8893b8b-b419-59a8-be7e-ddd40f49135b",
-        "address": "335-Homeville-Rd-Collierville-TN-38017",
-        "beds": 4,
-        "baths": 2,
-        "sqft": 1530,
-        "listed_at": "2026-11-12T07:10:31.000Z",
-        "days_on_market": "216",
-        "current_price": 255000,
-        "price_label": "$255K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.657991,
-          35.049011
         ]
       }
     },
