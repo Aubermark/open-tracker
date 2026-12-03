@@ -19009,6 +19009,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "37870a70-fc7e-514a-8f96-38857b15f862",
+        "address": "38-S-Marshall-St-Front-Royal-VA-22630",
+        "beds": 2,
+        "baths": 1,
+        "sqft": 1272,
+        "listed_at": "2026-12-03T22:20:04.000Z",
+        "days_on_market": "62",
+        "current_price": 287000,
+        "price_label": "$287K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.179291,
+          38.916502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "378b2a08-ed6b-5869-bd14-1ef11b7e7eaf",
         "address": "1805-Brookview-Dr-Arlington-TX-76010",
         "beds": 4,
