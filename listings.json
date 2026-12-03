@@ -73042,6 +73042,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "d7b5189e-299c-5706-ba46-40e7c0e92c47",
+        "address": "10683 Ferran Way",
+        "beds": 5,
+        "baths": 3,
+        "sqft": 2955,
+        "listed_at": "2026-12-03T09:50:04.000Z",
+        "days_on_market": "0",
+        "current_price": 520000,
+        "price_label": "$520K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.050706,
+          35.005074
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "d7b7b81a-828b-5da1-919a-175e4e8082a2",
         "address": "2114-Nw-55th-St-Lawton-OK-73505",
         "beds": 3,
