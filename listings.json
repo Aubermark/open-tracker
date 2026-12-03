@@ -70900,6 +70900,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "d1ed31f1-376f-534b-9acb-e965df8e9318",
+        "address": "4234 Diamondhead Dr",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 1767,
+        "listed_at": "2026-12-03T17:00:04.000Z",
+        "days_on_market": "0",
+        "current_price": 196000,
+        "price_label": "$196K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.410312,
+          29.495492
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "d20143e0-6cd7-5e9a-9a8f-1bc681a9d7fa",
         "address": "2101-Fordham-Dr-Fayetteville-NC-28304",
         "beds": 4,
@@ -74821,27 +74842,6 @@
         "coordinates": [
           -111.114721,
           32.353722
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "dd731d99-19fa-51e7-a22c-81a320b74520",
-        "address": "10441 Old Plank Rd",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1528,
-        "listed_at": "2026-10-29T19:10:04.000Z",
-        "days_on_market": "35",
-        "current_price": 353000,
-        "price_label": "$353K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.838294,
-          30.333414
         ]
       }
     },
