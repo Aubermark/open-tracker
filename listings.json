@@ -28963,6 +28963,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "55d9a5a2-fff4-5747-8390-ba70f0aa0f95",
+        "address": "6446 Leslie Dr",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1887,
+        "listed_at": "2026-12-03T18:20:03.000Z",
+        "days_on_market": "0",
+        "current_price": 250000,
+        "price_label": "$250K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.834778,
+          41.390575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "55eab1ce-6605-5fc3-b097-575a96853f9c",
         "address": "608-Amanda-Dr-Matthews-NC-28104",
         "beds": 4,
@@ -44860,27 +44881,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "874e0d6c-330a-5619-b957-9d15871d048f",
-        "address": "4747-Puritan-Cir-#-523-Tampa-FL-33617",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1757,
-        "listed_at": "2026-10-29T06:42:20.000Z",
-        "days_on_market": "98",
-        "current_price": 150000,
-        "price_label": "$150K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.404462,
-          28.019479
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "875765a2-9908-531b-a106-124fc28323db",
         "address": "9003-Newcroft-Ct-Tomball-TX-77375",
         "beds": 4,
@@ -53716,27 +53716,6 @@
         "coordinates": [
           -94.132332,
           38.990165
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "a26852ca-c37d-505b-bc58-dcb1717c0939",
-        "address": "59 Glendale Dr",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 2348,
-        "listed_at": "2026-10-15T17:00:03.000Z",
-        "days_on_market": "49",
-        "current_price": 285000,
-        "price_label": "$285K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.000697,
-          38.754377
         ]
       }
     },
@@ -80617,6 +80596,27 @@
         "coordinates": [
           -122.585857,
           45.387235
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "eed6d5b2-4d5e-58e2-be18-ea86d88bf988",
+        "address": "215 Atwell Cir",
+        "beds": 3,
+        "baths": 1.5,
+        "sqft": 1351,
+        "listed_at": "2026-12-03T18:20:03.000Z",
+        "days_on_market": "0",
+        "current_price": 695000,
+        "price_label": "$695K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.66484,
+          42.073321
         ]
       }
     },
