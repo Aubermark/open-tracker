@@ -1138,6 +1138,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "02997f13-adbe-52fa-b8ae-63f58963e311",
+        "address": "7423 Nolton Way",
+        "beds": 3,
+        "baths": 1.5,
+        "sqft": 1462,
+        "listed_at": "2026-12-03T21:50:06.000Z",
+        "days_on_market": "34",
+        "current_price": 328000,
+        "price_label": "$328K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.286223,
+          28.526906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "029d943a-7fde-4826-ab4a-913dfcf3682b",
         "address": "17645-W-Hale-Bopp-Dr-Goodyear-AZ-85338",
         "beds": 5,
@@ -29299,27 +29320,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "57ea37de-0339-5149-bb63-6d534f591d16",
-        "address": "1700-Forsythe-Dr-Savannah-TX-76227",
-        "beds": 3,
-        "baths": 2.5,
-        "sqft": 2319,
-        "listed_at": "2026-12-03T07:29:15.000Z",
-        "days_on_market": "105",
-        "current_price": 286000,
-        "price_label": "$286K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -96.900378,
-          33.224715
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "5805a9a8-2d4b-544c-ac43-4ea7b69b660e",
         "address": "546-Penns-Neck-Dr-Deland-FL-32724",
         "beds": 4,
@@ -32233,27 +32233,6 @@
         "coordinates": [
           -84.324282,
           34.024408
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "60f51b25-fa3a-5bd2-83d1-fd66a96b7999",
-        "address": "4268-Texas-College-Dr-Dallas-TX-75241",
-        "beds": 3,
-        "baths": 1,
-        "sqft": 1188,
-        "listed_at": "2026-11-05T07:09:49.000Z",
-        "days_on_market": "150",
-        "current_price": 170000,
-        "price_label": "$170K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -96.746479,
-          32.672309
         ]
       }
     },
@@ -50362,27 +50341,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "9af7bb27-93db-5829-bea3-8ef7c2eb58f1",
-        "address": "1005 Eastgate Rd",
-        "beds": 3,
-        "baths": 2.5,
-        "sqft": 2212,
-        "listed_at": "2026-11-19T07:20:52.000Z",
-        "days_on_market": "44",
-        "current_price": 500000,
-        "price_label": "$500K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -111.863807,
-          40.661805
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "9afe879a-5d02-53da-9be5-f2f1f74ecbbe",
         "address": "5807 Cobbrook Dr",
         "beds": 3,
@@ -61906,27 +61864,6 @@
         "coordinates": [
           -80.383627,
           27.237698
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "bc2b9e2e-7676-5dd0-a592-afd6f3d520de",
-        "address": "966 Oakland Ave",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1588,
-        "listed_at": "2026-11-12T07:10:30.000Z",
-        "days_on_market": "44",
-        "current_price": 179000,
-        "price_label": "$179K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.574118,
-          39.109932
         ]
       }
     },
