@@ -7732,27 +7732,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "17fc02d1-0e8d-5368-beb6-8a91217431a1",
-        "address": "12580 W Virginia Ave",
-        "beds": 3,
-        "baths": 1.5,
-        "sqft": 1440,
-        "listed_at": "2026-11-19T13:30:03.000Z",
-        "days_on_market": "14",
-        "current_price": 285000,
-        "price_label": "$285K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -105.14005,
-          39.706632
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "180f667c-3f12-5618-af2f-d3e9a2bc78ee",
         "address": "110 Montrose Way",
         "beds": 4,
@@ -40465,6 +40444,27 @@
         "coordinates": [
           -120.793782,
           38.398482
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "7b58d957-224f-4428-a828-aef9a949356c",
+        "address": "3617-Harper-St-Little-Elm-TX-75068",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1320,
+        "listed_at": "2026-12-03T22:00:06.000Z",
+        "days_on_market": "108",
+        "current_price": 270000,
+        "price_label": "$270K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.911797,
+          33.217142
         ]
       }
     },
