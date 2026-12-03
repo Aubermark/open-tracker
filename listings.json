@@ -1579,6 +1579,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "03a2d186-da2c-5004-a693-8b0a4b9ed424",
+        "address": "510-W-Adams-St-Woodbury-TN-37190",
+        "beds": 2,
+        "baths": 1,
+        "sqft": 1086,
+        "listed_at": "2026-12-03T17:40:06.000Z",
+        "days_on_market": "128",
+        "current_price": 211000,
+        "price_label": "$211K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.075563,
+          35.82163
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "03b09780-1d20-5cdb-b28d-2c858802ec8c",
         "address": "375-Nora-Ave-Merritt-Island-FL-32952",
         "beds": 5,
@@ -3694,6 +3715,27 @@
         "coordinates": [
           -82.773429,
           27.893047
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "0a69bbc8-dea2-5cb2-85b6-28e235afef07",
+        "address": "6199 Bay Brook Dr",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 2021,
+        "listed_at": "2026-12-03T17:40:04.000Z",
+        "days_on_market": "34",
+        "current_price": 289900,
+        "price_label": "$290K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.830876,
+          39.876076
         ]
       }
     },
@@ -7207,6 +7249,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "15a341a3-d691-5146-ab05-092e19a04722",
+        "address": "510-N-Maple-St-Durham-NC-27703",
+        "beds": 2,
+        "baths": 1,
+        "sqft": 966,
+        "listed_at": "2026-12-03T17:40:06.000Z",
+        "days_on_market": "87",
+        "current_price": 230000,
+        "price_label": "$230K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.880417,
+          35.991175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "15cadaeb-723a-59cb-a541-aa786ee9efdc",
         "address": "7226-Tyree-Rd-Winston-GA-30187",
         "beds": 6,
@@ -8776,6 +8839,27 @@
         "coordinates": [
           -76.394608,
           38.360165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "1bb11ea4-0f96-50e4-9539-966bb00005de",
+        "address": "271-Stane-Brook-Ct-Jackson-GA-30233",
+        "beds": 4,
+        "baths": 3,
+        "sqft": 1682,
+        "listed_at": "2026-12-03T17:40:06.000Z",
+        "days_on_market": "231",
+        "current_price": 244000,
+        "price_label": "$244K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.964114,
+          33.30158
         ]
       }
     },
@@ -11947,6 +12031,27 @@
         "coordinates": [
           -119.19979,
           34.151001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "264c91fa-52bb-5cfe-98a9-d940e8cd4d71",
+        "address": "109-Corene-Ave-Glennville-GA-30427",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1657,
+        "listed_at": "2026-12-03T17:40:06.000Z",
+        "days_on_market": "107",
+        "current_price": 235000,
+        "price_label": "$235K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.938864,
+          31.926953
         ]
       }
     },
@@ -16279,27 +16384,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "321062e6-5b3a-57f8-b01a-1d726ce3b0ca",
-        "address": "2600-Wedgedale-Ave-Durham-NC-27703",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1334,
-        "listed_at": "2026-10-08T06:13:21.000Z",
-        "days_on_market": "87",
-        "current_price": 290000,
-        "price_label": "$290K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -78.855176,
-          35.986606
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "322c5c04-543e-5550-9d5a-bec3914879c2",
         "address": "1019-Sterling-Ln-Summerville-SC-29483",
         "beds": 4,
@@ -17533,6 +17617,27 @@
         "coordinates": [
           -122.227456,
           47.831572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "35e20947-de1b-5763-a966-d627d51b4217",
+        "address": "4114-Big-Oak-Dr-Hephzibah-GA-30815",
+        "beds": 4,
+        "baths": 3,
+        "sqft": 2394,
+        "listed_at": "2026-12-03T17:40:06.000Z",
+        "days_on_market": "69",
+        "current_price": 274000,
+        "price_label": "$274K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.042373,
+          33.335041
         ]
       }
     },
@@ -23230,6 +23335,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "45542e24-6d13-4331-a4ab-8c94fe9f5c8d",
+        "address": "404-Camino-Bay-Dr-Katy-TX-77493",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1681,
+        "listed_at": "2026-12-03T17:40:06.000Z",
+        "days_on_market": "111",
+        "current_price": 250000,
+        "price_label": "$250K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.853027,
+          29.837394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "456b2dac-dfaf-586d-9230-6c57914ba444",
         "address": "710-Brazos-Dr-Temple-TX-76504",
         "beds": 3,
@@ -24763,6 +24889,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "4a0b0da9-af52-5caf-a0c9-1d4737def3e0",
+        "address": "1640 Pendleton Rd",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1300,
+        "listed_at": "2026-12-03T17:40:06.000Z",
+        "days_on_market": "49",
+        "current_price": 185000,
+        "price_label": "$185K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.01975,
+          33.460868
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "4a172370-6f39-5e1e-bb17-572185b5b5b4",
         "address": "9314-Deanwood-St-Houston-TX-77040",
         "beds": 3,
@@ -26254,27 +26401,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "4f4fbdae-0b0d-59d6-9d30-47883b312879",
-        "address": "171 Cherry Grove Dr",
-        "beds": 3,
-        "baths": 2.5,
-        "sqft": 1670,
-        "listed_at": "2026-10-12T07:00:48.000Z",
-        "days_on_market": "53",
-        "current_price": 245000,
-        "price_label": "$245K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.174581,
-          33.96468
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "4f5b2036-b1e6-5843-b026-8837ccdc1aef",
         "address": "2338-Hillandale-Rd-Durham-NC-27705",
         "beds": 2,
@@ -26815,6 +26941,27 @@
         "coordinates": [
           -117.300319,
           33.272901
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "50b72dac-dfed-5ff5-ae88-06a87230029c",
+        "address": "944-Nw-87th-Dr-Gainesville-FL-32606",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 1781,
+        "listed_at": "2026-12-03T17:40:06.000Z",
+        "days_on_market": "118",
+        "current_price": 339000,
+        "price_label": "$339K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.435226,
+          29.661891
         ]
       }
     },
@@ -28033,6 +28180,27 @@
         "coordinates": [
           -80.780857,
           35.388583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "53d9fb02-1a86-5b01-a5c0-5e4f153b79d0",
+        "address": "2197-11th-Ave-Se-Cambridge-MN-55008",
+        "beds": 3,
+        "baths": 1.5,
+        "sqft": 1629,
+        "listed_at": "2026-12-03T17:40:06.000Z",
+        "days_on_market": "119",
+        "current_price": 321000,
+        "price_label": "$321K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.197686,
+          45.56217
         ]
       }
     },
@@ -32386,6 +32554,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "60a71c09-5b7c-5f6b-94d4-0a0c4075d360",
+        "address": "816 Laurie Ct",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1467,
+        "listed_at": "2026-12-03T17:40:06.000Z",
+        "days_on_market": "44",
+        "current_price": 208000,
+        "price_label": "$208K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.197006,
+          30.673601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "60afb824-41c1-57e8-a90d-4de9157828ed",
         "address": "1204 NW Timber Oak Dr",
         "beds": 3,
@@ -33619,6 +33808,27 @@
         "coordinates": [
           -112.25258,
           33.566583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "64b363f7-c66e-574b-bdc3-8be9ac2f2bab",
+        "address": "1037 Yorkshire Dr",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 2458,
+        "listed_at": "2026-12-03T17:40:06.000Z",
+        "days_on_market": "45",
+        "current_price": 333000,
+        "price_label": "$333K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.228174,
+          33.323071
         ]
       }
     },
@@ -36118,27 +36328,6 @@
         "coordinates": [
           -82.047879,
           29.165738
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "6bdaf065-5a1b-5291-b330-f186aa16fe57",
-        "address": "2120 Lazy Brook Trl",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1345,
-        "listed_at": "2026-10-23T06:31:05.000Z",
-        "days_on_market": "42",
-        "current_price": 215000,
-        "price_label": "$215K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.512467,
-          35.634031
         ]
       }
     },
@@ -40213,6 +40402,27 @@
         "coordinates": [
           -122.870756,
           45.507368
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "79e18705-55cf-5225-835a-3700c8203761",
+        "address": "8215 Foxdale Dr",
+        "beds": 5,
+        "baths": 2.5,
+        "sqft": 2222,
+        "listed_at": "2026-12-03T17:40:06.000Z",
+        "days_on_market": "58",
+        "current_price": 315000,
+        "price_label": "$315K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.786313,
+          30.261054
         ]
       }
     },
@@ -59329,6 +59539,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "b357436e-2d43-5ece-8502-86c987e3830c",
+        "address": "3600-Asaro-Pl-Plano-TX-75025",
+        "beds": 5,
+        "baths": 4.5,
+        "sqft": 3814,
+        "listed_at": "2026-12-03T17:40:06.000Z",
+        "days_on_market": "209",
+        "current_price": 897000,
+        "price_label": "$897K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.761803,
+          33.074183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "b35797f8-37af-5cf5-aa72-94666607b975",
         "address": "834 S German Church Rd",
         "beds": 4,
@@ -67267,6 +67498,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "c8b78244-49c2-5a83-80a0-3102b81001a0",
+        "address": "214-Meadow-Ln-La-Follette-TN-37766",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 2525,
+        "listed_at": "2026-12-03T17:40:06.000Z",
+        "days_on_market": "72",
+        "current_price": 322000,
+        "price_label": "$322K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.167578,
+          36.345524
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "c8bbca18-59aa-571b-a5b5-bc0c50c7acb8",
         "address": "380 W Carmen St",
         "beds": 2,
@@ -68164,6 +68416,27 @@
         "coordinates": [
           -97.032182,
           32.651363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "cb46422d-1135-5f43-9c39-0d6836051337",
+        "address": "2320-Rutger-St-#-20-D-Saint-Louis-MO-63104",
+        "beds": 2,
+        "baths": 1,
+        "sqft": 1140,
+        "listed_at": "2026-12-03T17:40:06.000Z",
+        "days_on_market": "247",
+        "current_price": 148000,
+        "price_label": "$148K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.218606,
+          38.619008
         ]
       }
     },
@@ -69913,6 +70186,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "d0051163-8b6f-5738-a285-0f000be394cd",
+        "address": "922-Meadowdale-Cir-Garland-TX-75043",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 1641,
+        "listed_at": "2026-12-03T17:40:06.000Z",
+        "days_on_market": "108",
+        "current_price": 273000,
+        "price_label": "$273K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.589735,
+          32.852495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "d00846aa-3264-5f0b-83d3-7ba572a05ec8",
         "address": "609-Ginger-Dr-Kings-Mountain-NC-28086",
         "beds": 3,
@@ -71104,6 +71398,27 @@
         "coordinates": [
           -104.975416,
           40.123741
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "d2cee0f1-f38e-5a61-ab01-71f665e0dee2",
+        "address": "143-Dorchester-Manor-Blvd-North-Charleston-SC-29420",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1338,
+        "listed_at": "2026-12-03T17:40:06.000Z",
+        "days_on_market": "65",
+        "current_price": 283000,
+        "price_label": "$283K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.100266,
+          32.924753
         ]
       }
     },
@@ -75835,6 +76150,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "e1895d5c-49b2-5f0a-a2d6-2b46aa4cf1b9",
+        "address": "7329-Wilder-Ave-Jacksonville-FL-32208",
+        "beds": 3,
+        "baths": 1,
+        "sqft": 1056,
+        "listed_at": "2026-12-03T17:40:06.000Z",
+        "days_on_market": "150",
+        "current_price": 140000,
+        "price_label": "$140K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.645929,
+          30.385582
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "e193e92e-1b37-5dda-856a-878dfcb48541",
         "address": "3106 Bainbridge Hill Ln",
         "beds": 3,
@@ -78307,6 +78643,27 @@
         "coordinates": [
           -79.839976,
           36.154152
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "e8c6cd6b-5f7f-5d4b-881d-3fe395c12278",
+        "address": "4933-Lee-St-Ne-Washington-DC-20019",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 1972,
+        "listed_at": "2026-12-03T17:40:06.000Z",
+        "days_on_market": "84",
+        "current_price": 451000,
+        "price_label": "$451K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.93003,
+          38.904465
         ]
       }
     },
@@ -82591,6 +82948,27 @@
         "coordinates": [
           -77.13488,
           38.824454
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "f55f6f5a-a5fd-5b73-b3d0-e92067da3194",
+        "address": "320-33rd-St-Sw-Paris-TX-75460",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1672,
+        "listed_at": "2026-12-03T17:40:06.000Z",
+        "days_on_market": "183",
+        "current_price": 272000,
+        "price_label": "$272K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.593804,
+          33.657842
         ]
       }
     },
