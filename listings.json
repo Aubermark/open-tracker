@@ -26758,6 +26758,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "5027f475-d673-5951-85c2-fd802dbaab8f",
+        "address": "6337 Lautman Ridge Ct",
+        "beds": 4,
+        "baths": 3,
+        "sqft": 3110,
+        "listed_at": "2026-12-03T15:50:03.000Z",
+        "days_on_market": "0",
+        "current_price": 895000,
+        "price_label": "$895K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.231293,
+          35.988241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "5048d1b6-dec6-523b-a15d-314d9bf1858a",
         "address": "1300-Mills-Cove-Dr-Covington-GA-30016",
         "beds": 4,
