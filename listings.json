@@ -1201,6 +1201,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "02b16e7a-25b6-5d32-a9ed-92ca76d964ce",
+        "address": "2398 Lonnie Dr",
+        "beds": 2,
+        "baths": 1,
+        "sqft": 874,
+        "listed_at": "2026-12-03T16:10:05.000Z",
+        "days_on_market": "0",
+        "current_price": 230000,
+        "price_label": "$230K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.933417,
+          35.067082
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "02bcefaa-387c-5121-9ebc-b0d736988a14",
         "address": "304 Helen St",
         "beds": 3,
@@ -5773,27 +5794,6 @@
         "coordinates": [
           -80.901024,
           34.191379
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "1128835f-477a-545f-a235-bd1dd9319095",
-        "address": "222 Cloverdale Rd",
-        "beds": 3,
-        "baths": 2.5,
-        "sqft": 1867,
-        "listed_at": "2026-10-15T19:50:04.000Z",
-        "days_on_market": "49",
-        "current_price": 300000,
-        "price_label": "$300K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.671483,
-          27.956983
         ]
       }
     },
@@ -74848,27 +74848,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "dd60a708-e747-5b69-be85-c0bd194b59a8",
-        "address": "5003-Henson-Dr-Sw-Mableton-GA-30126",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1520,
-        "listed_at": "2026-11-05T07:09:51.000Z",
-        "days_on_market": "253",
-        "current_price": 299000,
-        "price_label": "$299K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.596542,
-          33.831036
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "dd699129-f05f-578c-90ad-612a26f3dc9a",
         "address": "7030-W-Fallen-Sun-Ct-Tucson-AZ-85743",
         "beds": 4,
@@ -83578,27 +83557,6 @@
         "coordinates": [
           -117.842411,
           35.01807
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "f7ae5232-9106-51d3-a6ce-9a59b8ae51ec",
-        "address": "3912-Gennaker-Dr-Denton-TX-76210",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 2040,
-        "listed_at": "2026-09-25T15:20:03.000Z",
-        "days_on_market": "69",
-        "current_price": 365000,
-        "price_label": "$365K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.112009,
-          33.163207
         ]
       }
     },
