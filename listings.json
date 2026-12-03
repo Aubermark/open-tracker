@@ -59056,27 +59056,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "b21558cf-e176-5902-8ffe-8a8288baf986",
-        "address": "2805-105th-St-E-Palmetto-FL-34221",
-        "beds": 4,
-        "baths": 3,
-        "sqft": 1817,
-        "listed_at": "2026-11-12T07:10:31.000Z",
-        "days_on_market": "147",
-        "current_price": 580000,
-        "price_label": "$580K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.535194,
-          27.608164
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "b22412a4-23da-5775-9f43-6db4f03a424f",
         "address": "626-Tanana-Fall-Dr-Ruskin-FL-33570-16010015",
         "beds": 4,
@@ -75100,27 +75079,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "de93e7e9-c3d7-5956-9fd5-4e1090e478fa",
-        "address": "1672-Jupiter-Rd-Venice-FL-34293",
-        "beds": 4,
-        "baths": 2.5,
-        "sqft": 1678,
-        "listed_at": "2026-09-17T06:29:11.000Z",
-        "days_on_market": "133",
-        "current_price": 320000,
-        "price_label": "$320K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.426687,
-          27.041683
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "dec27acc-ba8a-527e-bff1-f7689296c6bd",
         "address": "1710-Winnabow-Dr-Fayetteville-NC-28304",
         "beds": 3,
@@ -80554,6 +80512,27 @@
         "coordinates": [
           -94.599537,
           38.94575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "eefa53ad-7663-56ae-a143-9d2e0feaca3a",
+        "address": "17302-Sw-Kite-Ln-Beaverton-OR-97007",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1991,
+        "listed_at": "2026-12-03T16:50:06.000Z",
+        "days_on_market": "85",
+        "current_price": 429000,
+        "price_label": "$429K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.854882,
+          45.430368
         ]
       }
     },
