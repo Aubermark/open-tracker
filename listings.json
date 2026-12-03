@@ -76087,6 +76087,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "e21ea54c-e939-5353-8cea-b36e81e2f5b1",
+        "address": "3553 Center Cir",
+        "beds": 3,
+        "baths": 3,
+        "sqft": 1921,
+        "listed_at": "2026-12-03T19:40:04.000Z",
+        "days_on_market": "0",
+        "current_price": 500000,
+        "price_label": "$500K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.824736,
+          27.900624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "e239d6a8-32ba-53ab-b761-0f73b4d71a07",
         "address": "2281-Yale-St-Martinez-CA-94553",
         "beds": 3,
