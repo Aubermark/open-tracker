@@ -24217,6 +24217,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "48033689-c301-5105-8d71-8b64c0bbb221",
+        "address": "9943 Sea Fog Ct",
+        "beds": 4,
+        "baths": 3,
+        "sqft": 2022,
+        "listed_at": "2026-12-03T17:10:03.000Z",
+        "days_on_market": "0",
+        "current_price": 455000,
+        "price_label": "$455K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.30923,
+          36.124799
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "480ad4cf-4b12-4389-9c56-b0032d8c67ca",
         "address": "424 Sambar Bay Dr",
         "beds": 3,
