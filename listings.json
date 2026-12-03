@@ -3889,27 +3889,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "0b7795c5-5e3e-5b4c-b48f-02ebe499a11e",
-        "address": "2158-Willesdon-Dr-W-Jacksonville-FL-32246",
-        "beds": 4,
-        "baths": 2.5,
-        "sqft": 2720,
-        "listed_at": "2026-11-12T07:10:31.000Z",
-        "days_on_market": "163",
-        "current_price": 440000,
-        "price_label": "$440K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.51179,
-          30.310837
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "0b8d8a0f-49e1-50bd-9452-dd5eb0971554",
         "address": "10334 Kempsford Dr",
         "beds": 5,
@@ -60121,6 +60100,27 @@
         "coordinates": [
           -80.634641,
           35.401476
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "b53d3974-2e9d-5b36-92df-9e19dec8ac40",
+        "address": "12157-Hitchcock-Dr-Cincinnati-OH-45240",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1323,
+        "listed_at": "2026-12-03T15:30:06.000Z",
+        "days_on_market": "115",
+        "current_price": 235000,
+        "price_label": "$235K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.511668,
+          39.29962
         ]
       }
     },
