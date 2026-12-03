@@ -50278,6 +50278,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "98c58e03-ab7f-531b-9671-7936fc1eeed9",
+        "address": "11229 Arlen Park Dr",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 2375,
+        "listed_at": "2026-12-03T14:50:04.000Z",
+        "days_on_market": "0",
+        "current_price": 520000,
+        "price_label": "$520K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.771322,
+          35.405135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "98d3d1b4-6665-5cb5-ad59-41a6309abedd",
         "address": "6023 Timber Oaks Rdg",
         "beds": 3,
@@ -80869,6 +80890,27 @@
         "coordinates": [
           -94.640771,
           39.220714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "ef967001-28fd-5ab3-9d35-0a2ba6cc62e7",
+        "address": "249 Dunbarton Ln",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 1535,
+        "listed_at": "2026-12-03T14:50:04.000Z",
+        "days_on_market": "0",
+        "current_price": 340000,
+        "price_label": "$340K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.904287,
+          33.907419
         ]
       }
     },
