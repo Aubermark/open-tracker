@@ -88540,27 +88540,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "69bc1f04-3b38-560f-8e27-024bc6007233",
-        "address": "2805 Ridgewood Dr",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 2068,
-        "listed_at": "2026-12-03T22:01:50.000Z",
-        "days_on_market": null,
-        "current_price": 465000,
-        "price_label": "$465K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.108317,
-          32.916599
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "6b11a9f8-20a0-5a49-87b2-dea0480601c4",
         "address": "29635 Terra Bella",
         "beds": 3,
@@ -90991,6 +90970,27 @@
         "coordinates": [
           -81.650912,
           41.034062
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "69bc1f04-3b38-560f-8e27-024bc6007233",
+        "address": "2805 Ridgewood Dr",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 2068,
+        "listed_at": "2026-12-04T13:50:04.000Z",
+        "days_on_market": "0",
+        "current_price": 465000,
+        "price_label": "$465K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.108317,
+          32.916599
         ]
       }
     },
