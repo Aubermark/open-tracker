@@ -27745,27 +27745,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "a7ea9a11-ec66-5735-a844-3afe23645f64",
-        "address": "141 Woodgate Dr SE",
-        "beds": 4,
-        "baths": 3,
-        "sqft": 1560,
-        "listed_at": "2026-12-03T22:01:55.000Z",
-        "days_on_market": null,
-        "current_price": 295000,
-        "price_label": "$295K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.814813,
-          35.141618
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "a9b97418-f770-5c03-9f33-2463fbec1aba",
         "address": "3206 Bonaire Dr",
         "beds": 2,
@@ -37636,27 +37615,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "5592ed53-8397-5449-a51e-3a0b51b5ff90",
-        "address": "60 Corn Crib Ct",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1225,
-        "listed_at": "2026-12-03T22:01:48.000Z",
-        "days_on_market": "35",
-        "current_price": 265000,
-        "price_label": "$265K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.821932,
-          33.341037
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "96c33dc5-71d9-550f-ac85-f168c8960d38",
         "address": "108-Woodcock-Ct-Easley-SC-29642",
         "beds": 3,
@@ -41242,6 +41200,27 @@
         "coordinates": [
           -75.566311,
           40.583305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "5592ed53-8397-5449-a51e-3a0b51b5ff90",
+        "address": "60 Corn Crib Ct",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1225,
+        "listed_at": "2026-12-04T16:20:04.000Z",
+        "days_on_market": "35",
+        "current_price": 265000,
+        "price_label": "$265K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.821932,
+          33.341037
         ]
       }
     },
