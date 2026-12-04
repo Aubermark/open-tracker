@@ -26849,8 +26849,8 @@
         "sqft": 2012,
         "listed_at": "2026-12-03T22:01:54.000Z",
         "days_on_market": null,
-        "current_price": 0,
-        "price_label": null
+        "current_price": 481000,
+        "price_label": "$481K"
       },
       "geometry": {
         "type": "Point",
@@ -63235,27 +63235,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "ca43b7b7-26db-59d9-8b60-6cb4048ef6fa",
-        "address": "6611-Branches-Dr-Brownsburg-IN-46112",
-        "beds": 4,
-        "baths": 2.5,
-        "sqft": 1997,
-        "listed_at": "2026-12-03T22:01:48.000Z",
-        "days_on_market": "64",
-        "current_price": 311000,
-        "price_label": "$311K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.348206,
-          39.860652
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "ef96785e-4829-51ff-899b-d2d04efe493d",
         "address": "1706-N-Lazy-Branch-Rd-Independence-MO-64058",
         "beds": 3,
@@ -66568,6 +66547,48 @@
         "coordinates": [
           -95.66792,
           30.233427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "ca43b7b7-26db-59d9-8b60-6cb4048ef6fa",
+        "address": "6611-Branches-Dr-Brownsburg-IN-46112",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 1997,
+        "listed_at": "2026-12-04T15:20:05.000Z",
+        "days_on_market": "64",
+        "current_price": 309900,
+        "price_label": "$310K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.348206,
+          39.860652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "ca43b7b7-26db-59d9-8b60-6cb4048ef6fa",
+        "address": "6611-Branches-Dr-Brownsburg-IN-46112",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 1997,
+        "listed_at": "2026-12-04T15:20:05.000Z",
+        "days_on_market": "64",
+        "current_price": 309900,
+        "price_label": "$310K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.348206,
+          39.860652
         ]
       }
     },
@@ -96661,27 +96682,6 @@
         "coordinates": [
           -81.985027,
           29.753967
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "a5b614c0-052d-591e-811f-8c62d5442a6b",
-        "address": "8014 Alford Rd",
-        "beds": 3,
-        "baths": 2.5,
-        "sqft": 2467,
-        "listed_at": "2026-11-19T07:20:54.000Z",
-        "days_on_market": "56",
-        "current_price": 467000,
-        "price_label": "$467K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -80.861178,
-          35.013283
         ]
       }
     },
