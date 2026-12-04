@@ -15502,6 +15502,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "1c523e10-a546-552c-8dd8-5d4676568f9b",
+        "address": "1529 Chapman St",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1410,
+        "listed_at": "2026-12-04T20:20:04.000Z",
+        "days_on_market": "0",
+        "current_price": 270000,
+        "price_label": "$270K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.953298,
+          32.622833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "5dfd2171-3106-5798-a703-7d879b1437bf",
         "address": "1150-Sw-183rd-Pl-Beaverton-OR-97003",
         "beds": 3,
@@ -38588,8 +38609,8 @@
         "sqft": 1518,
         "listed_at": "2026-12-03T22:01:50.000Z",
         "days_on_market": null,
-        "current_price": 0,
-        "price_label": null
+        "current_price": 241000,
+        "price_label": "$241K"
       },
       "geometry": {
         "type": "Point",
@@ -100525,27 +100546,6 @@
         "coordinates": [
           -90.432023,
           30.442876
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "1c523e10-a546-552c-8dd8-5d4676568f9b",
-        "address": "1529 Chapman St",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1410,
-        "listed_at": "2026-12-03T22:01:50.000Z",
-        "days_on_market": null,
-        "current_price": 270000,
-        "price_label": "$270K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -96.953298,
-          32.622833
         ]
       }
     },
