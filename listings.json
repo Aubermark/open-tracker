@@ -15481,6 +15481,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "12bf5f32-ecbc-51ff-869e-59abde57fd39",
+        "address": "235 Larry Dr",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 2204,
+        "listed_at": "2026-12-04T20:10:05.000Z",
+        "days_on_market": "0",
+        "current_price": 348000,
+        "price_label": "$348K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.911859,
+          32.631366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "5dfd2171-3106-5798-a703-7d879b1437bf",
         "address": "1150-Sw-183rd-Pl-Beaverton-OR-97003",
         "beds": 3,
@@ -63823,27 +63844,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "5dbc78ae-b90d-561e-a49a-71b3d30c3c26",
-        "address": "17855 90th Pl N",
-        "beds": 4,
-        "baths": 2.5,
-        "sqft": 2278,
-        "listed_at": "2026-12-03T22:01:50.000Z",
-        "days_on_market": null,
-        "current_price": 475000,
-        "price_label": "$475K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -93.507288,
-          45.119029
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "5fef5434-8bbc-5b32-809a-bddecf5358dc",
         "address": "5167 Weaver Dr",
         "beds": 4,
@@ -66589,6 +66589,27 @@
         "coordinates": [
           -83.815124,
           33.431158
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "5dbc78ae-b90d-561e-a49a-71b3d30c3c26",
+        "address": "17855 90th Pl N",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 2278,
+        "listed_at": "2026-12-04T20:10:05.000Z",
+        "days_on_market": "0",
+        "current_price": 475000,
+        "price_label": "$475K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.507288,
+          45.119029
         ]
       }
     },
@@ -100441,27 +100462,6 @@
         "coordinates": [
           -95.331387,
           29.352304
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "12bf5f32-ecbc-51ff-869e-59abde57fd39",
-        "address": "235 Larry Dr",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 2204,
-        "listed_at": "2026-12-03T22:01:49.000Z",
-        "days_on_market": null,
-        "current_price": 348000,
-        "price_label": "$348K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -96.911859,
-          32.631366
         ]
       }
     },
