@@ -76969,27 +76969,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "c6c69271-a14e-5228-b759-313c0b7463fe",
-        "address": "12837 Danville Dr",
-        "beds": 3,
-        "baths": 2.5,
-        "sqft": 2278,
-        "listed_at": "2026-12-03T22:01:51.000Z",
-        "days_on_market": null,
-        "current_price": 350000,
-        "price_label": "$350K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.273634,
-          32.960472
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "d0f02c79-1cb3-56cc-a1d6-03fce29b8f2a",
         "address": "1441 Eagle Nest Dr",
         "beds": 3,
@@ -78748,6 +78727,27 @@
         "coordinates": [
           -84.90577,
           34.346007
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "c6c69271-a14e-5228-b759-313c0b7463fe",
+        "address": "12837 Danville Dr",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 2278,
+        "listed_at": "2026-12-04T11:10:04.000Z",
+        "days_on_market": "0",
+        "current_price": 350000,
+        "price_label": "$350K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.273634,
+          32.960472
         ]
       }
     },
