@@ -41164,6 +41164,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "2151ce64-a140-56eb-ad59-e970eb564ef5",
+        "address": "183 Austin Dr",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1232,
+        "listed_at": "2026-12-04T19:40:06.000Z",
+        "days_on_market": null,
+        "current_price": 0,
+        "price_label": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.975765,
+          36.396242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "a2133c4c-4f0a-513a-9d83-2203842b7672",
         "address": "963-Sequoia-Dr-Winter-Springs-FL-32708",
         "beds": 3,
