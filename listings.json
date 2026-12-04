@@ -33121,27 +33121,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "beb0e73f-e276-5ed0-ae0a-5e600f2008b5",
-        "address": "804 W Russell Dr",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1680,
-        "listed_at": "2026-11-12T18:10:04.000Z",
-        "days_on_market": "22",
-        "current_price": 315000,
-        "price_label": "$315K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.130093,
-          27.998089
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "fb653d37-09c3-599f-a1f1-6b4a30cc3837",
         "address": "537-Green-St-Monroe-GA-30655",
         "beds": 4,
@@ -103528,6 +103507,27 @@
         "coordinates": [
           -97.52373,
           35.653874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "82aa4e87-2296-59ab-aa12-87664c9841fe",
+        "address": "9601 Murandy Dr",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 1612,
+        "listed_at": "2026-12-04T22:40:04.000Z",
+        "days_on_market": null,
+        "current_price": 0,
+        "price_label": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.71568,
+          31.0451
         ]
       }
     },
