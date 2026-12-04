@@ -87637,27 +87637,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "7dbf4955-05bd-5c7c-bd73-11818c36c64c",
-        "address": "14022 Park Cove Dr",
-        "beds": 4,
-        "baths": 2.5,
-        "sqft": 2891,
-        "listed_at": "2026-12-03T22:01:48.000Z",
-        "days_on_market": "15",
-        "current_price": 900000,
-        "price_label": "$900K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -105.023944,
-          39.951478
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "783b7522-67a1-5e27-bad5-17daed9d8413",
         "address": "3508 9th Ave",
         "beds": 3,
@@ -87904,27 +87883,6 @@
         "coordinates": [
           -122.807332,
           45.446772
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "5f7bf9ea-1c6e-5542-9593-cb0372b0301c",
-        "address": "4408-Ashcroft-Ave-Castle-Rock-CO-80104",
-        "beds": 4,
-        "baths": 3,
-        "sqft": 1961,
-        "listed_at": "2026-12-03T22:01:48.000Z",
-        "days_on_market": "126",
-        "current_price": 496000,
-        "price_label": "$496K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -104.817213,
-          39.368817
         ]
       }
     },
@@ -91033,6 +90991,48 @@
         "coordinates": [
           -83.881046,
           34.032648
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "7dbf4955-05bd-5c7c-bd73-11818c36c64c",
+        "address": "14022 Park Cove Dr",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 2891,
+        "listed_at": "2026-12-04T16:30:04.000Z",
+        "days_on_market": "15",
+        "current_price": 900000,
+        "price_label": "$900K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.023944,
+          39.951478
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "5f7bf9ea-1c6e-5542-9593-cb0372b0301c",
+        "address": "4408-Ashcroft-Ave-Castle-Rock-CO-80104",
+        "beds": 4,
+        "baths": 3,
+        "sqft": 1961,
+        "listed_at": "2026-12-04T16:30:04.000Z",
+        "days_on_market": "126",
+        "current_price": 496000,
+        "price_label": "$496K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.817213,
+          39.368817
         ]
       }
     },
