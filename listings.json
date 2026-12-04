@@ -26639,8 +26639,8 @@
         "sqft": 1389,
         "listed_at": "2026-12-03T22:01:53.000Z",
         "days_on_market": null,
-        "current_price": 0,
-        "price_label": null
+        "current_price": 285000,
+        "price_label": "$285K"
       },
       "geometry": {
         "type": "Point",
@@ -91033,6 +91033,27 @@
         "coordinates": [
           -84.364093,
           35.497371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "c80c5012-f157-5d53-86ff-1043a0736235",
+        "address": "733 York View Dr",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 2662,
+        "listed_at": "2026-12-04T16:10:05.000Z",
+        "days_on_market": null,
+        "current_price": 0,
+        "price_label": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.881046,
+          34.032648
         ]
       }
     },
