@@ -64502,8 +64502,8 @@
         "sqft": 1460,
         "listed_at": "2026-12-03T22:01:51.000Z",
         "days_on_market": null,
-        "current_price": 0,
-        "price_label": null
+        "current_price": 445000,
+        "price_label": "$445K"
       },
       "geometry": {
         "type": "Point",
@@ -90976,6 +90976,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "197b9f65-6853-5f7a-95ca-5efa392a36cf",
+        "address": "12961 N Temple Orange Ln",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 2172,
+        "listed_at": "2026-12-04T21:40:05.000Z",
+        "days_on_market": null,
+        "current_price": 0,
+        "price_label": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.216641,
+          32.441744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "a7ccc41a-17af-4831-8d89-14adac7770ad",
         "address": "12898-Golden-Hay-Cir-Nw-Madison-AL-35756",
         "beds": 3,
@@ -101266,27 +101287,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "a85d2e5f-7c1d-589e-8926-c8690cbff474",
-        "address": "980 E Reno Rd",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1840,
-        "listed_at": "2026-12-03T22:01:51.000Z",
-        "days_on_market": null,
-        "current_price": 355000,
-        "price_label": "$355K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.562578,
-          32.938371
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "a94a0f72-9913-56ff-a38b-745d6fa413e3",
         "address": "785 Trunorth Cir",
         "beds": 3,
@@ -103486,6 +103486,27 @@
         "coordinates": [
           -121.23086,
           38.637504
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "a85d2e5f-7c1d-589e-8926-c8690cbff474",
+        "address": "980 E Reno Rd",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1840,
+        "listed_at": "2026-12-04T21:40:04.000Z",
+        "days_on_market": "0",
+        "current_price": 355000,
+        "price_label": "$355K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.562578,
+          32.938371
         ]
       }
     },
