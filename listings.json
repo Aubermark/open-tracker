@@ -2314,27 +2314,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "12c2164e-6861-53dc-ab1a-2fcaeff08edf",
-        "address": "135-N-Clublands-Ct-Alpharetta-GA-30022",
-        "beds": 4,
-        "baths": 2.5,
-        "sqft": 4215,
-        "listed_at": "2026-10-29T06:42:21.000Z",
-        "days_on_market": "136",
-        "current_price": 790000,
-        "price_label": "$790K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.205552,
-          34.013381
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "131de5ff-c131-474b-9aad-5ea7d0bd694a",
         "address": "1594-Slick-Rock-Dr-Painesville-OH-44077",
         "beds": 4,
@@ -25925,8 +25904,8 @@
         "sqft": 1696,
         "listed_at": "2026-12-03T22:01:51.000Z",
         "days_on_market": null,
-        "current_price": 0,
-        "price_label": null
+        "current_price": 480000,
+        "price_label": "$480K"
       },
       "geometry": {
         "type": "Point",
@@ -53071,27 +53050,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "a649ce22-2c68-4ede-b6fc-7f61cfd1df1f",
-        "address": "129 Shadowdale Ln",
-        "beds": 5,
-        "baths": 4,
-        "sqft": 3242,
-        "listed_at": "2026-12-03T22:01:55.000Z",
-        "days_on_market": null,
-        "current_price": 555000,
-        "price_label": "$555K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -78.463142,
-          35.943436
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "a6fa6ff8-0ed1-5745-bc7f-4a551f3f48ca",
         "address": "204 Wiley St",
         "beds": 2,
@@ -54031,6 +53989,27 @@
         "coordinates": [
           -80.816971,
           34.96067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "a649ce22-2c68-4ede-b6fc-7f61cfd1df1f",
+        "address": "129 Shadowdale Ln",
+        "beds": 5,
+        "baths": 4,
+        "sqft": 3242,
+        "listed_at": "2026-12-04T18:50:05.000Z",
+        "days_on_market": "0",
+        "current_price": 555000,
+        "price_label": "$555K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.463142,
+          35.943436
         ]
       }
     },
@@ -91018,6 +90997,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "3a4f4e4d-246a-52a2-82a3-b1e862afc3b8",
+        "address": "2717 High Point Dr",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 2222,
+        "listed_at": "2026-12-04T18:50:05.000Z",
+        "days_on_market": null,
+        "current_price": 0,
+        "price_label": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.617473,
+          30.490561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "a7ccc41a-17af-4831-8d89-14adac7770ad",
         "address": "12898-Golden-Hay-Cir-Nw-Madison-AL-35756",
         "beds": 3,
@@ -97417,27 +97417,6 @@
         "coordinates": [
           -95.086109,
           29.484693
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "478e0c04-3edb-582e-a576-5e7053c9a35b",
-        "address": "696-Troon-Dr-Se-Rio-Rancho-NM-87124",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1487,
-        "listed_at": "2026-11-20T21:30:06.000Z",
-        "days_on_market": "88",
-        "current_price": 325000,
-        "price_label": "$325K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -106.669504,
-          35.246988
         ]
       }
     },
