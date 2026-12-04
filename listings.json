@@ -28417,6 +28417,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "f2c01723-539d-5c2c-9655-b6ef650d0a80",
+        "address": "16085 SW Davis Rd",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1288,
+        "listed_at": "2026-12-04T18:30:05.000Z",
+        "days_on_market": null,
+        "current_price": 0,
+        "price_label": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.842295,
+          45.475786
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "34cd7d8d-121d-53b0-a7be-7daa8cbd6aaa",
         "address": "713-Lake-Bluff-Dr-Flower-Mound-TX-75028",
         "beds": 3,
@@ -53057,8 +53078,8 @@
         "sqft": 3242,
         "listed_at": "2026-12-03T22:01:55.000Z",
         "days_on_market": null,
-        "current_price": 0,
-        "price_label": null
+        "current_price": 555000,
+        "price_label": "$555K"
       },
       "geometry": {
         "type": "Point",
@@ -62941,27 +62962,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "9dffec37-ee4f-579e-a1f8-db6efd2f344c",
-        "address": "23897 Copper Hill Pl",
-        "beds": 3,
-        "baths": 2.5,
-        "sqft": 1800,
-        "listed_at": "2026-12-03T22:01:48.000Z",
-        "days_on_market": "16",
-        "current_price": 547000,
-        "price_label": "$547K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.245341,
-          33.95847
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "520c6f08-faa8-5cb6-a71d-871ef0421b22",
         "address": "102-Bowdoin-St-San-Antonio-TX-78237",
         "beds": 3,
@@ -66568,6 +66568,27 @@
         "coordinates": [
           -81.607872,
           28.562721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "9dffec37-ee4f-579e-a1f8-db6efd2f344c",
+        "address": "23897 Copper Hill Pl",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1800,
+        "listed_at": "2026-12-04T18:30:04.000Z",
+        "days_on_market": "16",
+        "current_price": 547000,
+        "price_label": "$547K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.245341,
+          33.95847
         ]
       }
     },
@@ -88456,27 +88477,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "8430be87-de50-5fb0-b19d-735ba75fb5c8",
-        "address": "6714 Tiger Trl",
-        "beds": 4,
-        "baths": 3,
-        "sqft": 2354,
-        "listed_at": "2026-12-03T22:01:50.000Z",
-        "days_on_market": null,
-        "current_price": 385000,
-        "price_label": "$385K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -95.836764,
-          29.799262
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "84dd7417-68a8-5e80-b61e-54627e9cbc0b",
         "address": "8022 S Carr Ct",
         "beds": 3,
@@ -90970,6 +90970,27 @@
         "coordinates": [
           -104.817213,
           39.368817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "8430be87-de50-5fb0-b19d-735ba75fb5c8",
+        "address": "6714 Tiger Trl",
+        "beds": 4,
+        "baths": 3,
+        "sqft": 2354,
+        "listed_at": "2026-12-04T18:30:04.000Z",
+        "days_on_market": "0",
+        "current_price": 385000,
+        "price_label": "$385K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.836764,
+          29.799262
         ]
       }
     },
@@ -115561,6 +115582,27 @@
         "coordinates": [
           -105.099537,
           40.408439
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "fde47d42-e644-5cad-802f-72635da1fbc2",
+        "address": "23156 E Oriole Way",
+        "beds": 5,
+        "baths": 4.5,
+        "sqft": 3174,
+        "listed_at": "2026-12-04T18:30:05.000Z",
+        "days_on_market": null,
+        "current_price": 0,
+        "price_label": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.583934,
+          33.26982
         ]
       }
     }
