@@ -103555,6 +103555,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "b9554c4f-cd01-5705-8429-92335bb908a5",
+        "address": "236 Mariposa",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1651,
+        "listed_at": "2026-12-04T17:30:06.000Z",
+        "days_on_market": null,
+        "current_price": 0,
+        "price_label": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.675619,
+          28.013282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "d4e6f989-0384-549e-aa02-df2ac0f4fa9a",
         "address": "26311-Hopkins-St-Inkster-MI-48141",
         "beds": 2,
