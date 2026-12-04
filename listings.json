@@ -18505,27 +18505,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "6e22bc7e-32ba-5213-acf9-ddee2ac4c7b1",
-        "address": "13 Talon Ct",
-        "beds": 4,
-        "baths": 2,
-        "sqft": 2465,
-        "listed_at": "2026-11-07T09:12:54.000Z",
-        "days_on_market": "28",
-        "current_price": 318000,
-        "price_label": "$318K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.028808,
-          34.267468
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "6c2d637a-3fa2-5880-989f-bb2606dd4167",
         "address": "7904 Saddlehorn Ct",
         "beds": 3,
@@ -54010,6 +53989,27 @@
         "coordinates": [
           -105.073615,
           40.038183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "af27830f-be5c-5b7d-80ab-a42742194d8b",
+        "address": "821-Glen-Oaks-Blvd-Dallas-TX-75232",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1963,
+        "listed_at": "2026-12-04T23:00:03.000Z",
+        "days_on_market": "121",
+        "current_price": 299000,
+        "price_label": "$299K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.836419,
+          32.675774
         ]
       }
     },
