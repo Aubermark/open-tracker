@@ -26800,27 +26800,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "457601bd-8b1a-57c2-bd85-92f4e7eb1c10",
-        "address": "7334 Falkirk Pl",
-        "beds": 4,
-        "baths": 2,
-        "sqft": 2012,
-        "listed_at": "2026-12-03T22:01:54.000Z",
-        "days_on_market": null,
-        "current_price": 481000,
-        "price_label": "$481K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -80.756372,
-          35.140301
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "4adb3fab-c812-5786-b61c-ff1af0628ea6",
         "address": "1183 Kafka Dr",
         "beds": 3,
@@ -28390,6 +28369,27 @@
         "coordinates": [
           -96.783727,
           32.815676
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "457601bd-8b1a-57c2-bd85-92f4e7eb1c10",
+        "address": "7334 Falkirk Pl",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 2012,
+        "listed_at": "2026-12-04T20:00:06.000Z",
+        "days_on_market": "0",
+        "current_price": 481000,
+        "price_label": "$481K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.756372,
+          35.140301
         ]
       }
     },
@@ -54016,6 +54016,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "a98b93a2-3907-5f17-a4da-5b78e8b4efb9",
+        "address": "277 Acacia Dr",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1294,
+        "listed_at": "2026-12-04T20:00:06.000Z",
+        "days_on_market": null,
+        "current_price": 0,
+        "price_label": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.080089,
+          40.432261
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "5efd524c-00da-51c9-9255-82fd6aee2967",
         "address": "1633-San-Francisco-St-Carrollton-TX-75007",
         "beds": 3,
@@ -57790,27 +57811,6 @@
         "coordinates": [
           -96.420714,
           28.645369
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "7b20f550-096b-5bd0-be1f-8cc1477786da",
-        "address": "4014-Ovilla-Rd-Waxahachie-TX-75167",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 2427,
-        "listed_at": "2026-11-12T07:10:29.000Z",
-        "days_on_market": "249",
-        "current_price": 481000,
-        "price_label": "$481K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -96.891402,
-          32.499965
         ]
       }
     },
