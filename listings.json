@@ -41941,27 +41941,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "992aa564-56b4-5d5f-b4d1-29accdefccba",
-        "address": "8403 Lone Quail Dr",
-        "beds": 5,
-        "baths": 2.5,
-        "sqft": 2420,
-        "listed_at": "2026-10-21T06:05:42.000Z",
-        "days_on_market": "45",
-        "current_price": 279000,
-        "price_label": "$279K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -95.513755,
-          29.582403
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "dcd7c5fd-0fb1-5346-9c20-f3cd84d65d54",
         "address": "96533 Commodore Point Dr",
         "beds": 3,
@@ -90997,6 +90976,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "cb46ea6a-4519-5b7a-9d35-94caf92e6139",
+        "address": "379 Cape Breton Trl",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1240,
+        "listed_at": "2026-12-04T14:00:05.000Z",
+        "days_on_market": null,
+        "current_price": 0,
+        "price_label": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.114962,
+          35.190801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "a7ccc41a-17af-4831-8d89-14adac7770ad",
         "address": "12898-Golden-Hay-Cir-Nw-Madison-AL-35756",
         "beds": 3,
@@ -103549,6 +103549,27 @@
         "coordinates": [
           -80.972734,
           35.153672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "0158e034-e8c7-470f-a714-6bfc46bbd980",
+        "address": "7879 SW 74th Loop",
+        "beds": 2,
+        "baths": 2,
+        "sqft": 1548,
+        "listed_at": "2026-12-04T14:00:05.000Z",
+        "days_on_market": null,
+        "current_price": 0,
+        "price_label": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.250072,
+          29.110471
         ]
       }
     },
