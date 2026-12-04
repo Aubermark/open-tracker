@@ -4981,27 +4981,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "2d8e56a0-3ef4-511a-a078-f1138b94cec5",
-        "address": "930-Marshall-Dr-Concord-NC-28027",
-        "beds": 3,
-        "baths": 3.5,
-        "sqft": 2213,
-        "listed_at": "2026-11-05T07:09:51.000Z",
-        "days_on_market": "142",
-        "current_price": 390000,
-        "price_label": "$390K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -80.596578,
-          35.351267
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "01b86ee2-9f10-5bbf-b63b-dad4a9de21de",
         "address": "2618-Dutch-Grove-Cir-Raleigh-NC-27610",
         "beds": 4,
@@ -15496,6 +15475,27 @@
         "coordinates": [
           -82.477202,
           34.732837
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "2badaaf3-8625-572d-b0b7-ca4952c35765",
+        "address": "1678 Jordan Ter",
+        "beds": 2,
+        "baths": 2,
+        "sqft": 1389,
+        "listed_at": "2026-12-04T17:10:05.000Z",
+        "days_on_market": "0",
+        "current_price": 285000,
+        "price_label": "$285K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.223408,
+          28.911572
         ]
       }
     },
@@ -26626,27 +26626,6 @@
         "coordinates": [
           -79.934485,
           40.856981
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "2badaaf3-8625-572d-b0b7-ca4952c35765",
-        "address": "1678 Jordan Ter",
-        "beds": 2,
-        "baths": 2,
-        "sqft": 1389,
-        "listed_at": "2026-12-03T22:01:53.000Z",
-        "days_on_market": null,
-        "current_price": 285000,
-        "price_label": "$285K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.223408,
-          28.911572
         ]
       }
     },
@@ -44140,6 +44119,27 @@
         "coordinates": [
           -74.578723,
           40.666858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "2d8e56a0-3ef4-511a-a078-f1138b94cec5",
+        "address": "930-Marshall-Dr-Concord-NC-28027",
+        "beds": 3,
+        "baths": 3.5,
+        "sqft": 2213,
+        "listed_at": "2026-11-05T07:09:51.000Z",
+        "days_on_market": "142",
+        "current_price": 390000,
+        "price_label": "$390K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.596578,
+          35.351267
         ]
       }
     },
