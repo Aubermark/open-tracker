@@ -39778,27 +39778,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "4bc065c3-230b-5776-b88d-44e01678af5d",
-        "address": "2280 Oak Level Rd",
-        "beds": 3,
-        "baths": 1,
-        "sqft": 1164,
-        "listed_at": "2026-12-03T22:01:54.000Z",
-        "days_on_market": null,
-        "current_price": 160000,
-        "price_label": "$160K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -79.955107,
-          36.752323
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "4c164615-c114-5296-8c4d-ce8b2e8c2929",
         "address": "1320 Ruffner Pl",
         "beds": 3,
@@ -41116,6 +41095,27 @@
         "coordinates": [
           -82.975765,
           36.396242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "4bc065c3-230b-5776-b88d-44e01678af5d",
+        "address": "2280 Oak Level Rd",
+        "beds": 3,
+        "baths": 1,
+        "sqft": 1164,
+        "listed_at": "2026-12-04T21:30:05.000Z",
+        "days_on_market": "0",
+        "current_price": 160000,
+        "price_label": "$160K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.955107,
+          36.752323
         ]
       }
     },
@@ -88568,8 +88568,8 @@
         "sqft": 3309,
         "listed_at": "2026-12-03T22:01:50.000Z",
         "days_on_market": null,
-        "current_price": 0,
-        "price_label": null
+        "current_price": 445000,
+        "price_label": "$445K"
       },
       "geometry": {
         "type": "Point",
@@ -90949,6 +90949,27 @@
         "coordinates": [
           -78.820058,
           35.596744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "7af4457a-74e8-50b5-a0a5-2f7bdd1a218e",
+        "address": "2920 Tranquility Rd",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 2356,
+        "listed_at": "2026-12-04T21:30:06.000Z",
+        "days_on_market": null,
+        "current_price": 0,
+        "price_label": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.780134,
+          32.85459
         ]
       }
     },
@@ -107644,27 +107665,6 @@
         "coordinates": [
           -82.616413,
           27.864851
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "e8190785-1fec-5174-bc89-8b6463b3bc33",
-        "address": "836 Edna Dr",
-        "beds": 4,
-        "baths": 3,
-        "sqft": 2260,
-        "listed_at": "2026-11-19T07:20:51.000Z",
-        "days_on_market": "16",
-        "current_price": 265000,
-        "price_label": "$265K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.293917,
-          32.627405
         ]
       }
     },
