@@ -113446,27 +113446,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "b3726dc1-0a72-5cdb-a91b-6b808b3bfa87",
-        "address": "2047 Park Ave",
-        "beds": 5,
-        "baths": 3.5,
-        "sqft": 4000,
-        "listed_at": "2026-12-03T22:01:51.000Z",
-        "days_on_market": null,
-        "current_price": 571000,
-        "price_label": "$571K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.646357,
-          35.224966
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "b72ed35d-6166-56de-840c-57e9b0d1e27d",
         "address": "1659 Prestonpark Ln",
         "beds": 3,
@@ -115603,6 +115582,27 @@
         "coordinates": [
           -80.801602,
           35.060504
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "b3726dc1-0a72-5cdb-a91b-6b808b3bfa87",
+        "address": "2047 Park Ave",
+        "beds": 5,
+        "baths": 3.5,
+        "sqft": 4000,
+        "listed_at": "2026-12-04T15:10:04.000Z",
+        "days_on_market": "0",
+        "current_price": 571000,
+        "price_label": "$571K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.646357,
+          35.224966
         ]
       }
     }
