@@ -50803,27 +50803,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "45ecb226-def1-5557-a810-b40d2cfa3e6e",
-        "address": "1948 Clark Ct",
-        "beds": 4,
-        "baths": 3,
-        "sqft": 2110,
-        "listed_at": "2026-12-03T22:01:50.000Z",
-        "days_on_market": null,
-        "current_price": 590000,
-        "price_label": "$590K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -105.073615,
-          40.038183
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "4a34ac1a-7eeb-53b5-a247-b47b020cd8c3",
         "address": "3834 Savannah Dr",
         "beds": 3,
@@ -54010,6 +53989,27 @@
         "coordinates": [
           -86.743877,
           34.846797
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "45ecb226-def1-5557-a810-b40d2cfa3e6e",
+        "address": "1948 Clark Ct",
+        "beds": 4,
+        "baths": 3,
+        "sqft": 2110,
+        "listed_at": "2026-12-04T21:50:04.000Z",
+        "days_on_market": "0",
+        "current_price": 590000,
+        "price_label": "$590K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.073615,
+          40.038183
         ]
       }
     },
@@ -87322,27 +87322,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "ef097b27-4f63-5dfb-aac5-f1ac447a7450",
-        "address": "254-Sorrel-Tree-Dr-Columbia-SC-29223",
-        "beds": 3,
-        "baths": 2.5,
-        "sqft": 1872,
-        "listed_at": "2026-12-03T22:01:48.000Z",
-        "days_on_market": "241",
-        "current_price": 230000,
-        "price_label": "$230K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -80.887273,
-          34.080049
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "8cdb2b15-ce7b-5179-9032-bef8c916c824",
         "address": "3004-Sw-Barton-St-Seattle-WA-98126",
         "beds": 3,
@@ -90367,27 +90346,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "bc161286-9087-5c1f-bab2-7a9fb1709a4f",
-        "address": "5305 Grandover Dr",
-        "beds": 4,
-        "baths": 2.5,
-        "sqft": 2003,
-        "listed_at": "2026-12-03T22:01:55.000Z",
-        "days_on_market": null,
-        "current_price": 313000,
-        "price_label": "$313K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.119445,
-          35.292242
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "bded534c-bb38-5c26-838b-92b1c84a0893",
         "address": "344 Betsy Ave SW",
         "beds": 4,
@@ -90991,6 +90949,48 @@
         "coordinates": [
           -111.216641,
           32.441744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "bc161286-9087-5c1f-bab2-7a9fb1709a4f",
+        "address": "5305 Grandover Dr",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 2003,
+        "listed_at": "2026-12-04T21:50:05.000Z",
+        "days_on_market": "0",
+        "current_price": 313000,
+        "price_label": "$313K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.119445,
+          35.292242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "ef097b27-4f63-5dfb-aac5-f1ac447a7450",
+        "address": "254-Sorrel-Tree-Dr-Columbia-SC-29223",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1872,
+        "listed_at": "2026-12-04T21:50:05.000Z",
+        "days_on_market": "241",
+        "current_price": 230000,
+        "price_label": "$230K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.887273,
+          34.080049
         ]
       }
     },
