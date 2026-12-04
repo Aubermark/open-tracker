@@ -25561,27 +25561,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "58b17094-cc1f-5ed6-9c2a-19fa7e39cfe6",
-        "address": "5025 Mission Ave",
-        "beds": 3,
-        "baths": 3.5,
-        "sqft": 2814,
-        "listed_at": "2026-12-03T22:01:50.000Z",
-        "days_on_market": null,
-        "current_price": 975000,
-        "price_label": "$975K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -96.783727,
-          32.815676
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "638f1571-7a3e-509d-9501-a30199cc4ede",
         "address": "725 Moss Creek Dr",
         "beds": 5,
@@ -28432,6 +28411,27 @@
         "coordinates": [
           -122.842295,
           45.475786
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "58b17094-cc1f-5ed6-9c2a-19fa7e39cfe6",
+        "address": "5025 Mission Ave",
+        "beds": 3,
+        "baths": 3.5,
+        "sqft": 2814,
+        "listed_at": "2026-12-04T18:40:05.000Z",
+        "days_on_market": "0",
+        "current_price": 975000,
+        "price_label": "$975K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.783727,
+          32.815676
         ]
       }
     },
@@ -40247,8 +40247,8 @@
         "sqft": 2695,
         "listed_at": "2026-12-03T22:01:54.000Z",
         "days_on_market": null,
-        "current_price": 0,
-        "price_label": null
+        "current_price": 380000,
+        "price_label": "$380K"
       },
       "geometry": {
         "type": "Point",
@@ -54010,6 +54010,27 @@
         "coordinates": [
           -82.590672,
           35.305212
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "c15f55a0-2107-5c60-aa63-32399bc1686f",
+        "address": "1658 Lillywood Ln",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 2888,
+        "listed_at": "2026-12-04T18:40:07.000Z",
+        "days_on_market": null,
+        "current_price": 0,
+        "price_label": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.816971,
+          34.96067
         ]
       }
     },
@@ -90311,8 +90332,8 @@
         "sqft": 2035,
         "listed_at": "2026-12-03T22:01:55.000Z",
         "days_on_market": null,
-        "current_price": 0,
-        "price_label": null
+        "current_price": 425000,
+        "price_label": "$425K"
       },
       "geometry": {
         "type": "Point",
@@ -101224,27 +101245,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "9497db59-ab34-5286-a932-7ddf51e12aa2",
-        "address": "4913 Pandora Pl",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1271,
-        "listed_at": "2026-12-03T22:01:50.000Z",
-        "days_on_market": null,
-        "current_price": 323000,
-        "price_label": "$323K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -119.024537,
-          35.309676
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "9498aaf1-0ca4-43db-8ea9-b217c7d6b933",
         "address": "712 Lake Lacosta Dr",
         "beds": 3,
@@ -103570,6 +103570,27 @@
         "coordinates": [
           -80.354445,
           36.092472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "9497db59-ab34-5286-a932-7ddf51e12aa2",
+        "address": "4913 Pandora Pl",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1271,
+        "listed_at": "2026-12-04T18:40:05.000Z",
+        "days_on_market": "0",
+        "current_price": 323000,
+        "price_label": "$323K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.024537,
+          35.309676
         ]
       }
     },
