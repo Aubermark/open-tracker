@@ -15397,27 +15397,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "237d7566-68e7-58b3-b554-5bd98baab76a",
-        "address": "24-Bay-Pointe-Dr-Ormond-Beach-FL-32174",
-        "beds": 5,
-        "baths": 3.5,
-        "sqft": 4274,
-        "listed_at": "2026-12-04T15:30:04.000Z",
-        "days_on_market": "105",
-        "current_price": 621000,
-        "price_label": "$621K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.15455,
-          29.387253
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "12ae2af1-3e81-5e6e-bbf5-623e4726e011",
         "address": "126 Robin Ridge Cir",
         "beds": 3,
@@ -15475,6 +15454,27 @@
         "coordinates": [
           -97.098711,
           32.604653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "003ec24c-897a-56cb-8a7c-b1f0aab490f4",
+        "address": "8505 Laughing Waters Trl",
+        "beds": 4,
+        "baths": 3,
+        "sqft": 2523,
+        "listed_at": "2026-12-04T19:50:04.000Z",
+        "days_on_market": "0",
+        "current_price": 435000,
+        "price_label": "$435K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.725234,
+          33.16369
         ]
       }
     },
@@ -37909,27 +37909,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "003ec24c-897a-56cb-8a7c-b1f0aab490f4",
-        "address": "8505 Laughing Waters Trl",
-        "beds": 4,
-        "baths": 3,
-        "sqft": 2523,
-        "listed_at": "2026-12-03T22:01:49.000Z",
-        "days_on_market": null,
-        "current_price": 435000,
-        "price_label": "$435K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -96.725234,
-          33.16369
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "0881000c-1d2a-51c5-8254-00e8fe4ffe21",
         "address": "2205 Elm Pl",
         "beds": 4,
@@ -54016,6 +53995,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "ddf8cf1f-e4e4-5adb-820c-b5aec0867abe",
+        "address": "2122 SE Heathwood Cir",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1148,
+        "listed_at": "2026-12-04T19:50:06.000Z",
+        "days_on_market": null,
+        "current_price": 0,
+        "price_label": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.267301,
+          27.280245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "5efd524c-00da-51c9-9255-82fd6aee2967",
         "address": "1633-San-Francisco-St-Carrollton-TX-75007",
         "beds": 3,
@@ -66568,6 +66568,27 @@
         "coordinates": [
           -117.245341,
           33.95847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "e495c6e0-beb9-5513-88a6-ea55e375f884",
+        "address": "55 Armstrong Dr",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1742,
+        "listed_at": "2026-12-04T19:50:06.000Z",
+        "days_on_market": null,
+        "current_price": 0,
+        "price_label": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.815124,
+          33.431158
         ]
       }
     },
