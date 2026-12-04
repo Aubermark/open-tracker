@@ -28438,6 +28438,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "eae5d741-a108-5549-bb3e-4a18370dc1b9",
+        "address": "559 Corbin Oak Rdg",
+        "beds": 4,
+        "baths": 3,
+        "sqft": 2444,
+        "listed_at": "2026-12-04T16:00:06.000Z",
+        "days_on_market": null,
+        "current_price": 0,
+        "price_label": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.952069,
+          33.884663
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "34cd7d8d-121d-53b0-a7be-7daa8cbd6aaa",
         "address": "713-Lake-Bluff-Dr-Flower-Mound-TX-75028",
         "beds": 3,
@@ -36895,27 +36916,6 @@
         "coordinates": [
           -81.30553,
           35.191978
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "b1f81706-99e4-5b31-916f-2d70fea5941a",
-        "address": "709-Sunny-Field-Ln-Lawrenceville-GA-30043",
-        "beds": 4,
-        "baths": 2.5,
-        "sqft": 1834,
-        "listed_at": "2026-12-03T07:29:16.000Z",
-        "days_on_market": "87",
-        "current_price": 360000,
-        "price_label": "$360K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.964638,
-          33.994552
         ]
       }
     },
