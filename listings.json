@@ -15502,6 +15502,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "12e27c2f-8c87-5cea-9f54-c2a3561b597d",
+        "address": "501 Zachum Dr",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 1986,
+        "listed_at": "2026-12-04T18:00:04.000Z",
+        "days_on_market": "0",
+        "current_price": 352000,
+        "price_label": "$352K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.098711,
+          32.604653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "5dfd2171-3106-5798-a703-7d879b1437bf",
         "address": "1150-Sw-183rd-Pl-Beaverton-OR-97003",
         "beds": 3,
@@ -59161,27 +59182,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "cfd3c350-90bd-55f6-be90-d16457f7b33b",
-        "address": "3233-N-89th-Pl-Mesa-AZ-85207",
-        "beds": 4,
-        "baths": 3,
-        "sqft": 4277,
-        "listed_at": "2026-11-19T07:20:53.000Z",
-        "days_on_market": "164",
-        "current_price": 1099000,
-        "price_label": "$1.099M"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -111.637566,
-          33.47405
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "df4d79c0-b866-51d1-bfb5-805a2d248df2",
         "address": "117-Brentwood-Dr-Georgetown-TX-78628",
         "beds": 3,
@@ -63529,27 +63529,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "12e27c2f-8c87-5cea-9f54-c2a3561b597d",
-        "address": "501 Zachum Dr",
-        "beds": 4,
-        "baths": 2,
-        "sqft": 1986,
-        "listed_at": "2026-12-03T22:01:49.000Z",
-        "days_on_market": null,
-        "current_price": 352000,
-        "price_label": "$352K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.098711,
-          32.604653
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "186fd59f-b563-5579-ae6d-48b7c7c62e29",
         "address": "674 Monterey Ct",
         "beds": 3,
@@ -66568,6 +66547,27 @@
         "coordinates": [
           -86.348206,
           39.860652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "9d2fa867-9a81-5653-b535-8bd4318c5c86",
+        "address": "20 Lakeview Reserve Blvd",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 1898,
+        "listed_at": "2026-12-04T18:00:06.000Z",
+        "days_on_market": null,
+        "current_price": 0,
+        "price_label": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.607872,
+          28.562721
         ]
       }
     },
@@ -111955,27 +111955,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "5a761336-edeb-5acd-bc45-2e31dab64057",
-        "address": "1535-W-15th-St-Loveland-CO-80538",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1340,
-        "listed_at": "2026-12-03T22:01:48.000Z",
-        "days_on_market": "122",
-        "current_price": 425000,
-        "price_label": "$425K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -105.099537,
-          40.408439
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "636ddfa3-fdaa-5080-b599-4fd420835c5e",
         "address": "1893 Turnberry Ct",
         "beds": 3,
@@ -115561,6 +115540,27 @@
         "coordinates": [
           -97.646357,
           35.224966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "5a761336-edeb-5acd-bc45-2e31dab64057",
+        "address": "1535-W-15th-St-Loveland-CO-80538",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1340,
+        "listed_at": "2026-12-04T18:00:04.000Z",
+        "days_on_market": "122",
+        "current_price": 425000,
+        "price_label": "$425K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.099537,
+          40.408439
         ]
       }
     }
