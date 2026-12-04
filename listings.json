@@ -15460,6 +15460,48 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "237d7566-68e7-58b3-b554-5bd98baab76a",
+        "address": "24-Bay-Pointe-Dr-Ormond-Beach-FL-32174",
+        "beds": 5,
+        "baths": 3.5,
+        "sqft": 4274,
+        "listed_at": "2026-12-04T15:30:04.000Z",
+        "days_on_market": "105",
+        "current_price": 621000,
+        "price_label": "$621K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.15455,
+          29.387253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "12ae2af1-3e81-5e6e-bbf5-623e4726e011",
+        "address": "126 Robin Ridge Cir",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1343,
+        "listed_at": "2026-12-04T15:30:04.000Z",
+        "days_on_market": "0",
+        "current_price": 320000,
+        "price_label": "$320K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.477202,
+          34.732837
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "5dfd2171-3106-5798-a703-7d879b1437bf",
         "address": "1150-Sw-183rd-Pl-Beaverton-OR-97003",
         "beds": 3,
@@ -113755,27 +113797,6 @@
         "coordinates": [
           -85.392332,
           38.691132
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "12ae2af1-3e81-5e6e-bbf5-623e4726e011",
-        "address": "126 Robin Ridge Cir",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1343,
-        "listed_at": "2026-12-03T22:01:53.000Z",
-        "days_on_market": null,
-        "current_price": 320000,
-        "price_label": "$320K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.477202,
-          34.732837
         ]
       }
     },
