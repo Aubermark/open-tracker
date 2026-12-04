@@ -66574,6 +66574,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "da391645-8e41-58ca-a486-5b352a6a7b27",
+        "address": "8408-Aztec-Dawn-Ct-Raleigh-NC-27613",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1677,
+        "listed_at": "2026-12-04T13:00:04.000Z",
+        "days_on_market": "85",
+        "current_price": 389000,
+        "price_label": "$389K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.734999,
+          35.890696
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "4dfa5368-913e-59e3-a5b9-4ef4518c864f",
         "address": "1108-Elm-St-Roseville-CA-95678",
         "beds": 3,
