@@ -38287,27 +38287,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "5550959f-1a29-5201-bda6-6bd18f1906f4",
-        "address": "425 Forrest Hill Ln",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1390,
-        "listed_at": "2026-12-03T22:01:50.000Z",
-        "days_on_market": null,
-        "current_price": 289000,
-        "price_label": "$289K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.007505,
-          32.705539
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "58144039-a460-5ef8-a69e-fad1d1a7b7cd",
         "address": "2822 Austin St",
         "beds": 3,
@@ -41179,6 +41158,27 @@
         "coordinates": [
           -96.881144,
           32.586378
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "5550959f-1a29-5201-bda6-6bd18f1906f4",
+        "address": "425 Forrest Hill Ln",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1390,
+        "listed_at": "2026-12-04T18:20:04.000Z",
+        "days_on_market": "0",
+        "current_price": 289000,
+        "price_label": "$289K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.007505,
+          32.705539
         ]
       }
     },
@@ -100874,8 +100874,8 @@
         "sqft": 1924,
         "listed_at": "2026-12-03T22:01:50.000Z",
         "days_on_market": null,
-        "current_price": 0,
-        "price_label": null
+        "current_price": 340000,
+        "price_label": "$340K"
       },
       "geometry": {
         "type": "Point",
