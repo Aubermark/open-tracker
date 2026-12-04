@@ -90997,6 +90997,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "a2cdf4b4-acaf-50c0-a035-97d9b2256328",
+        "address": "6438 SE 27th St",
+        "beds": 5,
+        "baths": 2.5,
+        "sqft": 3345,
+        "listed_at": "2026-12-04T22:10:05.000Z",
+        "days_on_market": null,
+        "current_price": 0,
+        "price_label": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.368731,
+          45.477997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "a7ccc41a-17af-4831-8d89-14adac7770ad",
         "address": "12898-Golden-Hay-Cir-Nw-Madison-AL-35756",
         "beds": 3,
