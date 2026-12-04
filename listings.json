@@ -41206,6 +41206,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "c2d9d844-e43b-5b0b-9dde-e7385cbca24a",
+        "address": "5145-Dogwood-Trl-Allentown-PA-18104",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1813,
+        "listed_at": "2026-12-04T07:40:03.000Z",
+        "days_on_market": "135",
+        "current_price": 413000,
+        "price_label": "$413K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.566311,
+          40.583305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "a2133c4c-4f0a-513a-9d83-2203842b7672",
         "address": "963-Sequoia-Dr-Winter-Springs-FL-32708",
         "beds": 3,
