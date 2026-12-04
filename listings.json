@@ -53974,6 +53974,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "baa83a08-826a-5834-9b3b-6b88e71b3b0c",
+        "address": "454 Ballantrae Rd",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 2175,
+        "listed_at": "2026-12-04T19:30:05.000Z",
+        "days_on_market": null,
+        "current_price": 0,
+        "price_label": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.732188,
+          33.257807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "5efd524c-00da-51c9-9255-82fd6aee2967",
         "address": "1633-San-Francisco-St-Carrollton-TX-75007",
         "beds": 3,
@@ -83332,27 +83353,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "48ff927f-a09c-5d57-9dbe-10acdeefb8fc",
-        "address": "2296 Baywood",
-        "beds": 4,
-        "baths": 2,
-        "sqft": 1644,
-        "listed_at": "2026-11-17T20:50:04.000Z",
-        "days_on_market": "17",
-        "current_price": 250000,
-        "price_label": "$250K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.215346,
-          27.859019
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "cec5eed5-8957-5bde-8c75-00e541340f13",
         "address": "2539 Eastbourne Dr",
         "beds": 3,
@@ -103492,6 +103492,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "ba2cbb29-6910-53ef-b2f2-26c57b3e29e7",
+        "address": "8819 Bluff Ln",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1625,
+        "listed_at": "2026-12-04T19:30:04.000Z",
+        "days_on_market": null,
+        "current_price": 0,
+        "price_label": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.23086,
+          38.637504
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "d4e6f989-0384-549e-aa02-df2ac0f4fa9a",
         "address": "26311-Hopkins-St-Inkster-MI-48141",
         "beds": 2,
@@ -113572,27 +113593,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "f4f168fa-7cf4-589a-bc7d-a75f303300bf",
-        "address": "3677 Renovah St",
-        "beds": 2,
-        "baths": 2,
-        "sqft": 1091,
-        "listed_at": "2026-12-03T22:01:51.000Z",
-        "days_on_market": null,
-        "current_price": 225000,
-        "price_label": "$225K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -115.248872,
-          36.227109
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "0debf62b-3dd4-537b-87e3-c56c478efb2d",
         "address": "4378 Willoughby Ln",
         "beds": 3,
@@ -115519,6 +115519,27 @@
         "coordinates": [
           -111.583934,
           33.26982
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "f4f168fa-7cf4-589a-bc7d-a75f303300bf",
+        "address": "3677 Renovah St",
+        "beds": 2,
+        "baths": 2,
+        "sqft": 1091,
+        "listed_at": "2026-12-04T19:30:03.000Z",
+        "days_on_market": "0",
+        "current_price": 225000,
+        "price_label": "$225K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.248872,
+          36.227109
         ]
       }
     }
