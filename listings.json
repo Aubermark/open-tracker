@@ -28333,6 +28333,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "0c7ebae4-248b-590d-968d-7c2b76046034",
+        "address": "4030 Whitebirch Dr",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 2217,
+        "listed_at": "2026-12-04T22:30:06.000Z",
+        "days_on_market": null,
+        "current_price": 0,
+        "price_label": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.363627,
+          42.569243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "34cd7d8d-121d-53b0-a7be-7daa8cbd6aaa",
         "address": "713-Lake-Bluff-Dr-Flower-Mound-TX-75028",
         "beds": 3,
@@ -41095,6 +41116,27 @@
         "coordinates": [
           -95.555208,
           29.679945
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "dee29e5e-4150-59e6-8ffc-4af296347716",
+        "address": "1506-W-16th-St-Sanford-FL-32771",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 970,
+        "listed_at": "2026-12-04T22:30:04.000Z",
+        "days_on_market": "179",
+        "current_price": 185000,
+        "price_label": "$185K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.284471,
+          28.797731
         ]
       }
     },
