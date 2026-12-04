@@ -15439,6 +15439,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "0cef76a6-624f-54be-ad94-3e024f83a2b5",
+        "address": "6808-Younger-Dr-The-Colony-TX-75056",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1575,
+        "listed_at": "2026-12-04T23:10:04.000Z",
+        "days_on_market": "81",
+        "current_price": 299000,
+        "price_label": "$299K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.898933,
+          33.095597
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "5dfd2171-3106-5798-a703-7d879b1437bf",
         "address": "1150-Sw-183rd-Pl-Beaverton-OR-97003",
         "beds": 3,
@@ -29236,27 +29257,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "463434f2-2a14-5c4c-bfd6-ccea934798ce",
-        "address": "3582-Coveside-Ct-Loganville-GA-30052",
-        "beds": 3,
-        "baths": 2.5,
-        "sqft": 2272,
-        "listed_at": "2026-10-22T06:26:04.000Z",
-        "days_on_market": "162",
-        "current_price": 330000,
-        "price_label": "$330K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.89176,
-          33.865139
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "63eb5f4c-dd71-5cf3-bc7a-fa992b409478",
         "address": "1969-Hawks-View-Dr-Ruskin-FL-33570",
         "beds": 3,
@@ -30112,27 +30112,6 @@
         "coordinates": [
           -80.901098,
           34.568593
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "c932c9db-070c-5a53-b694-7c20c0168364",
-        "address": "15515 Hollow Cypress Ct",
-        "beds": 3,
-        "baths": 2.5,
-        "sqft": 2220,
-        "listed_at": "2026-11-05T07:09:47.000Z",
-        "days_on_market": "39",
-        "current_price": 240000,
-        "price_label": "$240K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -95.165022,
-          29.822061
         ]
       }
     },
@@ -34858,27 +34837,6 @@
         "coordinates": [
           -96.956217,
           32.621407
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "560d9c52-0460-56c9-b8ec-8c551390ce1b",
-        "address": "9440 Enclave Dr",
-        "beds": 2,
-        "baths": 1.5,
-        "sqft": 1286,
-        "listed_at": "2026-11-19T21:20:03.000Z",
-        "days_on_market": "15",
-        "current_price": 200000,
-        "price_label": "$200K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.354114,
-          39.76805
         ]
       }
     },
@@ -41095,6 +41053,27 @@
         "coordinates": [
           -81.284471,
           28.797731
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "417267a7-70e9-5464-a209-116c0c9c1781",
+        "address": "17457 N 185th Dr",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 2509,
+        "listed_at": "2026-12-04T23:10:05.000Z",
+        "days_on_market": null,
+        "current_price": 0,
+        "price_label": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.456334,
+          33.643349
         ]
       }
     },
