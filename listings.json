@@ -87938,8 +87938,8 @@
         "sqft": 1882,
         "listed_at": "2026-12-03T22:01:49.000Z",
         "days_on_market": null,
-        "current_price": 0,
-        "price_label": null
+        "current_price": 670000,
+        "price_label": "$670K"
       },
       "geometry": {
         "type": "Point",
@@ -99964,27 +99964,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "4ce108a4-427a-5bf4-8a89-cf3a9c1d7da4",
-        "address": "524-Sun-Creek-Dr-Winston-Salem-NC-27104",
-        "beds": 4,
-        "baths": 2.5,
-        "sqft": 2920,
-        "listed_at": "2026-12-03T22:01:48.000Z",
-        "days_on_market": "126",
-        "current_price": 408000,
-        "price_label": "$408K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -80.354445,
-          36.092472
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "b295ddfa-ebe8-500e-a550-66d2ee2f06bb",
         "address": "814-Becks-Gap-Rd-Augusta-WV-26704",
         "beds": 4,
@@ -103549,6 +103528,27 @@
         "coordinates": [
           -81.675619,
           28.013282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "4ce108a4-427a-5bf4-8a89-cf3a9c1d7da4",
+        "address": "524-Sun-Creek-Dr-Winston-Salem-NC-27104",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 2920,
+        "listed_at": "2026-12-04T17:50:06.000Z",
+        "days_on_market": "126",
+        "current_price": 408000,
+        "price_label": "$408K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.354445,
+          36.092472
         ]
       }
     },
