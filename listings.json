@@ -51419,8 +51419,8 @@
         "sqft": 3384,
         "listed_at": "2026-12-03T22:01:51.000Z",
         "days_on_market": null,
-        "current_price": 0,
-        "price_label": null
+        "current_price": 990000,
+        "price_label": "$990K"
       },
       "geometry": {
         "type": "Point",
@@ -80350,27 +80350,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "6c42cf69-ef47-4f35-976b-fadae71eb066",
-        "address": "4373-River-Beacon-Blvd-Davenport-FL-33837",
-        "beds": 6,
-        "baths": 3,
-        "sqft": 2463,
-        "listed_at": "2026-10-29T06:42:20.000Z",
-        "days_on_market": "109",
-        "current_price": 370000,
-        "price_label": "$370K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.65173,
-          28.208725
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "dc7add13-835b-511f-b9ec-a96d37561654",
         "address": "2618-Courtland-Dr-Clover-SC-29710",
         "beds": 3,
@@ -103549,6 +103528,27 @@
         "coordinates": [
           -82.250072,
           29.110471
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "dc4ee0c4-3db6-5a8a-bc8b-4d9b2d12391f",
+        "address": "1263 E Marlin Dr",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 1720,
+        "listed_at": "2026-12-04T17:20:21.000Z",
+        "days_on_market": null,
+        "current_price": 0,
+        "price_label": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.8195,
+          33.277384
         ]
       }
     },
