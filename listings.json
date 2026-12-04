@@ -8068,27 +8068,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "06e313e0-f18c-5117-b0cc-112f64be955a",
-        "address": "912 S Wanda Dr",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1219,
-        "listed_at": "2026-11-18T13:30:03.000Z",
-        "days_on_market": "16",
-        "current_price": 400000,
-        "price_label": "$400K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -111.746802,
-          33.333667
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "2bfbf326-0293-5bc3-bba3-239cc58a7596",
         "address": "15016 Sawgrass Bluff Dr",
         "beds": 5,
@@ -38105,8 +38084,8 @@
         "sqft": 3864,
         "listed_at": "2026-12-03T22:01:50.000Z",
         "days_on_market": null,
-        "current_price": 0,
-        "price_label": null
+        "current_price": 600000,
+        "price_label": "$600K"
       },
       "geometry": {
         "type": "Point",
@@ -66077,8 +66056,8 @@
         "sqft": 993,
         "listed_at": "2026-12-03T22:01:55.000Z",
         "days_on_market": null,
-        "current_price": 0,
-        "price_label": null
+        "current_price": 385000,
+        "price_label": "$385K"
       },
       "geometry": {
         "type": "Point",
@@ -115540,6 +115519,27 @@
         "coordinates": [
           -115.248872,
           36.227109
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "53d5842d-b0ac-56c4-963c-e960355ca455",
+        "address": "20 Patti Pl",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 2268,
+        "listed_at": "2026-12-04T20:40:07.000Z",
+        "days_on_market": null,
+        "current_price": 0,
+        "price_label": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.785596,
+          41.518676
         ]
       }
     }
