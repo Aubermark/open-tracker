@@ -15040,27 +15040,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "155e0577-996b-4a88-817d-3806780bec09",
-        "address": "4370-Waters-Edge-Ln-Lebanon-OH-45036",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1846,
-        "listed_at": "2026-12-03T22:01:48.000Z",
-        "days_on_market": "72",
-        "current_price": 351000,
-        "price_label": "$351K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.288025,
-          39.458653
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "29360f85-3abc-5e7c-97b3-40418c201e70",
         "address": "6113-Remington-Lake-Dr-Raleigh-NC-27616",
         "beds": 4,
@@ -15454,6 +15433,27 @@
         "coordinates": [
           -96.953298,
           32.622833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "155e0577-996b-4a88-817d-3806780bec09",
+        "address": "4370-Waters-Edge-Ln-Lebanon-OH-45036",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1846,
+        "listed_at": "2026-12-04T22:00:04.000Z",
+        "days_on_market": "72",
+        "current_price": 351000,
+        "price_label": "$351K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.288025,
+          39.458653
         ]
       }
     },
@@ -39001,27 +39001,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "e22cca93-4534-5b7a-b28c-8124f65c245a",
-        "address": "2451 N Rainbow Blvd",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1237,
-        "listed_at": "2026-12-03T22:01:51.000Z",
-        "days_on_market": null,
-        "current_price": 200000,
-        "price_label": "$200K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -115.243631,
-          36.205625
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "e4024623-b635-5f43-905b-6befd9347f49",
         "address": "10377 W Amelia Ave",
         "beds": 4,
@@ -41116,6 +41095,27 @@
         "coordinates": [
           -79.955107,
           36.752323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "e22cca93-4534-5b7a-b28c-8124f65c245a",
+        "address": "2451 N Rainbow Blvd",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1237,
+        "listed_at": "2026-12-04T22:00:03.000Z",
+        "days_on_market": "0",
+        "current_price": 200000,
+        "price_label": "$200K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.243631,
+          36.205625
         ]
       }
     },
