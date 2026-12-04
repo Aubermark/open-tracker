@@ -90304,27 +90304,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "9c1384de-7abe-58bb-ad8b-f5bb05c44706",
-        "address": "817 Eagle River Dr",
-        "beds": 3,
-        "baths": 2.5,
-        "sqft": 2035,
-        "listed_at": "2026-12-03T22:01:55.000Z",
-        "days_on_market": null,
-        "current_price": 425000,
-        "price_label": "$425K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -78.820058,
-          35.596744
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "9d443caf-3a60-59f4-89f8-668224f10af8",
         "address": "112 Applewood Ct",
         "beds": 4,
@@ -91012,6 +90991,27 @@
         "coordinates": [
           -97.617473,
           30.490561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "9c1384de-7abe-58bb-ad8b-f5bb05c44706",
+        "address": "817 Eagle River Dr",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 2035,
+        "listed_at": "2026-12-04T19:00:05.000Z",
+        "days_on_market": "0",
+        "current_price": 425000,
+        "price_label": "$425K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.820058,
+          35.596744
         ]
       }
     },
