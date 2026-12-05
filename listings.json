@@ -90556,6 +90556,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "f5212274-423b-5084-b1f9-2a403856aecc",
+        "address": "13306-Castlewellan-Dr-Chester-VA-23836",
+        "beds": 4,
+        "baths": 3.5,
+        "sqft": 2749,
+        "listed_at": "2026-12-05T22:10:03.000Z",
+        "days_on_market": "103",
+        "current_price": 427000,
+        "price_label": "$427K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.362932,
+          37.346126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "a7ccc41a-17af-4831-8d89-14adac7770ad",
         "address": "12898-Golden-Hay-Cir-Nw-Madison-AL-35756",
         "beds": 3,
@@ -104389,27 +104410,6 @@
         "coordinates": [
           -83.790489,
           35.999051
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "address_token": "657c4c35-c74b-54cf-8039-20551af41f5c",
-        "address": "368-Nottingham-Way-Sw-Marietta-GA-30064",
-        "beds": 4,
-        "baths": 3,
-        "sqft": 2108,
-        "listed_at": "2026-10-29T06:42:20.000Z",
-        "days_on_market": "99",
-        "current_price": 350000,
-        "price_label": "$350K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.662916,
-          33.944761
         ]
       }
     },
