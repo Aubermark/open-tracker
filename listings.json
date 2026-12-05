@@ -37867,27 +37867,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "2ece3ec4-2ff6-4d44-b981-b1cbe6808d24",
-        "address": "17510 Shoebutton",
-        "beds": 4,
-        "baths": 3.5,
-        "sqft": 3864,
-        "listed_at": "2026-12-03T22:01:50.000Z",
-        "days_on_market": null,
-        "current_price": 600000,
-        "price_label": "$600K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -95.423908,
-          30.193815
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "31681690-550c-5875-a131-efc2061194c0",
         "address": "2412 122nd Ave E",
         "beds": 3,
@@ -40969,6 +40948,27 @@
         "coordinates": [
           -112.456334,
           33.643349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "2ece3ec4-2ff6-4d44-b981-b1cbe6808d24",
+        "address": "17510 Shoebutton",
+        "beds": 4,
+        "baths": 3.5,
+        "sqft": 3864,
+        "listed_at": "2026-12-05T13:10:04.000Z",
+        "days_on_market": "0",
+        "current_price": 600000,
+        "price_label": "$600K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.423908,
+          30.193815
         ]
       }
     },
