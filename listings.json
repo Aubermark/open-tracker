@@ -64222,27 +64222,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "b9157695-1598-58f6-a4de-884298a26436",
-        "address": "11679 W Shortcreek St",
-        "beds": 5,
-        "baths": 3.5,
-        "sqft": 2781,
-        "listed_at": "2026-12-03T22:01:51.000Z",
-        "days_on_market": null,
-        "current_price": 645000,
-        "price_label": "$645K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.499224,
-          43.710514
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "b9e6a109-f542-5d67-9514-035d9547e5d9",
         "address": "2841 Fenwick St",
         "beds": 3,
@@ -66400,6 +66379,27 @@
         "coordinates": [
           -116.304028,
           43.635871
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "b9157695-1598-58f6-a4de-884298a26436",
+        "address": "11679 W Shortcreek St",
+        "beds": 5,
+        "baths": 3.5,
+        "sqft": 2781,
+        "listed_at": "2026-12-05T08:43:43.000Z",
+        "days_on_market": "0",
+        "current_price": 645000,
+        "price_label": "$645K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.499224,
+          43.710514
         ]
       }
     },
