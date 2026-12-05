@@ -88288,27 +88288,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "94ef04b9-0f49-5db1-a82e-78303259e570",
-        "address": "8523 Sagestone Ct",
-        "beds": 4,
-        "baths": 3.5,
-        "sqft": 3309,
-        "listed_at": "2026-12-03T22:01:50.000Z",
-        "days_on_market": null,
-        "current_price": 445000,
-        "price_label": "$445K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -95.673881,
-          29.905139
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "a44838a8-6807-53cd-b077-23b6a97f1299",
         "address": "5318 Blue Lunar Ln",
         "beds": 4,
@@ -90760,6 +90739,27 @@
         "coordinates": [
           -122.368731,
           45.477997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "94ef04b9-0f49-5db1-a82e-78303259e570",
+        "address": "8523 Sagestone Ct",
+        "beds": 4,
+        "baths": 3.5,
+        "sqft": 3309,
+        "listed_at": "2026-12-05T09:30:04.000Z",
+        "days_on_market": "0",
+        "current_price": 445000,
+        "price_label": "$445K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.673881,
+          29.905139
         ]
       }
     },
