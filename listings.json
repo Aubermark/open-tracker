@@ -76528,27 +76528,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "9c9cea11-3484-5fe4-9015-2c1b7953aa1d",
-        "address": "2000 Tide Rock Ln",
-        "beds": 4,
-        "baths": 3.5,
-        "sqft": 3158,
-        "listed_at": "2026-12-03T22:01:51.000Z",
-        "days_on_market": null,
-        "current_price": 460000,
-        "price_label": "$460K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -95.431867,
-          29.577047
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "9dc3b617-0e13-5908-ba23-e4d5a07a9a4a",
         "address": "1440 E Summit St",
         "beds": 4,
@@ -78496,6 +78475,27 @@
         "coordinates": [
           -97.273634,
           32.960472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "9c9cea11-3484-5fe4-9015-2c1b7953aa1d",
+        "address": "2000 Tide Rock Ln",
+        "beds": 4,
+        "baths": 3.5,
+        "sqft": 3158,
+        "listed_at": "2026-12-05T12:00:04.000Z",
+        "days_on_market": "0",
+        "current_price": 460000,
+        "price_label": "$460K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.431867,
+          29.577047
         ]
       }
     },
