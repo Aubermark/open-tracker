@@ -14473,27 +14473,6 @@
     {
       "type": "Feature",
       "properties": {
-        "address_token": "21480d97-3c84-5e90-951a-16315ad84241",
-        "address": "1007-Haley-St-Macon-GA-31217",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1876,
-        "listed_at": "2026-12-03T22:01:48.000Z",
-        "days_on_market": "68",
-        "current_price": 228000,
-        "price_label": "$228K"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.521333,
-          32.895583
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "address_token": "239058b1-1dc0-58a9-954a-d57eea1bcb11",
         "address": "16316 Walden Ave",
         "beds": 3,
@@ -15391,6 +15370,27 @@
         "coordinates": [
           -95.646505,
           29.958037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address_token": "21480d97-3c84-5e90-951a-16315ad84241",
+        "address": "1007-Haley-St-Macon-GA-31217",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1876,
+        "listed_at": "2026-12-05T20:10:05.000Z",
+        "days_on_market": "68",
+        "current_price": 228000,
+        "price_label": "$228K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.521333,
+          32.895583
         ]
       }
     },
