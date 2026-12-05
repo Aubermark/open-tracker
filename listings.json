@@ -66385,6 +66385,27 @@
     {
       "type": "Feature",
       "properties": {
+        "address_token": "8e7b78d0-a33f-561d-a584-bec4d081ea20",
+        "address": "9405-Sw-31st-Ln-Gainesville-FL-32608",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 2235,
+        "listed_at": "2026-12-05T13:20:04.000Z",
+        "days_on_market": "210",
+        "current_price": 370000,
+        "price_label": "$370K"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.442685,
+          29.625846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "address_token": "4dfa5368-913e-59e3-a5b9-4ef4518c864f",
         "address": "1108-Elm-St-Roseville-CA-95678",
         "beds": 3,
