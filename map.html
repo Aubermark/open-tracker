@@ -794,13 +794,22 @@
       map.addLayer({ id: ov.id, type: ov.layerType, source: ov.id, layout: { visibility: "none" }, paint: ov.paint });
     });
 
-    map.addSource("listings", { type: "geojson", data: "listings.json?v=" + Date.now() });
 
-    fetch("listings.json")
-      .then(r => r.json())
-      .then(gj => { listingsGeoJSON = gj; computeDOMCounts(gj.features); updateDOMCounts(); })
-      .catch(err => console.warn("Could not load listings:", err));
+    // Una sola descarga, sin caché: la usan el mapa, el buscador y los contadores
+    let gj = { type: "FeatureCollection", features: [] };
+    try {
+      const res = await fetch("listings.json?v=" + Date.now(), { cache: "no-store" });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      gj = await res.json();
+    } catch (err) {
+      console.warn("Could not load listings:", err);
+    }
+    listingsGeoJSON = gj;
+    computeDOMCounts(gj.features);
+    map.addSource("listings", { type: "geojson", data: gj });
 
+
+    
     const PILL_COLORS = {
       "pill-lime": "#a8c623", "pill-green": "#21f36b", "pill-violet": "#9821f3", "pill-yellow": "#ffd900f4",
       "pill-blue": "#2196F3", "pill-orange": "#FF9800", "pill-red": "#E65100", "pill-darkred": "#af3e01da",
