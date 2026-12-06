@@ -228,18 +228,50 @@
   // ─── SOON: helpers y constantes ──────────────────────────────────────────────
   // is_soon = 1 → casa que NUNCA ha estado en activas (coming soon pura).
   // Las que ya tuvieron un NEW y volvieron a soon llevan is_soon = 0 y siguen en los rangos de días.
-  const SOON_COLOR = "#a78bfa";                                                  // SOON
-  const isSoonExpr = ["==", ["to-number", ["get", "is_soon"], 0], 1];            // SOON
-  let soonActive = true;                                                         // SOON
-  let soonCount = 0;                                                             // SOON
+  const SOON_COLOR = "#a78bfa";
+  const isSoonExpr = ["==", ["to-number", ["get", "is_soon"], 0], 1];
+  let soonActive = true;
+  let soonCount = 0;
 
-  function isSoon(p) { return Number(p && p.is_soon) === 1; }                    // SOON
-  function domText(p) {                                                          // SOON
-    return isSoon(p) ? "Coming soon · not listed yet" : p.days_on_market + " days on market";
+  function isSoon(p) { return Number(p && p.is_soon) === 1; }
+  function isBackSoon(p) { return !isSoon(p) && !!p && p.listing_status === "AVAILABLE_SOON"; }   // TAG
+  function domText(p) {
+    if (isSoon(p)) return "Coming soon · not listed yet";
+    return p.days_on_market + " days on market" + (isBackSoon(p) ? " · now in Coming soon" : "");   // TAG
   }
-  function priceText(p) {                                                        // SOON
+  function priceText(p) {
     return p.price_label || (isSoon(p) ? "Price TBD" : "");
   }
+
+  // ─── TAG "SOON" en la esquina superior derecha del nodo ──────────────────────
+  // Solo para casas que ya estuvieron activas y ahora están en soon (las soon puras ya son violetas).
+  // Para incluir TAMBIÉN las soon puras, borra la primera condición de soonTagBaseFilter.
+  const TAG_K     = 0.6;    // tamaño del tag respecto al texto del nodo
+  const TAG_PAD_X = 1.0;    // margen horizontal del nodo (en "em" del texto principal)
+  const TAG_Y     = 1.03;   // altura de la esquina superior respecto al centro (en "em")
+
+  const soonTagBaseFilter = ["all",
+    ["!=", ["to-number", ["get", "is_soon"], 0], 1],
+    ["==", ["get", "listing_status"], "AVAILABLE_SOON"],
+    ["!=", ["to-string", ["get", "price_label"]], ""]      // sin precio el nodo ya dice "SOON"
+  ];
+
+  // Tamaño del texto del tag: sigue el zoom del nodo, multiplicado por TAG_K
+  const soonTagSize = ["interpolate", ["linear"], ["zoom"]];
+  [[9, 13.5], [10, 15], [12, 20], [14, 26]].forEach(function (s) {
+    soonTagSize.push(s[0], Math.max(8, s[1] * TAG_K));
+  });
+
+  // Desplazamiento según la longitud del precio ("$95K" = 4, "$450K" = 5, "$1.25M" = 6...)
+  function soonTagOffsetFor(len) {
+    return ["literal", [
+      +(((0.3 * len) + TAG_PAD_X) / TAG_K).toFixed(2),
+      +(-TAG_Y / TAG_K).toFixed(2)
+    ]];
+  }
+  const soonTagOffset = ["match", ["length", ["to-string", ["get", "price_label"]]]];
+  for (let n = 1; n <= 9; n++) soonTagOffset.push(n, soonTagOffsetFor(n));
+  soonTagOffset.push(soonTagOffsetFor(6));   // por defecto
 
   // ─── Normalization ───────────────────────────────────────────────────────────
   // Converts ANY separator format to space-separated tokens:
@@ -566,9 +598,9 @@
 
   function computeDOMCounts(features) {
     domCounts = { 0: 0, 1: 0, 7: 0, 30: 0, 60: 0, 90: 0, 120: 0, 160: 0 };
-    soonCount = 0;                                                  // SOON
+    soonCount = 0;
     features.forEach(f => {
-      if (isSoon(f.properties)) { soonCount++; return; }            // SOON: no cuentan en ningún rango de días
+      if (isSoon(f.properties)) { soonCount++; return; }            // las soon puras no cuentan en ningún rango de días
       const d = parseDOMValue(f.properties?.days_on_market ?? 0);
       if      (d <= 1)              domCounts[0]++;
       else if (d > 1   && d <= 7)   domCounts[1]++;
@@ -588,11 +620,11 @@
       if (!countEl) { countEl = document.createElement("span"); countEl.className = "dom-count"; item.appendChild(countEl); }
       countEl.textContent = (domCounts[key] ?? 0).toLocaleString();
     });
-    const sc = document.getElementById("soon-count");               // SOON
-    if (sc) sc.textContent = soonCount.toLocaleString();            // SOON
+    const sc = document.getElementById("soon-count");
+    if (sc) sc.textContent = soonCount.toLocaleString();
   }
 
-  // SOON: el filtro de rangos de siempre (null = todos los rangos activos)
+  // El filtro de rangos de siempre (null = todos los rangos activos)
   function buildDOMConditions() {
     if (activeFilters.size === 0) return ["==", ["id"], -1];
     if (activeFilters.size === DOM_RANGES.length) return null;
@@ -608,7 +640,7 @@
     return ["any", ...conditions];
   }
 
-  // SOON: filtro final = (no-soon Y rangos activos) O (soon Y nodo Soon activo)
+  // Filtro final = (no-soon Y rangos activos) O (soon pura Y nodo Soon activo)
   function buildDOMFilter() {
     const dom = buildDOMConditions();
     const notSoon = ["!=", ["to-number", ["get", "is_soon"], 0], 1];
@@ -620,6 +652,8 @@
     const f = buildDOMFilter();
     map.setFilter("listings-dots", f);
     map.setFilter("listings-bg",   f);
+    // TAG: el tag sigue exactamente los mismos filtros que el nodo
+    map.setFilter("listings-soon-tag", f ? ["all", f, soonTagBaseFilter] : soonTagBaseFilter);
   }
 
   function toggleDOMFilter(key) {
@@ -634,7 +668,7 @@
     updateDOMUI(); applyDOMFilter(); updateDOMCounts();
   }
 
-  // SOON: activar/desactivar el nodo Coming soon
+  // Activar/desactivar el nodo Coming soon
   function toggleSoon() {
     soonActive = !soonActive;
     const el = document.getElementById("soon-item");
@@ -728,6 +762,24 @@
     return ctx.getImageData(0, 0, width, height);
   }
 
+  // TAG: rectángulo redondeado con borde (fondo del tag "SOON")
+  function makeBorderedRect(fill, border, width, height, radius, bw) {
+    const canvas = document.createElement("canvas");
+    canvas.width = width; canvas.height = height;
+    const ctx = canvas.getContext("2d");
+    function path(x, y, w, h, r) {
+      ctx.beginPath(); ctx.moveTo(x + r, y); ctx.lineTo(x + w - r, y);
+      ctx.quadraticCurveTo(x + w, y, x + w, y + r); ctx.lineTo(x + w, y + h - r);
+      ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h); ctx.lineTo(x + r, y + h);
+      ctx.quadraticCurveTo(x, y + h, x, y + h - r); ctx.lineTo(x, y + r);
+      ctx.quadraticCurveTo(x, y, x + r, y); ctx.closePath();
+    }
+    ctx.clearRect(0, 0, width, height);
+    ctx.fillStyle = border; path(0, 0, width, height, radius); ctx.fill();
+    ctx.fillStyle = fill;   path(bw, bw, width - 2 * bw, height - 2 * bw, Math.max(radius - bw, 2)); ctx.fill();
+    return ctx.getImageData(0, 0, width, height);
+  }
+
   function buildLegend() {
     const legend = document.getElementById("legend");
     legend.innerHTML = "";
@@ -763,7 +815,7 @@
       legend.appendChild(item);
     });
 
-    // SOON: nodo Coming soon (solo casas que nunca han estado en activas)
+    // Nodo Coming soon (solo casas que nunca han estado en activas)
     const sep2 = document.createElement("hr"); sep2.className = "legend-sep"; legend.appendChild(sep2);
     const soonItem = document.createElement("div");
     soonItem.className = "legend-item"; soonItem.id = "soon-item";
@@ -794,7 +846,6 @@
       map.addLayer({ id: ov.id, type: ov.layerType, source: ov.id, layout: { visibility: "none" }, paint: ov.paint });
     });
 
-
     // Una sola descarga, sin caché: la usan el mapa, el buscador y los contadores
     let gj = { type: "FeatureCollection", features: [] };
     try {
@@ -808,16 +859,16 @@
     computeDOMCounts(gj.features);
     map.addSource("listings", { type: "geojson", data: gj });
 
-
-    
     const PILL_COLORS = {
       "pill-lime": "#a8c623", "pill-green": "#21f36b", "pill-violet": "#9821f3", "pill-yellow": "#ffd900f4",
       "pill-blue": "#2196F3", "pill-orange": "#FF9800", "pill-red": "#E65100", "pill-darkred": "#af3e01da",
-      "pill-soon": SOON_COLOR,                                                    // SOON
+      "pill-soon": SOON_COLOR,
     };
     for (const [name, color] of Object.entries(PILL_COLORS)) {
       map.addImage(name, makeRoundedRect(color, 120, 40, 10), { pixelRatio: 2 });
     }
+    // TAG: fondo oscuro con borde blanco (se lee sobre cualquier color de nodo)
+    map.addImage("soon-tag", makeBorderedRect("#0f172a", "#ffffff", 120, 40, 14, 4), { pixelRatio: 2 });
 
     map.addLayer({
       id: "listings-dots", type: "circle", source: "listings", minzoom: 3, maxzoom: 7,
@@ -832,12 +883,29 @@
       layout: {
         "icon-image": domIconExpression, "icon-allow-overlap": true, "icon-ignore-placement": true,
         "icon-text-fit": "both", "icon-text-fit-padding": [6, 14, 6, 14],
-        // SOON: sin precio → texto "SOON"
+        // sin precio → texto "SOON"
         "text-field": ["case", ["==", ["to-string", ["get", "price_label"]], ""], "SOON", ["get", "price_label"]],
         "text-anchor": "center", "text-font": ["Open Sans Bold"],
         "text-allow-overlap": true, "text-ignore-placement": true, "symbol-avoid-edges": false,
         "text-size": ["interpolate", ["linear"], ["zoom"], 7, 9, 8, 12, 10, 15, 12, 20, 14, 26],
         "text-padding": 4,
+      },
+      paint: { "text-color": "#ffffff" }
+    });
+
+    // TAG: etiqueta "SOON" en la esquina superior derecha de los nodos que ahora están en Coming soon
+    map.addLayer({
+      id: "listings-soon-tag", type: "symbol", source: "listings", minzoom: 9,
+      filter: soonTagBaseFilter,
+      layout: {
+        "icon-image": "soon-tag", "icon-allow-overlap": true, "icon-ignore-placement": true,
+        "icon-text-fit": "both", "icon-text-fit-padding": [1, 4, 1, 4],
+        "text-field": "SOON",
+        "text-anchor": "center", "text-offset": soonTagOffset,
+        "text-font": ["Open Sans Bold"],
+        "text-allow-overlap": true, "text-ignore-placement": true, "symbol-avoid-edges": false,
+        "text-size": soonTagSize,
+        "text-padding": 0,
       },
       paint: { "text-color": "#ffffff" }
     });
@@ -849,7 +917,7 @@
         .addTo(map);
     };
 
-    ["listings-bg", "listings-dots"].forEach(lyr => {
+    ["listings-bg", "listings-dots", "listings-soon-tag"].forEach(lyr => {
       map.on("mouseenter", lyr, () => { map.getCanvas().style.cursor = "pointer"; });
       map.on("mouseleave", lyr, () => { map.getCanvas().style.cursor = ""; });
       map.on("click", lyr, showPopup);
