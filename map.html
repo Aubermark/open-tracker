@@ -225,6 +225,22 @@
   let autocompleteTimer = null;
   let keyboardIndex = -1;
 
+  // ─── SOON: helpers y constantes ──────────────────────────────────────────────
+  // is_soon = 1 → casa que NUNCA ha estado en activas (coming soon pura).
+  // Las que ya tuvieron un NEW y volvieron a soon llevan is_soon = 0 y siguen en los rangos de días.
+  const SOON_COLOR = "#a78bfa";                                                  // SOON
+  const isSoonExpr = ["==", ["to-number", ["get", "is_soon"], 0], 1];            // SOON
+  let soonActive = true;                                                         // SOON
+  let soonCount = 0;                                                             // SOON
+
+  function isSoon(p) { return Number(p && p.is_soon) === 1; }                    // SOON
+  function domText(p) {                                                          // SOON
+    return isSoon(p) ? "Coming soon · not listed yet" : p.days_on_market + " days on market";
+  }
+  function priceText(p) {                                                        // SOON
+    return p.price_label || (isSoon(p) ? "Price TBD" : "");
+  }
+
   // ─── Normalization ───────────────────────────────────────────────────────────
   // Converts ANY separator format to space-separated tokens:
   // "9622-Scarborough-Ct-Summerville-SC-29485" → "9622 scarborough ct summerville sc 29485"
@@ -328,9 +344,9 @@
       const el = document.createElement("div");
       el.className = "search-result-item";
       el.innerHTML = `
-        <span class="result-type">Listing</span><span class="result-price">${p.price_label || ""}</span>
+        <span class="result-type">Listing</span><span class="result-price">${priceText(p)}</span>
         <div style="margin-top:3px;color:#555;">${highlightMatch(p.address || "Unknown address", query)}</div>
-        <div class="result-dom">⏱ ${p.days_on_market} days on market</div>
+        <div class="result-dom">⏱ ${domText(p)}</div>
       `;
       el.addEventListener("click", () => { flyToListing(feature); closeDropdown(); });
       container.appendChild(el);
@@ -430,8 +446,8 @@
         .setHTML(`
           <div style="font-family:sans-serif;">
             <strong>${p.address || ""}</strong><br>
-            <span style="color:#333;font-size:18px;">${p.price_label || ""}</span><br>
-            <span style="color:#888;font-size:12px;">⏱ ${p.days_on_market} days on market</span>
+            <span style="color:#333;font-size:18px;">${priceText(p)}</span><br>
+            <span style="color:#888;font-size:12px;">⏱ ${domText(p)}</span>
           </div>
         `).addTo(map);
     };
@@ -505,6 +521,7 @@
 
   const domColorExpression = [
     "case",
+    isSoonExpr,             SOON_COLOR,   // SOON (debe ir primero: una soon sin días se evaluaría como 0)
     ["<=", domNumber, 1],   "#a8c623",
     ["<=", domNumber, 7],   "#21f36b",
     ["<=", domNumber, 30],  "#2196F3",
@@ -517,6 +534,7 @@
 
   const domIconExpression = [
     "case",
+    isSoonExpr,             "pill-soon",  // SOON
     ["<=", domNumber, 1],   "pill-lime",
     ["<=", domNumber, 7],   "pill-green",
     ["<=", domNumber, 30],  "pill-blue",
@@ -548,7 +566,9 @@
 
   function computeDOMCounts(features) {
     domCounts = { 0: 0, 1: 0, 7: 0, 30: 0, 60: 0, 90: 0, 120: 0, 160: 0 };
+    soonCount = 0;                                                  // SOON
     features.forEach(f => {
+      if (isSoon(f.properties)) { soonCount++; return; }            // SOON: no cuentan en ningún rango de días
       const d = parseDOMValue(f.properties?.days_on_market ?? 0);
       if      (d <= 1)              domCounts[0]++;
       else if (d > 1   && d <= 7)   domCounts[1]++;
@@ -568,9 +588,12 @@
       if (!countEl) { countEl = document.createElement("span"); countEl.className = "dom-count"; item.appendChild(countEl); }
       countEl.textContent = (domCounts[key] ?? 0).toLocaleString();
     });
+    const sc = document.getElementById("soon-count");               // SOON
+    if (sc) sc.textContent = soonCount.toLocaleString();            // SOON
   }
 
-  function buildDOMFilter() {
+  // SOON: el filtro de rangos de siempre (null = todos los rangos activos)
+  function buildDOMConditions() {
     if (activeFilters.size === 0) return ["==", ["id"], -1];
     if (activeFilters.size === DOM_RANGES.length) return null;
     const conditions = [];
@@ -583,6 +606,14 @@
      if (activeFilters.has(120))  conditions.push(["all", [">", domNumber, 120], ["<=", domNumber, 160]]);
     if (activeFilters.has(160)) conditions.push([">", domNumber, 160]);
     return ["any", ...conditions];
+  }
+
+  // SOON: filtro final = (no-soon Y rangos activos) O (soon Y nodo Soon activo)
+  function buildDOMFilter() {
+    const dom = buildDOMConditions();
+    const notSoon = ["!=", ["to-number", ["get", "is_soon"], 0], 1];
+    const domPart = dom === null ? notSoon : ["all", notSoon, dom];
+    return soonActive ? ["any", domPart, isSoonExpr] : domPart;
   }
 
   function applyDOMFilter() {
@@ -601,6 +632,17 @@
     if (activeFilters.size === DOM_RANGES.length) activeFilters.clear();
     else DOM_RANGES.forEach(r => activeFilters.add(r.key));
     updateDOMUI(); applyDOMFilter(); updateDOMCounts();
+  }
+
+  // SOON: activar/desactivar el nodo Coming soon
+  function toggleSoon() {
+    soonActive = !soonActive;
+    const el = document.getElementById("soon-item");
+    if (el) {
+      el.style.opacity = soonActive ? "1" : "0.35";
+      el.style.filter  = soonActive ? "none" : "grayscale(1)";
+    }
+    applyDOMFilter();
   }
 
   function updateDOMUI() {
@@ -720,6 +762,20 @@
       item.addEventListener("click", () => toggleDOMFilter(range.key));
       legend.appendChild(item);
     });
+
+    // SOON: nodo Coming soon (solo casas que nunca han estado en activas)
+    const sep2 = document.createElement("hr"); sep2.className = "legend-sep"; legend.appendChild(sep2);
+    const soonItem = document.createElement("div");
+    soonItem.className = "legend-item"; soonItem.id = "soon-item";
+    soonItem.style.border = "2px solid " + SOON_COLOR;
+    soonItem.style.background = SOON_COLOR + "22";
+    soonItem.innerHTML =
+      '<div class="legend-dot" style="background:' + SOON_COLOR + ';"></div>' +
+      '<span style="font-size:12px;font-weight:600;color:#333;">Coming soon</span>' +
+      '<span class="dom-count" id="soon-count"></span>';
+    soonItem.addEventListener("click", toggleSoon);
+    legend.appendChild(soonItem);
+
     updateDOMCounts();
   }
 
@@ -748,6 +804,7 @@
     const PILL_COLORS = {
       "pill-lime": "#a8c623", "pill-green": "#21f36b", "pill-violet": "#9821f3", "pill-yellow": "#ffd900f4",
       "pill-blue": "#2196F3", "pill-orange": "#FF9800", "pill-red": "#E65100", "pill-darkred": "#af3e01da",
+      "pill-soon": SOON_COLOR,                                                    // SOON
     };
     for (const [name, color] of Object.entries(PILL_COLORS)) {
       map.addImage(name, makeRoundedRect(color, 120, 40, 10), { pixelRatio: 2 });
@@ -766,7 +823,9 @@
       layout: {
         "icon-image": domIconExpression, "icon-allow-overlap": true, "icon-ignore-placement": true,
         "icon-text-fit": "both", "icon-text-fit-padding": [6, 14, 6, 14],
-        "text-field": ["get", "price_label"], "text-anchor": "center", "text-font": ["Open Sans Bold"],
+        // SOON: sin precio → texto "SOON"
+        "text-field": ["case", ["==", ["to-string", ["get", "price_label"]], ""], "SOON", ["get", "price_label"]],
+        "text-anchor": "center", "text-font": ["Open Sans Bold"],
         "text-allow-overlap": true, "text-ignore-placement": true, "symbol-avoid-edges": false,
         "text-size": ["interpolate", ["linear"], ["zoom"], 7, 9, 8, 12, 10, 15, 12, 20, 14, 26],
         "text-padding": 4,
@@ -777,7 +836,7 @@
     const showPopup = (e) => {
       const f = e.features[0]; const p = f.properties;
       new maplibregl.Popup().setLngLat(f.geometry.coordinates || e.lngLat)
-        .setHTML(`<div style="font-family:sans-serif;"><strong>${p.address || ""}</strong><br><span style="color:#333;font-size:18px;">${p.price_label || ""}</span><br><span style="color:#888;font-size:12px;">⏱ ${p.days_on_market} days on market</span></div>`)
+        .setHTML(`<div style="font-family:sans-serif;"><strong>${p.address || ""}</strong><br><span style="color:#333;font-size:18px;">${priceText(p)}</span><br><span style="color:#888;font-size:12px;">⏱ ${domText(p)}</span></div>`)
         .addTo(map);
     };
 
